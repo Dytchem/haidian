@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "249efa7dffbcd5fe8e90b8efd2555303e9a0874e2b32cdad222522e7b84e2ce0"
+      "sha256": "99b6609a61ac431a80d0154c45499e140595f2c338754ed3462e096ec753fae5"
     },
     {
       "path": "agent.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "05f01968d7763e179fec13de0afd496b648a129ca332972c14e1183bb9cd7629"
+      "sha256": "fae4dfb7e7f7f42c3ad360ae2bbac8ef7b99d2cae1b898b7a4a167daa9973659"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "a795fd810a122d212832199a60e233c5c5a24d485a721c31d30569739cf2b4c7"
+      "sha256": "d458ac2041f76a6be9a8ef64d3e2d44bb637eef6014a8c980f42cea18801280d"
     },
     {
       "path": "report/copyright_statement.md",
@@ -217,7 +217,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "794045b4225eefec8db8a95065d35f798c421b380b0b1be2b43c1c92ce41c83d"
+      "sha256": "49c349daf0b0bf48e66a7c9d8808f38099760733a1302a7fc50d8c1814c17ab3"
     },
     {
       "path": "report/proposal.en.html",
@@ -290,11 +290,55 @@
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
       "sha256": "f008875f8cd48aca9978ac5827dac8a72d7b08cc9f2538aea5c332956ea71160"
+    },
+    {
+      "path": "assets/media/heritage-turnback-teaser.mp4",
+      "role": "video",
+      "required": false,
+      "title_zh": "京张折返共生线·概念动画",
+      "title_en": "Turnback Commons · Concept Teaser",
+      "description_zh": "AI 生成的概念可视化：京张绿廊改造为双轨环公共空间的鸟瞰动画，三色信号系统贯穿场景卡治理。仅作概念展示，非官方红线依据。",
+      "description_en": "AI-generated concept visualization: aerial animation of the Jing-Zhang greenway transformed into a dual-loop commons, with three-color signals across scenario-card governance. Concept only; not an official redline basis.",
+      "poster": "assets/media/heritage-turnback-poster.png",
+      "caption": "assets/media/heritage-turnback-teaser.vtt",
+      "transcript": "assets/media/heritage-turnback-teaser.md",
+      "sha256": "56129781b184f5df0f53cd0ea4b548c45a0a356ebc05ce868f93fd8c94a144af"
+    },
+    {
+      "path": "assets/media/heritage-turnback-poster.png",
+      "role": "media_poster",
+      "required": false,
+      "title_zh": "京张折返共生线·封面",
+      "title_en": "Turnback Commons · Cover",
+      "description_zh": "方案总览图，用作画廊封面与视频海报。",
+      "description_en": "Site overview figure used as gallery cover and video poster.",
+      "sha256": "173942545da04e1481fc4d5d59f87480085f92fea5170d66163e4168190aac58"
+    },
+    {
+      "path": "assets/media/heritage-turnback-teaser.vtt",
+      "role": "caption_track",
+      "required": false,
+      "title_zh": "概念动画字幕",
+      "title_en": "Concept Teaser Captions",
+      "description_zh": "WebVTT 中英字幕。",
+      "description_en": "WebVTT bilingual captions.",
+      "sha256": "06ddb399fbb84e954b549e1d7e4810bf1874c9d5dd5e0fe11a127984217e75de"
+    },
+    {
+      "path": "assets/media/heritage-turnback-teaser.md",
+      "role": "transcript",
+      "required": false,
+      "title_zh": "概念动画文稿",
+      "title_en": "Concept Teaser Transcript",
+      "description_zh": "视频内容文字稿、AI 生成声明与折返协议署名。",
+      "description_en": "Transcript, AI-generation statement and Switchback Protocol attribution.",
+      "sha256": "294d2d6c1bf9ab0c237ab03b0ae95d7c418ab89db8034fc7121835e26d2dfbd4"
     }
   ],
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
     "data_confidence": "medium"
-  }
+  },
+  "cover_image": "assets/media/heritage-turnback-poster.png"
 }
