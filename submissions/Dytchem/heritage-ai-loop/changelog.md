@@ -1,4 +1,10 @@
 
+## v0.4.4 - 2026-08-11（官方 manifest schema 合规修复）
+
+- 对照 `brief/site-package/schemas/manifest.schema.json`（Issue #1058 指出的公开契约）实跑校验，发现 `validation_claim.self_check_evidence` 为 schema 禁止的额外属性（additionalProperties=false），且内容与 `self_check.json` 冗余。
+- 修复：删除该字段，自检证据仍由 `self_check.json` 持久承载；修复后 schema 校验 0 违规，deterministic validate、四门 self-check 均 PASS。
+- 这是本仓库 117/338 份合入方案同类违规（role 枚举缺项 / 额外属性）中自查自修的一例。
+
 ## v0.4.3 - 2026-08-10（来源 URL 独立核验）
 
 - 对 v0.4 登记的三份官方来源 URL 做独立可达性与内容核验：

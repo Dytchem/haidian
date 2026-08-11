@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "2d9a2a62f3b9f6ba07084fdeec8fc15f7f263f2e4252e49607507c010ed6eaef"
+      "sha256": "a795fd810a122d212832199a60e233c5c5a24d485a721c31d30569739cf2b4c7"
     },
     {
       "path": "report/copyright_statement.md",
@@ -295,7 +295,6 @@
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "medium",
-    "self_check_evidence": "self_check.json contains four normalized checks (DETERMINISTIC_VALIDATION/SPATIAL_REVIEW/VISUAL_PACKAGING/PROFESSIONAL_EVIDENCE) plus legacy records, all pass, produced by scripts/self_check_submission.py"
+    "data_confidence": "medium"
   }
 }
