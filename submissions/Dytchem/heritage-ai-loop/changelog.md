@@ -1,4 +1,11 @@
 
+## v0.4.7 - 2026-08-13（官方 design_depth_matrix 新增 completeness_limited_by 字段适配）
+
+- 官方更新：`brief/site-package/schemas/design_depth_matrix.schema.json` + `scripts/validate_submission.py` + `docs/formal-submission-guide.md` 新增可选字段 `completeness_limited_by`（非空字符串数组），用于机器可读披露"已完成现有数据允许的设计深度、但受组织方未公开控规/边界/清权数据限制"的深度项；该字段不改变 formal 资格。
+- 采用：本包 design_depth_matrix 7 个受官方未公开数据限制的深度项补齐该字段，与 assumptions.json 中 A-BOUNDARY-001（边界）、A-CONTROLS-001（控规）、A-PARCEL-001（清权）一一对应：三层范围、用地布局、开发强度/待确认控规条件、建筑高度体量风貌、拆改留、三大重点区详细设计、指标复算。
+- 立场延续：不伪造官方数据结论，仅把既有 provisional 披露升级为官方 schema 的机器可读形式；官方边界/控规发布后仍按约定整包重算。
+- 校验：deterministic validate PASS（仅 2 条已知 provisional boundary warning）；self_check 四门 PASS（3x KEY_AREA_PROVISIONAL）；manifest 哈希已刷新。
+
 ## v0.4.4 - 2026-08-11（Issue #1029 回应 + 官方 manifest schema 合规修复）
 
 - 回应 Issue #1029：独立复算 `provisional_boundaries.geojson@bf6d21b34` 三处重点区面积、排序、PROV-KEY-003 与参照点距离，结果与 anselasimov-web 一致（PROV-KEY-003 落在北京北站一带，距大钟寺站约 2.26 km，距觉生寺约 2.71 km）。

@@ -1,5 +1,11 @@
 # 方案迭代记录
 
+## v0.2.1 - 2026-08-13（官方 design_depth_matrix 新增 completeness_limited_by 字段适配）
+
+- 官方更新：`design_depth_matrix.schema.json` / `validate_submission.py` / `formal-submission-guide.md` 新增可选字段 `completeness_limited_by`（非空字符串数组），用于机器可读披露受组织方未公开控规/边界/清权数据限制的深度项。
+- 采用：与 heritage-ai-loop 同步，本包 design_depth_matrix 7 个受官方未公开数据限制的深度项补齐该字段（三层范围、用地布局、开发强度、高度体量风貌、拆改留、三大重点区、指标复算），对应 assumptions A-BOUNDARY-001 / A-CONTROLS-001 / A-PARCEL-001。
+- 校验：deterministic validate PASS；self_check 四门 PASS（3x KEY_AREA_PROVISIONAL）；manifest 哈希已刷新。
+
 ## v0.2 - 2026-08-11
 
 多模态媒体包（响应官方新能力 multimodal proposal presentations，PR #1574 合并后）：

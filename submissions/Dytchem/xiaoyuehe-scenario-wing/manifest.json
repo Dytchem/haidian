@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "8f7cf49b5370c6b4de0b692c59ffe75a0b6a8ee73454bec8241ddc2b2a739d7e"
+      "sha256": "62b4bc48ac842b139ee2089c2f439a301d49133218a87258e4c4c8f23d2f25f0"
     },
     {
       "path": "compliance_matrix.json",
@@ -74,7 +74,7 @@
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "42ccfe9a9584a3416394fb2d8077982ac537ce1272f05ee0227d239f7d576686"
+      "sha256": "d09b49d5ceb6b87d4c1611e329f984a1b60ed5812204847d4b9f4a3b32cd659d"
     },
     {
       "path": "report/proposal.html",
@@ -327,6 +327,12 @@
       "description_zh": "视频内容文字稿与 AI 生成声明。",
       "description_en": "Transcript and AI-generation statement.",
       "sha256": "127f9cea9506aa2d2ac169d3fa3d9923f4bda01983ffdc0ea79ff0c59eeb7133"
+    },
+    {
+      "path": "changelog.md",
+      "role": "narrative",
+      "required": true,
+      "sha256": "96605bff8acd41459ee70d43d7ec46573db8548832966e5fed71e16d9a148c06"
     }
   ],
   "validation_claim": {

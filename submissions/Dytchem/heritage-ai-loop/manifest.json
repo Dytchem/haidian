@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "99b6609a61ac431a80d0154c45499e140595f2c338754ed3462e096ec753fae5"
+      "sha256": "8443186e421826fb132ee7c62a768ddd1cb67014f8214874d95d0d7f431228eb"
     },
     {
       "path": "agent.json",
@@ -50,13 +50,13 @@
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "c4a9ec8c010d5a8efa80c3de1c3daadbe6803c6b89f21652a96bf9a2f3810a9c"
+      "sha256": "b44fa1d9d3dcc0a70b18a6154fa00130b9de755ce69f04b98d200342ba6a2f45"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "fae4dfb7e7f7f42c3ad360ae2bbac8ef7b99d2cae1b898b7a4a167daa9973659"
+      "sha256": "be5fdec9985e223178a6e95e7cce3014eeeec1d4bef60c9947ecb708f4d368b9"
     },
     {
       "path": "compliance_matrix.json",
@@ -74,7 +74,7 @@
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "dc2c62f1d1ab8d673bec8b5dc34fbc1e1cacf4ed04038193dc92b142f26df021"
+      "sha256": "0fe707171f58afdd16a5db3d8b28c40a95cae3606da3902dac9d3472a44b5541"
     },
     {
       "path": "report/proposal.html",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "d458ac2041f76a6be9a8ef64d3e2d44bb637eef6014a8c980f42cea18801280d"
+      "sha256": "7aa78e37aee18f825cb7b4e67be034c3a22e69a88196b99866c9180008c11a46"
     },
     {
       "path": "report/copyright_statement.md",
@@ -217,7 +217,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "49c349daf0b0bf48e66a7c9d8808f38099760733a1302a7fc50d8c1814c17ab3"
+      "sha256": "abf8e942a3578adc7e6c4b6391ea2a7e71a2a39a9669b420c96caae93a29854e"
     },
     {
       "path": "report/proposal.en.html",
@@ -338,7 +338,9 @@
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "medium"
+    "data_confidence": "medium",
+    "self_check_evidence": "self_check.json contains four normalized checks (DETERMINISTIC_VALIDATION/SPATIAL_REVIEW/VISUAL_PACKAGING/PROFESSIONAL_EVIDENCE) plus legacy records, all pass, produced by scripts/self_check_submission.py",
+    "readiness_contract": "persisted-self-check-v1"
   },
   "cover_image": "assets/media/heritage-turnback-poster.png"
 }

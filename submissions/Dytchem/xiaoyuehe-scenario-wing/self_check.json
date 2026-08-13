@@ -15,7 +15,9 @@
       "proposal_files": [
         "submissions/Dytchem/xiaoyuehe-scenario-wing/proposal.md"
       ],
-      "changelog_files": [],
+      "changelog_files": [
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/changelog.md"
+      ],
       "changed_files": [
         "submissions/Dytchem/xiaoyuehe-scenario-wing/agent.json",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/figures/key-areas.en.png",
@@ -28,7 +30,12 @@
         "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/figures/mobility-bluegreen.png",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/figures/site-overview.en.png",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/figures/site-overview.png",
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/media/xiaoyuehe-wing-poster.png",
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/media/xiaoyuehe-wing-teaser.md",
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/media/xiaoyuehe-wing-teaser.mp4",
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/assets/media/xiaoyuehe-wing-teaser.vtt",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/assumptions.json",
+        "submissions/Dytchem/xiaoyuehe-scenario-wing/changelog.md",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/compliance_matrix.json",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/design_depth_matrix.json",
         "submissions/Dytchem/xiaoyuehe-scenario-wing/drawings/a0-boards.en.pdf",
@@ -61,7 +68,7 @@
       "ai_package_stages": {
         "submissions/Dytchem/xiaoyuehe-scenario-wing": "formal"
       },
-      "total_bytes": 3275450,
+      "total_bytes": 5159827,
       "maintainer_bypass": false
     },
     "stderr": ""

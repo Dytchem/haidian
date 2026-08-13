@@ -30,6 +30,10 @@
         "submissions/Dytchem/heritage-ai-loop/assets/figures/mobility-bluegreen.png",
         "submissions/Dytchem/heritage-ai-loop/assets/figures/site-overview.en.png",
         "submissions/Dytchem/heritage-ai-loop/assets/figures/site-overview.png",
+        "submissions/Dytchem/heritage-ai-loop/assets/media/heritage-turnback-poster.png",
+        "submissions/Dytchem/heritage-ai-loop/assets/media/heritage-turnback-teaser.md",
+        "submissions/Dytchem/heritage-ai-loop/assets/media/heritage-turnback-teaser.mp4",
+        "submissions/Dytchem/heritage-ai-loop/assets/media/heritage-turnback-teaser.vtt",
         "submissions/Dytchem/heritage-ai-loop/assumptions.json",
         "submissions/Dytchem/heritage-ai-loop/changelog.md",
         "submissions/Dytchem/heritage-ai-loop/compliance_matrix.json",
@@ -64,7 +68,7 @@
       "ai_package_stages": {
         "submissions/Dytchem/heritage-ai-loop": "formal"
       },
-      "total_bytes": 3726652,
+      "total_bytes": 5616193,
       "maintainer_bypass": false
     },
     "stderr": ""
