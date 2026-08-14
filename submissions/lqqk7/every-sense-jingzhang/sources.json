@@ -362,6 +362,20 @@
       "license_url": "https://openai.com/policies/terms-of-use",
       "archive_url": "https://web.archive.org/web/20260813014217/https://openai.com/policies/terms-of-use/",
       "archive_snapshot_date": "2026-08-13"
+    },
+    {
+      "id": "JINGZHANG-RAILWAY-QINGLONGQIAO-NRA",
+      "title": "National Railway Administration feature: the century-old Qinglongqiao station on the Jing-Zhang Railway",
+      "publisher": "国家铁路局 (National Railway Administration of China)",
+      "url": "https://www.nra.gov.cn/tlfc/tpsy/202204/t20220405_292994.shtml",
+      "accessed_date": "2026-08-15",
+      "published_date": "2022-04-05",
+      "source_type": "official_public",
+      "archive_url": "https://web.archive.org/web/20240704004426/https://www.nra.gov.cn/tlfc/tpsy/202204/t20220405_292994.shtml",
+      "archive_snapshot_date": "2024-07-04",
+      "usage": "Public-domain historical anchor for the culture chapter. The linked NRA page (and its archived snapshot) directly supports: Zhan Tianyou leading the line from 1905, the railway as the first built by the Chinese themselves, the ren-character (人) switchback at Qinglongqiao, and the track workshop's century of continuous operation. The 1909 completion date and the 'first trunk railway designed and built by Chinese engineers' phrasing are public-domain common knowledge stated in the proposal on that basis, not attributed to this page. Used only to position the cultural narrative; carries no heritage-grade, boundary or planning conclusion. Page and snapshot verified 2026-08-15.",
+      "license": "Official public webpage; facts cited are common-knowledge public history",
+      "license_url": "https://www.nra.gov.cn/"
     }
   ]
 }

@@ -96,7 +96,7 @@
       "severity": "info",
       "target": "proposal.md / proposal.en.md",
       "source": "package-provided",
-      "message": "双语内容一致性 — bilingual content parity: overall 88%, 15/15 sections at or above floor"
+      "message": "双语内容一致性 — bilingual content parity: overall 87%, 15/15 sections at or above floor"
     },
     {
       "check_id": "PKG_CENSUS_CLAIMS_QA",
@@ -104,7 +104,7 @@
       "severity": "info",
       "target": "proposal.md, report/, assumptions.json",
       "source": "package-provided",
-      "message": "正文所述语料读数与随包 JSON 是否一致 — census claims: 14 facts in both editions and 21 context patterns across 5 shipped files, all current (corpus 793)"
+      "message": "正文所述语料读数与随包 JSON 是否一致 — census claims: 14 facts in both editions and 20 context patterns (22 occurrence(s) constrained) across 5 shipped files, all current (corpus 793)"
     },
     {
       "check_id": "PKG_MATRIX_REFS_QA",

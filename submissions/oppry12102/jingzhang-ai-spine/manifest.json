@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "1a48634d10f3cb191d1e6fd4daf5d2e1190f31ee015110363e3a09f625d99413"
+      "sha256": "41db836cc01803f20943c8533f166f9f4c896d49413632e1df980a56fac4816a"
     },
     {
       "path": "agent.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "ed1abe2e63eeace277bf6153e23dc90132bdde1d89c5eae04805d82d68e6731c"
+      "sha256": "c6fd7bd3ee04ce139a49b2b17f05e578c8755a38e64c77218cb0c5f3e7771666"
     },
     {
       "path": "compliance_matrix.json",
@@ -81,7 +81,7 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "e68bc1f1ddf04bb10627b4c3b06d852e588eb65263ac6d9a015c3d12c816b74e"
+      "sha256": "4b2124e6bbd30cbbcb4a8dbf746619ab763acb3ccbd2db3ee966997b24e576cf"
     },
     {
       "path": "report/narrative.md",
@@ -100,14 +100,14 @@
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "0ef4ecfc08dd21b47bf31562c054f417996224c9ca1e1d5e0645a94e672d5cde"
+      "sha256": "be97c5b7bf689432f1d9b17133c2fad5559b9043b65883a61ce3e6ab546daf1c"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "b39085c035f8b551ff07746908dfac8f0c1e5a4614e2c5bd65744975c06f35bb"
+      "sha256": "34c46090d6e0f815b02ded8945c75d184107a87b05e49e104e1ff0588ddc6c10"
     },
     {
       "path": "visual/index.html",
@@ -211,7 +211,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "9b41257187cd4c8b18f0a94a3f736b6be5a85b5c9f54d9d30304004202bac3ab"
+      "sha256": "378bab89ece4b8e3aed1ccb868fd66fcaddfd39619d4ff37d5cdb20b9e3219b5"
     },
     {
       "path": "report/proposal.en.html",
@@ -219,7 +219,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "6c710f82d4d0f1e510cf3c3c49f27cd5a2625044276d028bcaa9b5b9f7dd8ff8"
+      "sha256": "b1a6202a8d4ca719275bd59b763b1f4eb2a2a44cc75e415fcfbd7557d0165a47"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -227,7 +227,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "2f2f3c4b2e977562a80339f60362d20c3fd5e1bb8a5767ddbd8e86694f200af2"
+      "sha256": "df8b57ca893698eb099a2121debdad207deffc16af15586b5dba1f02d4646022"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -235,7 +235,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "5dbd836642cfe6b6bb8f70ef72ddd1ff564493d53f2f3fa58edd9b450228340d"
+      "sha256": "65c1eb5438914d78748bab265b24e66403e506583c7bbfd7453d636b9418ceb0"
     },
     {
       "path": "visual/index.en.html",

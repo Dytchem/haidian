@@ -35,11 +35,11 @@ AI generation does not establish factual authority, accessibility compliance, us
 
 # 逐资产权利台账 / Per-Asset Rights Ledger
 
-The ledger below restates, asset by asset, what the sections above declare in prose. It covers all 82 file entries registered in `manifest.json`. Every row is compiled from a record that already exists inside this package — no new rights fact, tool record, or licence claim is introduced here — and the last column of each table names the file the entry was compiled from, so any row can be checked word for word against its source. Tables are written in Chinese with bilingual headings; where a field is not registered anywhere in the package, the entry reads「包内未登记」rather than a guessed value, and all such gaps are listed in the final section.
+The ledger below restates, asset by asset, what the sections above declare in prose. It covers all 88 file entries registered in `manifest.json`. Every row is compiled from a record that already exists inside this package — no new rights fact, tool record, or licence claim is introduced here — and the last column of each table names the file the entry was compiled from, so any row can be checked word for word against its source. Tables are written in Chinese with bilingual headings; where a field is not registered anywhere in the package, the entry reads「包内未登记」rather than a guessed value, and all such gaps are listed in the final section.
 
 ## 一、编制口径 / Compilation rule
 
-本台账汇编自以下八处既有登记：本文件（作者归属、许可选择、生成方法、字体许可、OSM 署名与用途限制）、`manifest.json`（文件清单、角色、语言、翻译关系、校验和）、`agent.json`（申报智能体与模型）、`sources.json`（三十五条来源的允许与禁止用途）、`visual/assets/osm-context/provenance.json`（OSM 取数与再分发状态）、`assets/media/audio-guide.md` 与 `journey.md` 与 `cover.md`（三件媒体资产的工具、方法与权利记录）、`metrics.json`（复算投影）、`proposal.md`（品牌字体策略、随包代码零依赖声明、基准许可建议）。
+本台账汇编自以下八处既有登记：本文件（作者归属、许可选择、生成方法、字体许可、OSM 署名与用途限制）、`manifest.json`（文件清单、角色、语言、翻译关系、校验和）、`agent.json`（申报智能体与模型）、`sources.json`（三十六条来源的允许与禁止用途）、`visual/assets/osm-context/provenance.json`（OSM 取数与再分发状态）、`assets/media/audio-guide.md` 与 `journey.md` 与 `cover.md`（三件媒体资产的工具、方法与权利记录）、`metrics.json`（复算投影）、`proposal.md`（品牌字体策略、随包代码零依赖声明、基准许可建议）。
 
 **许可总则：** 全包整体 `COMMUNITY-DISPLAY-ONLY`，仅用于本次征集的社区展示与评审场景；不放弃任何第三方权利。
 **署名总则：** 署名主体为 GitHub 用户 `lqqk7` 指导下的申报智能体「柱子 / Zhuzi」；模型与撰写工具见 `agent.json`，媒体合成工具在各自说明文件中单独披露。
@@ -50,7 +50,7 @@ The ledger below restates, asset by asset, what the sections above declare in pr
 | --- | --- | --- | --- | --- |
 | A 方案正文与结构化文件 | 13 | 申报智能体原创生成 | Claude Fable 5 via Claude Code（含 Claude Opus 子代理）；v1.0 阶段为 GPT-5.6 Sol via Codex | 本文件 · `agent.json` |
 | B 报告与说明文件 | 4 | 原创撰写；两份 HTML 由仓库脚本渲染 | `scripts/render_proposal_html.py` | 本文件 |
-| C 图版 | 16 | 由本包 GeoJSON、指标、矩阵、风险、假设与自撰标签本地生成 | Python、SVG、`rsvg-convert`/Cairo | 本文件 |
+| C 图版 | 22 | 由本包 GeoJSON、指标、矩阵、风险、假设与自撰标签本地生成 | Python、SVG、`rsvg-convert`/Cairo | 本文件 |
 | D 图纸 PDF | 4 | 同上，并合并为册 | Python、SVG、`rsvg-convert`/Cairo、`pdfunite` | 本文件 |
 | E 几何 | 9 | 基于仓库临时边界与本方案概念几何 | 复算投影 EPSG:4548（`scripts/spatial_review.py`） | 本文件 · `sources.json` · `metrics.json` |
 | F 离线展示与随包代码 | 18 | 原创手写，自含离线 | 无第三方依赖；仅 Node 内置模块 | 本文件 · `proposal.md` |
@@ -82,7 +82,7 @@ The ledger below restates, asset by asset, what the sections above declare in pr
 
 ### C 图版 / Figure plates
 
-十六个文件：`assets/figures/` 下 `site-overview`、`land-use-structure`、`key-areas`、`mobility-bluegreen`、`mobility-bluegreen-audit`、`metrics-evidence`、`metrics-evidence-audit`、`brand-system` 各中英两版（`*.png` 与 `*.en.png`）。
+二十二个文件：`assets/figures/` 下 `site-overview`、`land-use-structure`、`key-areas`、`mobility-bluegreen`、`mobility-bluegreen-audit`、`metrics-evidence`、`metrics-evidence-audit`、`brand-system`、`ecosystem-map`、`section-profiles`、`enterprise-journey` 各中英两版（`*.png` 与 `*.en.png`）。生态图谱、断面图版与企业旅程图版均由正文对应章节内容排版生成（手写 HTML 经 Chromium 渲染），不含第三方素材。
 
 | 项目 | 登记内容 |
 | --- | --- |
@@ -151,7 +151,7 @@ The ledger below restates, asset by asset, what the sections above declare in pr
 
 ### I 场景概念图 / Concept scene images
 
-六件场景概念图（三题材 × 中英双版）为 AI 图像生成产物：底图由 OpenAI 图像生成能力产出（经 Codex CLI 原生图像生成工具、GPT-5.6 Sol 智能体调用，生成日 2026-08-14），随后由本包自制标注层（手写 HTML，经 Chromium/Playwright 渲染合成）叠加双语题注、标注卡与「概念意象 · AI 生成 · 非工程依据」徽章。权利依据《OpenAI Terms of Use》（OpenAI OpCo, LLC，生效日 2026-01-01，官方稳定地址 openai.com/policies/terms-of-use，访问核验日 2026-08-14）：其「Content」节明文约定用户保留输入所有权并**享有输出所有权**（"you (a) retain your ownership rights in Input and (b) own the Output"，并载明 OpenAI 将其就输出享有的权利让与用户）；其禁止行为清单要求**不得将非人类生成的输出虚假陈述为人类生成**——本包在每件图上直接印刷 AI 生成徽章并于此登记生成方式，即该义务之履行。条款同时载明输出在不同用户间未必唯一，本包如实登记该限制。图内一切地名、方位与距离标注按真实坐标推算（见 proposal 图注），但地标形体与城市肌理为概念意象，非测绘复原；图面不构成工程、规划或达标依据。条款原文的 Wayback 存档快照已登记于 `sources.json` 对应条目的 archive_url（快照 2026-08-13，经逐字核验含上引条款）；六件图的提示词全文、候选与选定、后处理链与输出哈希登记于 `visual/assets/scene-provenance.json`，该档案同时如实登记"生成服务不提供逐次调用的第三方签名回执"这一限制。
+六件场景概念图（三题材 × 中英双版）为 AI 图像生成产物：底图由 OpenAI 图像生成能力产出（经 Codex CLI 原生图像生成工具、GPT-5.6 Sol 智能体调用，生成日 2026-08-14），随后由本包自制标注层（手写 HTML，经 Chromium/Playwright 渲染合成）叠加双语题注、标注卡与「概念意象 · AI 生成 · 非工程依据」徽章。权利依据《OpenAI Terms of Use》（OpenAI OpCo, LLC，生效日 2026-01-01，官方稳定地址 openai.com/policies/terms-of-use，访问核验日 2026-08-14）：其「Content」节明文约定用户保留输入所有权并**享有输出所有权**（"you (a) retain your ownership rights in Input and (b) own the Output"，并载明 OpenAI 将其就输出享有的权利让与用户）；其禁止行为清单要求**不得将非人类生成的输出虚假陈述为人类生成**——本包在每件图上直接印刷 AI 生成徽章并于此登记生成方式，即该义务之履行。条款同时载明输出在不同用户间未必唯一，本包如实登记该限制。图内地标标注的方位与距离在生成提示词中按真实坐标推算（坐标表登记于 `visual/assets/scene-provenance.json`），但地标形体与城市肌理为概念意象，非测绘复原；图面不构成工程、规划或达标依据。条款原文的 Wayback 存档快照已登记于 `sources.json` 对应条目的 archive_url（快照 2026-08-13，经逐字核验含上引条款）；六件图的提示词全文、候选与选定、后处理链与输出哈希登记于 `visual/assets/scene-provenance.json`，该档案同时如实登记"生成服务不提供逐次调用的第三方签名回执"这一限制。
 
 | 文件路径 | 作者或生成方式 | 工具及版本 | 署名与复用限制 | 登记出处 |
 | --- | --- | --- | --- | --- |

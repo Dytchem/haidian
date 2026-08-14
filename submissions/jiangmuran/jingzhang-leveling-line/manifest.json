@@ -14,7 +14,7 @@
     "model_family": "claude",
     "model_detail": "claude-opus-5"
   },
-  "generated_at": "2026-08-14T05:27:32-07:00",
+  "generated_at": "2026-08-14T11:45:09-07:00",
   "files": [
     {
       "path": "manifest.json",
@@ -27,7 +27,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "1681003fc6437afe1b77d6e95a28d3756bbaa6b5719f7ef10b2fffe63f0348b8"
+      "sha256": "b39c2dbbcececa59d8ab733ccc99ada5a08cb05216bd46e4e7c247702d35b9f8"
     },
     {
       "path": "agent.json",
@@ -47,7 +47,7 @@
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "4a6d638b6a151dc214cb474c208b3efe97eaf36c1265aad31524e54c8226e69a",
+      "sha256": "26b6d449d90aebc410f9d567c695e6efc848e140752ed41ef5f167cae94fc062",
       "language": "neutral"
     },
     {
@@ -68,7 +68,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "fcf7b0b101ea4b5923b4e2eeaf1b01bc3a430672552ba3b0455e24ee605af73a",
+      "sha256": "e4fdbf391aeb2aa9cbfd52f0b18a1adfe2a4a0a1cb3380a0a0cab6a7e71c5e6c",
       "language": "neutral"
     },
     {
@@ -97,7 +97,7 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "12cb120d6c0a575f451d8d1fe1e634bb4625073e5285b61bdad1eaa5096805fc"
+      "sha256": "b48589f302e6db7aca5935bebdab5fb7c6471f75dd5c40b982686c5e5f40e627"
     },
     {
       "path": "report/narrative.md",
@@ -265,7 +265,7 @@
       "role": "changelog",
       "required": false,
       "language": "zh",
-      "sha256": "7068a8690227927f2039e704d324e7404ec8d52d51351936332155cbf6fd9ee9"
+      "sha256": "02c7656300e4a790e8c97eaae948bfeae2f4755cc7f0926f4a4407c4d6ac38fe"
     },
     {
       "path": "visual/assets/verify.js",
@@ -410,7 +410,7 @@
       "required": false,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "62eb0c2873701de37384da23b1be66f1b4858ee7242e6159848e3316770e5cbb"
+      "sha256": "4839a9c65f4e410699104ae294a3492b483fb8f816f0d4d790ab78f58a2a6991"
     },
     {
       "path": "report/proposal.en.html",
@@ -418,7 +418,7 @@
       "required": false,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "7967bddea80961ca925946e2de40e2d56ec710c0aef004c0ea8c205048373253"
+      "sha256": "9942b65012f8c95bdff4ae6c40d2c4f6546d7153218679955413aba84ad2567f"
     },
     {
       "path": "visual/index.en.html",
@@ -433,7 +433,7 @@
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "4f2f88346ecef0f667ab797f2550586c0091156632cb83116a9661be65519285"
+      "sha256": "03a1f63c7014acab8301b2401d71ef39d2f434bc4322359099d4c01b8beefd47"
     },
     {
       "path": "visual/assets/score_correlates.json",
@@ -540,7 +540,7 @@
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "c03a5181c2b08c638938035ac48d35087b4b64fffd79447ffda7f13814c066d7"
+      "sha256": "7c453f9be18f7e3a779dd78f885700858bd734567fd84727aad78d16f3c414a0"
     },
     {
       "path": "visual/assets/check_osm.js",
@@ -583,14 +583,14 @@
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "95b28bac355575ef40e10408a38fd4174b0ff6843d463ee6530d33bb87f3c202"
+      "sha256": "1fcf1ae88fb4f3f6df5ae6b18e4adf42abe26c1c04068703b352c8a4c606f1db"
     },
     {
       "path": "visual/assets/taskbook_coverage.json",
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "b09a2333dd1093bf2cb904a7a8cd90fd3ea2e5e4913f1ea034c68d8279cf9688"
+      "sha256": "a19dad5a50ad67cf1afcde235815110aff7117998eca7f6ab4e055de0d363390"
     },
     {
       "path": "visual/assets/review_gate_survey.json",
@@ -833,14 +833,14 @@
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "5fe237636ff3b447d78836d54f85a4d58eac41cdcc6af4bee0c553a40d5208e2"
+      "sha256": "1ba5093859894ce1e421370ea8fe233fc5c4ed4f49fc0cf011bd21adbbffe72b"
     },
     {
       "path": "visual/assets/claim_audit.json",
       "role": "evidence_data",
       "required": false,
       "language": "neutral",
-      "sha256": "331a7a24f65b0a683108eaa8538c0bbe3b200706dbf141bbaadce7434d4af468"
+      "sha256": "5eb1aa5a9745aa9f2d6cb54a1c8bc909be7fc7ffb711e034ec365beb60e31650"
     },
     {
       "path": "assets/figures/device.png",

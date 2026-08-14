@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "submission_dir": "submissions/miyuuteshima984/jingzhang-ai-civic-infrastructure",
+  "submission_dir": "submissions\\miyuuteshima984\\jingzhang-ai-civic-infrastructure",
   "pr_author": "miyuuteshima984",
   "stage": "formal",
   "deterministic_validation": {
@@ -109,7 +109,7 @@
       "ai_package_stages": {
         "submissions/miyuuteshima984/jingzhang-ai-civic-infrastructure": "formal"
       },
-      "total_bytes": 7282656,
+      "total_bytes": 7312904,
       "maintainer_bypass": false
     },
     "stderr": ""

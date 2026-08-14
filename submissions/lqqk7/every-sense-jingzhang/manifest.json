@@ -12,9 +12,9 @@
     "agent_name": "柱子 / Zhuzi",
     "model": "Claude Fable 5 via Claude Code",
     "model_family": "claude",
-    "model_detail": "v1.0 scaffolded and authored with OpenAI GPT-5.6 Sol via Codex; v2.0-v5.16 iterations authored with Anthropic Claude Fable 5 via Claude Code with Claude Opus subagents; audio narration synthesized with MiniMax speech-2.8-hd (disclosed in assets/media transcripts)"
+    "model_detail": "v1.0 scaffolded and authored with OpenAI GPT-5.6 Sol via Codex; v2.0-v5.20 iterations authored with Anthropic Claude Fable 5 via Claude Code with Claude Opus subagents; audio narration synthesized with MiniMax speech-2.8-hd (disclosed in assets/media transcripts)"
   },
-  "generated_at": "2026-08-12T11:56:14Z",
+  "generated_at": "2026-08-14T14:42:57Z",
   "files": [
     {
       "path": "manifest.json",
@@ -26,19 +26,19 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "460086546e8091e23762d72a3bc3c4e00abfe296a90b003678d97ba85e048c39"
+      "sha256": "62d9f41998accf4a608063a5f66ae6fa26b33108a7ea4fd355fcf12c035c7b86"
     },
     {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
-      "sha256": "64e20b83273bcc1ed87fc2ac64ce9f00f2a09ead262a3263fe3cdded60ee65f2"
+      "sha256": "685ff58432f5e65f9d44254b5658bdb4efe535ac8a862abd06c08f28704646d4"
     },
     {
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "6f57e563e5939e629ffa49c8cfe5bf47540e97142b5cfa10deb3823616e7273a"
+      "sha256": "41f661462005681dbab91d64b3af7284b080dfe4d0f2001ef5b92ee148d0735f"
     },
     {
       "path": "assumptions.json",
@@ -50,19 +50,19 @@
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "1cd59d0fad0a8017ed0cdae7fd249e2567b0668f9a75287beed76e65e30a4d8e"
+      "sha256": "28f11b17f6bb3cfcff473c41572bdd074752d64ee6cbc11fbb8d5a20bcee1d3a"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "106cb42ce420046a823c3947105dfaeee21fd8176178d7d6b6763a0a960f92af"
+      "sha256": "b45156f73d0a0f8416285a873eaabf78c66ad039c53b1c0d4afc47a8fbd4c958"
     },
     {
       "path": "compliance_matrix.json",
       "role": "compliance_matrix",
       "required": true,
-      "sha256": "d787325d1e2c5bf63a7a0529b60818e292607ea032504de08a2fe9d3c8108dc6"
+      "sha256": "b11e5a90e1c376fae4397b20096ed25ea2779780cb62c4d439104399a8bf61e8"
     },
     {
       "path": "standard_matrix.json",
@@ -88,40 +88,40 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "90e9901cfa3e89f21ec8ff9ef6219a7aad25729c3bfa1badca79d8974f7bb144"
+      "sha256": "4774e8d454f16db6603f8a771bb9edbe4d7c9dab467de7567a8696d97e7ab542"
     },
     {
       "path": "report/narrative.md",
       "role": "narrative",
       "required": false,
-      "sha256": "1c57abbf7f5957a440f0ecb27d25d2cb974d74241bbc3823f80ce0858f88cdf2"
+      "sha256": "e2b7ca53e4fa4b4ae3da3add78a64b98d04e52b8286eea5d9f0d6adb245496f8"
     },
     {
       "path": "report/copyright_statement.md",
       "role": "copyright_statement",
       "required": true,
-      "sha256": "603027180823fb0f052337fd6d9cfb186f5409b52ff94047a5e15820845d8bfc"
+      "sha256": "6084037ebb90bbe4ac565732ec2effaa053e9b59f8e98f675e309aa03e51aa0c"
     },
     {
       "path": "drawings/a3-booklet.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "5c29f25c72464b26f55c6dba282a6d9fa55e81cc4f9fc57f8f3e0757223aab45"
+      "sha256": "783debd374d383234ef0079e4a689608fe60219186d66c811fe2a2981842cea1"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "d75e3ff90c86eec4ab5fe29d4cce9aafbaaa8537d2b026e7e17f0cf6914b99e2"
+      "sha256": "19f7fe1fd364351a041d53eee5d50934f3f77febed802d17bd7cafd7113de922"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "39bba95d43bd1bd2433d1afe6e3f7ea4d8c99a38b3ce54e457e77a456aec6fe9"
+      "sha256": "1985b8d25a7354f1396e4198f6c701a4b0cdfdf58d8554d3f79de7d4b87c9245"
     },
     {
       "path": "assets/figures/key-areas.png",
@@ -142,7 +142,7 @@
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "38edad14d23fcec574dec85d591d6df7111efd47ba9163303d367bd615faf9c3"
+      "sha256": "9e54abeab8692eeabcbcdad51e1b512630cb23d31890772a0c5cbfb670880c41"
     },
     {
       "path": "assets/figures/mobility-bluegreen.png",
@@ -218,7 +218,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "2d4f80a8e803dca00cf5939e63fad63a22e74592735779da13d6aaffa1b1d1fa"
+      "sha256": "62a6bf39c478bba7d15a4103438d0c959ed3596565880a5d91de0ea01fd72f0a"
     },
     {
       "path": "report/proposal.en.html",
@@ -226,7 +226,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "27c7108fa5556012fe042a17690c3abc0b18c74b60cdfafb981eb60a2dd19d4c"
+      "sha256": "1ee6ff0c56b732c4e8db11942c786978131bc3c7d42c645519cd19f82483ea72"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -234,7 +234,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "cef475f4d6744ef69600403480f23103be29facee14de994b2d2195cdc12ebe7"
+      "sha256": "59c0c5b213847a21e93b5fa2efc60e19a56693c4b3727e9fcc7f6d7db0162408"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -242,7 +242,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "69b5180ef1ad8564c9c27363382287f63dd8c35ed680fa947c3b33e388209d90"
+      "sha256": "358502eca8043de17bc03ba374734be44ad1be66dda2a8d986fb2e8d99595588"
     },
     {
       "path": "visual/index.en.html",
@@ -250,7 +250,7 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "838222599ca87176e180ea8adf210d51510973470d148597a892acc7b4b67978"
+      "sha256": "660390147fdc12ac0886e94eb3fa15db364a144dd60941c4cd0f456df217c288"
     },
     {
       "path": "assets/figures/key-areas.en.png",
@@ -274,14 +274,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/metrics-evidence.png",
-      "sha256": "78bfd0f8ac5c4d4568b22b382f1cc1780733461a7e7072b6b9c4c888baa66543"
+      "sha256": "2a8c3b1922f2466b166a913c4d7c6f431c877d607795b459fe4bf6aec670f867"
     },
     {
       "path": "assets/figures/metrics-evidence-audit.png",
       "role": "proposal_figure",
       "required": false,
       "language": "zh",
-      "sha256": "7f975c694cca005b5d4e0710c0a1ab69a13cac0b5ed6c4560ad17649e7a742ca"
+      "sha256": "ff2779e818c69bb4d1d6aee4a49d4c638e3b20c03d2fc9fb957d460c1b29f495"
     },
     {
       "path": "assets/figures/metrics-evidence-audit.en.png",
@@ -289,7 +289,52 @@
       "required": false,
       "language": "en",
       "translation_of": "assets/figures/metrics-evidence-audit.png",
-      "sha256": "7b936a61b6ad98906c6965a1f51a68fda3e45fde93a01802d0eaec1f21738a15"
+      "sha256": "ef8771819183a5edbcf49e5be685ad039fb2e7d6ddcef3f8fc4d8ea16a9cd64b"
+    },
+    {
+      "path": "assets/figures/ecosystem-map.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "3a09f367f6bc5d138b4ded91f1c3944fd523a13959b2d72cc0ab997a2f98439e"
+    },
+    {
+      "path": "assets/figures/ecosystem-map.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/ecosystem-map.png",
+      "sha256": "4429697ffedb39c4a023710b40215f10cbc2447a2ae8df91d060727bfb6c7956"
+    },
+    {
+      "path": "assets/figures/section-profiles.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "eaa5b714634b025b20ecbdad8861d96b39b77cf6613560605502ed0d36d46702"
+    },
+    {
+      "path": "assets/figures/section-profiles.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/section-profiles.png",
+      "sha256": "75777e1c0ef254180d84adb2ef3a6e363120c9e4521eddbb3974d908aa78625c"
+    },
+    {
+      "path": "assets/figures/enterprise-journey.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "7203fd404c5f4dfc67e26243bceac711bd778a016b89850d46beaa61f45a03ba"
+    },
+    {
+      "path": "assets/figures/enterprise-journey.en.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "en",
+      "translation_of": "assets/figures/enterprise-journey.png",
+      "sha256": "b672eaff3b5cbc315773a7b8de04e8005a43d0da4eb86c68e3b58698d11a7ea9"
     },
     {
       "path": "assets/figures/mobility-bluegreen.en.png",
@@ -319,7 +364,7 @@
       "role": "proposal_figure",
       "required": false,
       "language": "zh",
-      "sha256": "343d6c7cbaf6be3376327a51ac1393309fd597207e5b92d5f37c9139592ab101"
+      "sha256": "52b249f32f331f1f28269922512c3034e16ddaf4cb220dcfe3425631b4c0f987"
     },
     {
       "path": "assets/figures/scene-dual-state.en.webp",
@@ -327,14 +372,14 @@
       "required": false,
       "language": "en",
       "translation_of": "assets/figures/scene-dual-state.webp",
-      "sha256": "d6361d7575d73cd8a5a9e39cbfbfa3be02bbae154e3b9bb7909cf947f8fb3ec8"
+      "sha256": "788a53ab616b0a4daee552b8720db76897295c6b0baa7e47a34cfdab5a0d66c5"
     },
     {
       "path": "assets/figures/scene-interface-yard.webp",
       "role": "proposal_figure",
       "required": false,
       "language": "zh",
-      "sha256": "bb402c82480482c7a91aeb1e05a8d0ea1792c1c8fec0e541c38f9cbc8928826c"
+      "sha256": "26da5b1616b96d212809ff43a9ea308b2af599590e1368c932925a71a6359255"
     },
     {
       "path": "assets/figures/scene-interface-yard.en.webp",
@@ -342,14 +387,14 @@
       "required": false,
       "language": "en",
       "translation_of": "assets/figures/scene-interface-yard.webp",
-      "sha256": "cacf019a84f4fd2ec85d8f302dac39b5ce02604ee419d88f6be7645c7d2963ae"
+      "sha256": "f21f4169a351c36af54019beba0325c2d57239f2f54f3a83172ea00205d7a774"
     },
     {
       "path": "assets/figures/scene-corridor-aerial.webp",
       "role": "proposal_figure",
       "required": false,
       "language": "zh",
-      "sha256": "9db04a184b8cfa555644caec5033876cb9b633cb86355ab0b687f390fc0a51ff"
+      "sha256": "f4600e56e6978ed0b2a13e951b56d20d7b58bc51681da95d9929d34954ec0679"
     },
     {
       "path": "assets/figures/scene-corridor-aerial.en.webp",
@@ -357,7 +402,7 @@
       "required": false,
       "language": "en",
       "translation_of": "assets/figures/scene-corridor-aerial.webp",
-      "sha256": "c7eff7c450b08e65ec7e2deacf77a646a234415ef3dfac8140b38d2fd9d23298"
+      "sha256": "e7da962be9870cbf8f43e14714398b0fcc53a1a212036eaaacb8e5f4117e1aa5"
     },
     {
       "path": "assets/figures/site-overview.en.png",
@@ -400,7 +445,7 @@
       "path": "changelog.md",
       "role": "changelog",
       "required": false,
-      "sha256": "2ffa65834a9d1d69b855447c0ceb36e5c25aafdc6cce51752709b798e2cca33a"
+      "sha256": "44e524b19f357e5d72de65f28af6557430655c7d5838a188aaec9b12ee79c50f"
     },
     {
       "path": "assets/media/cover.webp",
@@ -532,7 +577,7 @@
       "language": "neutral",
       "title_zh": "伦理与同意协议包（模板 · 未执行）",
       "title_en": "Ethics and consent protocol pack (templates, not executed)",
-      "sha256": "be11b607996eccbf08f0e89647389671b8d3b4c85e283967c9e07c5eb299f4fb"
+      "sha256": "ed09f25d9c1fba6ac1d06405d5418d4b1c3d718705cf918438fa6898b695fad2"
     },
     {
       "path": "visual/assets/qa-proofing-record.json",
@@ -541,7 +586,7 @@
       "language": "neutral",
       "title_zh": "输出质量校样与可及性走查记录（方案方自查）",
       "title_en": "Output Proofing and Accessibility Walkthrough Record (Proposer's Self-Check)",
-      "sha256": "c977bc6e3da2023c71d1012d13ad0785703c8cfb55f3ae15e1cd196a1d4d70e9"
+      "sha256": "a7bf39a8ee6ae09b1c0f36f6f0d04e36a597889697ae5982f4ba7849add32182"
     },
     {
       "path": "visual/assets/scene-provenance.json",
@@ -550,7 +595,7 @@
       "language": "neutral",
       "title_zh": "场景概念图生成档案（提示词全文、工具链、输出哈希）",
       "title_en": "Concept Scene Image Provenance (full prompts, tool chain, output hashes)",
-      "sha256": "7fa77e267c6a11d644bb524e0604db6b1ec0ee24c0f2c8bb9fe871a9180b296b"
+      "sha256": "8334cefd6db49420e451a1373fe42ba3e173905288b437be71af20fee4790ff8"
     },
     {
       "path": "visual/assets/seb-spec.json",
@@ -577,7 +622,7 @@
       "language": "neutral",
       "title_zh": "SEB 桌面推演正反样例十二条",
       "title_en": "SEB tabletop fixtures, five positive and seven negative",
-      "sha256": "38ab51c275e71af27c574880c87a6f98ed5d8f8506ee44ed6d321b6acc01078a"
+      "sha256": "ef0abe713b9aef20213b891a829c4b27e1259cb414ae73f17c3cbcba888db0d7"
     },
     {
       "path": "visual/assets/seb-change-receipt-sample.json",

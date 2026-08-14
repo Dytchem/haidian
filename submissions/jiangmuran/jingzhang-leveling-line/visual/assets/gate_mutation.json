@@ -52,6 +52,66 @@
       "why_en": "Pointing E90's question at the prose turned up exactly this one, and this one is an instruction **for someone else to carry out**: the row exists because the field's qualitative 「noise nuisance」 cannot determine exceedance, and 「use the national standard value」 with no standard named cannot either. The package names law, article and a resolving tag everywhere else."
     },
     {
+      "id": "M21",
+      "gate": "figure_citation_qa.py",
+      "target": "proposal.en.md",
+      "caught": true,
+      "exit_code": 1,
+      "named_the_damage": true,
+      "what_zh": "把英文版里对 `gate_mutation.json` 的唯一一次指名删掉，中文版保持不动。",
+      "what_en": "Delete this edition's only mention of `gate_mutation.json`, leaving the Chinese one intact.",
+      "why_zh": "E93 的三处缺口正是这样躲过去的：清单只有七项，而漏掉的三份不在清单上，其中最大的一份只在中文里出现过。**`scripts/review_submission.py` 根本不读 `visual/assets/`**——正文里的一句话是评审得知这些文件存在的唯一途径，若删掉一句而闸门不响，这条唯一途径就没有任何东西守着。",
+      "why_en": "This is how E93's three gaps slipped through: the list held seven names and the three missing files were not on it, the largest of them present in Chinese only. **`scripts/review_submission.py` does not read `visual/assets/` at all**, so a sentence in the prose is the only route by which a reviewer learns these exist — and if one can be deleted without objection, nothing guards that route."
+    },
+    {
+      "id": "M22",
+      "gate": "computed_value_qa.py",
+      "target": "metrics.json",
+      "caught": true,
+      "exit_code": 1,
+      "named_the_damage": true,
+      "what_zh": "把 metrics.json 里的勘误条数改回 92，而随包 errata.json 与两版正文都是 93。",
+      "what_en": "Set the shipped errata count back to 92 while errata.json and both editions of the prose say 93.",
+      "why_zh": "这正是本包实际发出去的状态。`metrics.json` 与 `proposal.md` **同在评审模型整份读取的九个文件里**，所以这处矛盾不需要评审多打开任何东西就能看见。而它不是笔误，是次序：十一个指标数的是随包产物，而那些产物都在 `recompute_metrics.py` 之后才写出来。若这一处能被改回而没有东西反对，那道次序就没有任何东西守着。",
+      "why_en": "This is the state the package actually shipped in. `metrics.json` and `proposal.md` are **both among the nine files the review pipeline reads whole**, so the contradiction needed no extra file to become visible. It was not a typo but an ordering: eleven metrics count shipped artifacts, and every one of those artifacts is written after `recompute_metrics.py` runs. If it can be set back with nothing objecting, nothing guards that ordering."
+    },
+    {
+      "id": "M23",
+      "gate": "census_claims_qa.py",
+      "target": "proposal.en.md",
+      "caught": true,
+      "exit_code": 1,
+      "named_the_damage": true,
+      "what_zh": "把英文摘要里的「184→793 proposals」改成一句不带数字的说法，句子照样成立，而守着它的那条模式从此匹配不到任何东西。",
+      "what_en": "Reword the English summary so the pattern watching it matches nothing. The sentence stays true and readable; the check simply stops running.",
+      "why_zh": "本闸门的十四条 fact 要求「必须找得到」，而二十一条 context 模式约束的是「每一次出现都必须等于当前值」——**零次出现就是零次约束**，循环根本不进入，而汇总行照旧写着「21 条模式」。三条已经这样悄悄失效了。若人为再造一条而闸门不响，这道闸门报出的数就只是它自己声明的条数，不是它做过的功。",
+      "why_en": "This gate's fourteen facts must each be *found*; its context patterns instead constrain every occurrence of a phrasing — and **zero occurrences is zero constraint**. The loop never runs and the summary keeps reporting the number of patterns as though each had done work. Three had already fallen silent this way. If a fourth can be created deliberately without objection, the gate's headline number is a count of its own declarations, not of anything it checked."
+    },
+    {
+      "id": "M25",
+      "gate": "claim_audit_qa.py",
+      "target": "proposal.en.md",
+      "caught": true,
+      "exit_code": 1,
+      "named_the_damage": true,
+      "what_zh": "只改英文版里的一个毫米尺寸（2,400 → 2,040 mm），中文版不动。",
+      "what_en": "Change one millimetre dimension in the English edition only (2,400 to 2,040 mm), leaving the Chinese untouched.",
+      "why_zh": "加 `mm` 之前，这一改动**任何闸门都看不见**：该闸门的单位表有十个单位而不含 mm，`m\\b` 又匹配不到 mm 的第二个 m，于是每版二十八处毫米量——FIG.24 的设备包络、KIT 标石、读数牌字高、架站圈——全部在检查之外，而汇总行读起来像是覆盖了正文的量。这些恰是 E90 与 E92 动过的数，也就是全包最常被改的尺寸。",
+      "why_en": "Before `mm` was added this edit was **invisible to every gate**: the vocabulary held ten units and not that one, and `m\\b` cannot match the second m, so twenty-eight millimetre measurements per edition — the FIG.24 envelope, the KIT stone, the plate cap heights, the setup circle — sat outside a check whose headline read as covering the prose's measurements. Those are the numbers E90 and E92 turned on, which makes them the most-edited dimensions in the package."
+    },
+    {
+      "id": "M26",
+      "gate": "forward_reference_qa.py",
+      "target": "proposal.md",
+      "caught": true,
+      "exit_code": 1,
+      "named_the_damage": true,
+      "what_zh": "删掉正文里对机制第 4 条那句「（完整定义见后文）」，句子照样通顺、引用照样解析得到，只是它从此**默不作声地指向后文**。",
+      "what_en": "Delete the 「full definition below」 note from a body citation of rule 4. The sentence stays grammatical and the reference still resolves; it simply points forward in silence.",
+      "why_zh": "**本条此前被本包公布为「无法用变异证明」，理由是「这类缺陷是方向问题，需要重排而不是替换」。那条理由说的是一种做法，不是这道闸门。** 该引用之所以合法，正因为它自报了方向；删掉自报，就用一次替换造出了同一个缺陷。这与 M23 关掉 `census_claims_qa` 的「无法证明」是同一种怀疑：**先问那条理由讲的是闸门，还是只是当初想到的那一种打法。**",
+      "why_en": "**This gate was published as unprovable by mutation, on the reason that the defect is a direction and needs a reordering rather than a swap. That reason described one approach, not the gate.** The citation is lawful only because it announces its direction; deleting the announcement produces the same defect with a single swap. Same suspicion that closed census_claims_qa with M23: ask whether a published reason describes the gate or merely the first tactic tried."
+    },
+    {
       "id": "M2",
       "gate": "assumption_refs_qa.py",
       "target": "metrics.json",
@@ -247,15 +307,17 @@
       "why_en": "This package checks its own drawings with the legible-height ratio and reports a 4.73 mm minimum, all passing. **FIG.27 has just pointed that same ratio at the plate** — which makes whether the ratio itself has ever been shown to fail a question that has to be answered."
     }
   ],
-  "caught": 20,
+  "caught": 25,
   "survived": 0,
   "gates_proven_able_to_fail": [
     "accessibility_qa.py",
     "assumption_refs_qa.py",
+    "census_claims_qa.py",
     "cjk_leak_qa.py",
     "claim_audit_qa.py",
     "computed_value_qa.py",
     "figure_citation_qa.py",
+    "forward_reference_qa.py",
     "markdown_structure_qa.py",
     "matrix_refs_qa.py",
     "overflow_qa.py",
@@ -264,10 +326,8 @@
     "stale_corpus_qa.py"
   ],
   "gates_not_covered": {
-    "gate_mutation_qa.py": "this file itself — it cannot mutate its own detection with a byte-swap, so instead it runs a control mutation nothing should catch and refuses to continue if that comes back caught; see `assert_harness_can_report_survival`",
-    "census_claims_qa.py": "its expected values come from files a mutation would have to damage in step, which tests the harness rather than the gate",
-    "forward_reference_qa.py": "the defect is a *direction* — a reference that resolves and points the wrong way — which needs a reordering, not a swap"
+    "gate_mutation_qa.py": "this file itself — it cannot mutate its own detection with a byte-swap, so instead it runs a control mutation nothing should catch and refuses to continue if that comes back caught; see `assert_harness_can_report_survival`"
   },
-  "coverage_note_zh": "**覆盖率的分母写在这里，而且是读出来的不是写死的。** 本包共 15 道闸门，其中 12 道已被证明会失败；其余 3 道没有，理由逐条列出而不是省略——一个不写分母的覆盖声明，正是本包在别人包里、以及两次在自己包里查出的那种缺陷。",
-  "coverage_note_en": "**The denominator is written down, and it is read rather than retyped.** Of this package's 15 gates, 12 have been shown capable of failing and 3 have not, each with its reason stated rather than omitted — a coverage claim with an unstated denominator is the defect this package keeps finding in other people's work and, twice, in its own."
+  "coverage_note_zh": "**覆盖率的分母写在这里，而且是读出来的不是写死的。** 本包共 15 道闸门，其中 14 道已被证明会失败；其余 1 道没有，理由逐条列出而不是省略——一个不写分母的覆盖声明，正是本包在别人包里、以及两次在自己包里查出的那种缺陷。",
+  "coverage_note_en": "**The denominator is written down, and it is read rather than retyped.** Of this package's 15 gates, 14 have been shown capable of failing and 1 have not, each with its reason stated rather than omitted — a coverage claim with an unstated denominator is the defect this package keeps finding in other people's work and, twice, in its own."
 }
