@@ -1,0 +1,778 @@
+{
+  "schema_version": "0.1.0",
+  "items": [
+    {
+      "item_id": "existing_conditions_diagnosis",
+      "title_zh": "现状诊断图与资料缺口",
+      "professional_dimension": "规划",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "设计依据与资料清单"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "site_area_sqm"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT",
+        "BOUNDARY-SOURCE",
+        "SOURCE-REGISTRY"
+      ],
+      "assumption_ids": [
+        "A-BOUNDARY-001",
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "设计依据章节列出9条来源和8条假设，参数置信度表区分A/B/C三级证据；site_boundary标注provisional_constraint"
+    },
+    {
+      "item_id": "three_level_scope_framework",
+      "title_zh": "三层范围工作框架",
+      "professional_dimension": "规划",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "三层范围工作框架"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001",
+        "key_areas.geojson#PROV-KEY-001"
+      ],
+      "metric_refs": [
+        "site_area_sqm",
+        "key_area_count",
+        "key_area_total_sqm"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT"
+      ],
+      "assumption_ids": [
+        "A-BOUNDARY-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "三层范围章节用表格映射统筹研究(43.6km²)/总体设计(11.4km²)/重点区域(368.4ha)到章节、图层和指标"
+    },
+    {
+      "item_id": "overall_spatial_structure",
+      "title_zh": "总体空间结构",
+      "professional_dimension": "城市设计",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "统筹研究范围产业与未来城市研究",
+        "总体设计范围城市更新与控规深度城市设计"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "land_use.geojson#LU-001",
+        "roads.geojson#ROAD-001"
+      ],
+      "metric_refs": [
+        "land_use_coverage_ratio"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "\"一带三核两翼一环\"空间结构在统筹研究章节提出，用地/建筑/道路/绿地/公共空间图层共同表达"
+    },
+    {
+      "item_id": "land_use_layout",
+      "title_zh": "用地布局",
+      "professional_dimension": "规划",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "用地、建筑规模与拆改留方案"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "land_use.geojson#LU-001"
+      ],
+      "metric_refs": [
+        "land_use_parcel_count",
+        "land_use_coverage_ratio"
+      ],
+      "source_ids": [
+        "SITE-PACKAGE"
+      ],
+      "assumption_ids": [
+        "A-BUILDING-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "14宗用地完整覆盖边界，覆盖率100%；用地比例(AI研发30%/绿地35%/居住15%等)为B级概念参数"
+    },
+    {
+      "item_id": "development_intensity_controls",
+      "title_zh": "开发强度或待确认控规条件",
+      "professional_dimension": "控规",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "用地、建筑规模与拆改留方案"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "floor_area_ratio"
+      ],
+      "source_ids": [
+        "SITE-PACKAGE"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001",
+        "A-BUILDING-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "容积率为unknown(待控规确认)；用地比例为B级概念参数；高度分三档(60-80m/3-5层/80-100m)"
+    },
+    {
+      "item_id": "height_massing_character",
+      "title_zh": "建筑高度、体量与风貌控制",
+      "professional_dimension": "建筑",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "重点区域详细设计"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "key_areas.geojson#PROV-KEY-001"
+      ],
+      "metric_refs": [
+        "building_height_max_m"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-BUILDING-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "众智园沿河60-80m/内部4-6层；原点社区3-5层近校/6-8层骨干；大钟寺站80-100m TOD/外围6-8层"
+    },
+    {
+      "item_id": "retain_renovate_demolish",
+      "title_zh": "建筑拆改留分类",
+      "professional_dimension": "建筑",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "用地、建筑规模与拆改留方案",
+        "重点区域详细设计"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "buildings.geojson#BLDG-001"
+      ],
+      "metric_refs": [
+        "building_footprint_area_sqm",
+        "building_count"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT"
+      ],
+      "assumption_ids": [
+        "A-BUILDING-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "保留~35%/改造~40%/新建~25%(概念假设)；大钟寺文保区保留~15%；待质量鉴定和结构评估"
+    },
+    {
+      "item_id": "traffic_rail_slow_parking",
+      "title_zh": "道路、轨道、慢行与停车组织",
+      "professional_dimension": "交通",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "交通、轨道、市政与公共服务设施"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "roads.geojson#ROAD-001",
+        "public_space.geojson#PUBLIC-001"
+      ],
+      "metric_refs": [
+        "road_network_total_length_m"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "慢行主轴9km+3条横向联系+大钟寺TOD；关键断点北五环/五道口/大钟寺；先期缝合2-3处"
+    },
+    {
+      "item_id": "municipal_new_infrastructure",
+      "title_zh": "市政与新型基础设施策略",
+      "professional_dimension": "市政",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "交通、轨道、市政与公共服务设施"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "constraints.geojson#CONSTRAINTS"
+      ],
+      "metric_refs": [
+        "constraint_count"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "端侧算力5-10节点(500m半径)+AI服务站(800m)+分布式能源；管线/防洪资料缺失列为深化前置"
+    },
+    {
+      "item_id": "blue_green_public_space",
+      "title_zh": "蓝绿系统与公共空间",
+      "professional_dimension": "景观",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "蓝绿空间、公共空间与城市风貌"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "green_space.geojson#GREEN-001",
+        "public_space.geojson#PUBLIC-001"
+      ],
+      "metric_refs": [
+        "green_space_area_sqm",
+        "green_ratio",
+        "public_space_area_sqm",
+        "public_space_ratio"
+      ],
+      "source_ids": [
+        "OFFICIAL-ANNOUNCEMENT"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "一轴三廊多节点：遗址公园9km+清河/小月河/校区绿廊；绿地率48.7%；慢行蓝绿重叠≥60%"
+    },
+    {
+      "item_id": "three_key_area_detailed_design",
+      "title_zh": "三大重点片区详细设计",
+      "professional_dimension": "城市设计",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "重点区域详细设计"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "key_areas.geojson#PROV-KEY-001",
+        "key_areas.geojson#PROV-KEY-002",
+        "key_areas.geojson#PROV-KEY-003"
+      ],
+      "metric_refs": [
+        "zhongzhiyuan_area_sqm",
+        "beijing_ai_origin_area_sqm",
+        "dazhongsi_area_sqm"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-DAZHONGSI-001",
+        "A-BUILDING-001"
+      ],
+      "self_check_ids": [
+        "spatial_review"
+      ],
+      "evidence_summary_zh": "众智园(192.9ha)花园型全栈创新+原点社区(104.3ha)近校转化+大钟寺(72.1ha)城市型智能经济；各有定位/建筑/空间/AI场景/实施项目"
+    },
+    {
+      "item_id": "renewal_project_list",
+      "title_zh": "更新项目清单",
+      "professional_dimension": "实施",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "更新项目清单、实施政策与分期计划"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "phasing.geojson#PHASE-001"
+      ],
+      "metric_refs": [
+        "renewal_project_count",
+        "phasing_count"
+      ],
+      "source_ids": [
+        "PROCESSED-FACT-PACK"
+      ],
+      "assumption_ids": [
+        "A-INVESTMENT-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "JZ-01至JZ-06六个项目含位置/类型/依赖/分期/投资/指标；每个须通过四闸G0-G3放行"
+    },
+    {
+      "item_id": "phasing_implementation",
+      "title_zh": "分期实施计划",
+      "professional_dimension": "实施",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "更新项目清单、实施政策与分期计划"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "phasing.geojson#PHASE-001"
+      ],
+      "metric_refs": [
+        "phasing_count",
+        "four_gate_field_count",
+        "four_gate_halted_count"
+      ],
+      "source_ids": [
+        "PROCESSED-FACT-PACK"
+      ],
+      "assumption_ids": [
+        "A-GATE-001",
+        "A-OPERATION-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "近期(1-3年)轻量启动+中期(3-7年)三区成型+远期(7-15年)生态与话语权；每阶段设Go/No-Go(G2闸)"
+    },
+    {
+      "item_id": "metrics_recalculation",
+      "title_zh": "指标复算",
+      "professional_dimension": "校核",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "指标体系、面积复算与合规矩阵"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson",
+        "land_use.geojson",
+        "green_space.geojson",
+        "public_space.geojson",
+        "buildings.geojson",
+        "roads.geojson"
+      ],
+      "metric_refs": [
+        "site_area_sqm",
+        "green_ratio",
+        "four_gate_halted_count",
+        "four_gate_verified_count"
+      ],
+      "source_ids": [
+        "PROCESSED-MISSING-DATA-CHECKLIST"
+      ],
+      "assumption_ids": [
+        "A-BOUNDARY-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "29个指标含21个空间复算+8个概念专属；known从GeoJSON复算，unknown给出原因；概念指标含四闸状态"
+    },
+    {
+      "item_id": "risk_missing_data",
+      "title_zh": "风险与缺资料清单",
+      "professional_dimension": "合规",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "风险、版权与合规说明",
+        "设计依据与资料清单"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "assumption_count"
+      ],
+      "source_ids": [
+        "PROCESSED-MISSING-DATA-CHECKLIST",
+        "SOURCE-REGISTRY"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001",
+        "A-BOUNDARY-001",
+        "A-FIELD-001",
+        "A-BUILDING-001",
+        "A-DAZHONGSI-001",
+        "A-INVESTMENT-001",
+        "A-OPERATION-001",
+        "A-GATE-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "8条假设(A-CONTROLS-001至A-OPERATION-001)；临时边界标注；管线/防洪/文保资料缺失列为前置条件"
+    },
+    {
+      "item_id": "xiao_yue_he_scene_wing",
+      "title_zh": "小月河场景赋能翼详细规划",
+      "professional_dimension": "城市设计",
+      "required": true,
+      "status": "complete",
+      "evidence_summary_zh": "6个AI赋能场景节点(开放场景实验室/公共数据集市/社区AI体验站/数据回馈走廊/AI对话岸/产教融合测试场)",
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景",
+        "三区两翼协同与区域协作框架"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "scenario_card_count"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-FIELD-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ]
+    },
+    {
+      "item_id": "ai_ecosystem_map",
+      "title_zh": "AI创新生态图谱",
+      "professional_dimension": "产业生态",
+      "required": true,
+      "status": "complete",
+      "evidence_summary_zh": "四维生态图谱：创新主体(7类)/要素流动(6类)/空间载体(三核两翼)/治理机制(5层)",
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "scenario_card_count"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ]
+    },
+    {
+      "item_id": "public_space_component_library",
+      "title_zh": "公共空间组件库",
+      "professional_dimension": "公共空间",
+      "required": true,
+      "status": "complete",
+      "evidence_summary_zh": "12类组件(信息/艺术/数字/服务/自然/无障碍)，每个配备非数字替代方案和维护责任",
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "public_space.geojson#PUBLIC-001"
+      ],
+      "metric_refs": [
+        "non_ai_equivalent_path_count"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ]
+    },
+    {
+      "item_id": "honor_display_system",
+      "title_zh": "荣誉展示体系",
+      "professional_dimension": "社区参与",
+      "required": true,
+      "status": "complete",
+      "evidence_summary_zh": "五维荣誉(数据贡献/开源协作/治理创新/AI艺术/社区参与)，数字屏须提供纸质替代输出",
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "site_area_sqm"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ]
+    },
+    {
+      "item_id": "digital_twin_city_os",
+      "professional_dimension": "技术架构",
+      "title_zh": "数字孪生城市操作系统",
+      "title_en": "Digital Twin City OS",
+      "status": "complete",
+      "required": true,
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "human_handoff_coverage"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-OPERATION-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "四层架构(感知→数据→模型→应用)；数据最小化；渐进部署；人工始终在线；概念框架待深化确认"
+    },
+    {
+      "item_id": "ai_innovation_kpis",
+      "professional_dimension": "产业生态",
+      "title_zh": "AI创新生态指标体系",
+      "title_en": "AI Innovation Ecosystem KPIs",
+      "status": "complete",
+      "required": true,
+      "proposal_sections": [
+        "AI 创新生态、人才画像与 AI+ 场景"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "scenario_card_count",
+        "human_handoff_coverage"
+      ],
+      "source_ids": [
+        "AGENT-TASKBOOK"
+      ],
+      "assumption_ids": [
+        "A-FIELD-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "8项量化指标(AI企业密度/开源活跃度/算力覆盖/场景开放率/人工回退覆盖率/AI伦理审查/数据流通/国际活动)"
+    },
+    {
+      "item_id": "economic_feasibility",
+      "professional_dimension": "实施",
+      "title_zh": "经济可行性与资金模式",
+      "title_en": "Economic Feasibility & Funding Model",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "更新项目清单、实施政策与分期计划"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "renewal_project_count"
+      ],
+      "source_ids": [
+        "PROCESSED-FACT-PACK"
+      ],
+      "assumption_ids": [
+        "A-INVESTMENT-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "6个项目10.4-21.6亿元(±50%)；财政20-30%+政策贷款15-25%+产业基金15-25%+企业20-30%+运营5-10%"
+    },
+    {
+      "item_id": "implementation_roadmap",
+      "professional_dimension": "实施",
+      "title_zh": "实施路线图",
+      "title_en": "Implementation Roadmap",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "更新项目清单、实施政策与分期计划"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "phasing.geojson#PHASE-001"
+      ],
+      "metric_refs": [
+        "four_gate_field_count",
+        "phasing_count"
+      ],
+      "source_ids": [
+        "PROCESSED-FACT-PACK"
+      ],
+      "assumption_ids": [
+        "A-GATE-001",
+        "A-OPERATION-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "三阶段里程碑(M1-M13)含时间窗口/任务/交付物/依赖/风险；每阶段Go/No-Go决策点"
+    },
+    {
+      "item_id": "risk_register",
+      "professional_dimension": "实施",
+      "title_zh": "实施风险登记册",
+      "title_en": "Implementation Risk Register",
+      "required": true,
+      "status": "complete",
+      "proposal_sections": [
+        "风险、版权与合规说明"
+      ],
+      "drawing_refs": [
+        "drawings/a3-booklet.pdf",
+        "drawings/a0-boards.pdf"
+      ],
+      "geometry_refs": [
+        "site_boundary.geojson#SITE-001"
+      ],
+      "metric_refs": [
+        "assumption_count"
+      ],
+      "source_ids": [
+        "PROCESSED-FACT-PACK"
+      ],
+      "assumption_ids": [
+        "A-CONTROLS-001",
+        "A-OPERATION-001"
+      ],
+      "self_check_ids": [
+        "deterministic_validation"
+      ],
+      "evidence_summary_zh": "10项系统风险(政策R01-气候R10)含可能性/影响/缓释/应急/责任/监测"
+    }
+  ]
+}

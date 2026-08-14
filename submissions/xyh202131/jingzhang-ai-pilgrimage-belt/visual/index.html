@@ -3,7 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>AI 朝圣·铁轨新生带</title>
+    <title>双轨京张｜Twin-Track Jing-Zhang</title>
+    <link rel="icon" href="data:," />
     <style>
       :root {
         --ink: #12202f;
@@ -63,6 +64,11 @@
         border-radius: 99px;
         padding: 9px 16px;
         text-decoration: none;
+      }
+      nav a:focus-visible,
+      a:focus-visible {
+        outline: 3px solid var(--gold);
+        outline-offset: 3px;
       }
       section {
         margin: 58px 0;
@@ -153,39 +159,210 @@
         margin: 3px;
       }
     </style>
-  </head>
+    <link rel="stylesheet" href="assets/review-walkthrough.css">
+    <link rel="stylesheet" href="assets/round17-reading.css">
+    <link rel="stylesheet" href="assets/public-signal-interface.css">
+  <script src="assets/review-walkthrough.js" defer></script>
+  <script src="assets/public-signal-interface.js" defer></script>
+</head>
   <body>
+    <a class="skip-link" href="#jury-entry">跳到评审入口</a><a class="language-switch" href="index.en.html" lang="en" hreflang="en">English</a>
     <header>
       <b>TWIN-TRACK JING-ZHANG · FRONT-STAGE SPATIAL MASTER PLAN</b>
-      <h1>双轨京张<br />AI 朝圣·铁轨新生带</h1>
+      <h1>双轨京张</h1>
       <p>
-        连续日常轨承载普通生活，间歇验证轨只在自愿、公告、有责任人的时段出现；三座换轨场、失败侧线和公共时刻表让空间状态可读。后台仍由 JZ-AIOS、G0—G3、证据门和权利边界治理。
+        连续日常轨承载普通生活，间歇验证轨只在自愿、公告、有责任人的时段旁侧出现：VERIFY / CO-CREATE / PUBLISH，失败即停止，恢复先还给日常。
       </p>
+      <p><strong>当前现实：</strong> 12 个既有场景均为 G0；现场测试、批准、GO 决定、真实故障与恢复验收均为 0；临时边界和 <code>not_fully_cleared</code> 权利状态不变。</p>
     </header>
     <main>
-      <nav>
-        <a href="#twin-track">双轨总纲</a><a href="#first-test">首测协议</a
-        ><a href="#baseline">现实基线</a><a href="#overview">总体结构</a
-        ><a href="#system">后台 JZ-AIOS</a
-        ><a href="#scope">三层范围</a><a href="#areas">重点区域</a
-        ><a href="#scenario">AI 场景</a><a href="#mobility">交通蓝绿</a
-        ><a href="#building">建筑</a><a href="#projects">更新项目</a
-        ><a href="#metrics">指标</a><a href="#coverage">任务覆盖</a
-        ><a href="#check">自检</a><a href="#rights">权利证据</a
-        ><a href="#sources">来源与假设</a>
+      <section id="jury-entry" class="jury-entry" aria-labelledby="jury-entry-title">
+        <p class="tag">30 秒入口 · G0 · 三框分读 · 不按比例</p>
+        <h2 id="jury-entry-title">双轨京张：普通生活连续，验证只在旁侧出现</h2>
+        <figure class="hero-visual">
+          <img src="../assets/media/twin-track-cover.webp" alt="双轨京张概念封面：连续日常轨贯穿三处公共空间，间歇验证轨在旁侧出现，并标明验证、共创、发布和故障停止。" loading="eager" />
+          <figcaption>概念展示资产 · G0 · 临时几何 · 不按比例 · 不是现状、批准或建成效果</figcaption>
+        </figure>
+        <p class="entry-lead"><strong>一个概念：</strong>连续日常轨让普通任务始终可完成，间歇验证轨只作自愿、限域、可停止的旁侧叠层；众智园 VERIFY、原点社区 CO-CREATE、大钟寺 PUBLISH。<strong>一个边界：</strong>全案仍为 G0、provisional geometry，图面清楚不等于场地准确。</p>
+        <div class="reading-lanes" aria-label="三档阅读路径">
+          <article class="reading-lane"><strong>30 秒</strong><p>看图 01：双轨、三处原型、失败侧线、六类信号，以及临时边界。</p></article>
+          <article class="reading-lane"><strong>3 分钟</strong><p>沿前台六段依次阅读：封面—普通生活—四态旅程—三处空间—公共信号—专业交接。</p></article>
+          <article class="reading-lane"><strong>15 分钟</strong><p>展开证据库，逐项核查 D01—D08、H01—H07、权利、来源与重算触发。</p></article>
+        </div>
+        <details class="entry-evidence">
+          <summary>展开三框场地依据与临时边界说明</summary>
+          <p class="figure-scroll-hint">移动端可在图内横向浏览；下方三框卡片提供等价文字读法。</p>
+        <figure class="core-figure-scroll" tabindex="0" aria-label="图 01：三框场地读取，可横向浏览">
+          <img src="../assets/figures/site-overview.png" alt="双轨京张三层场地读取：公开背景定位、临时设计容器与可深化设计关系分框表达，附公共时刻表和永久公共权利。" loading="eager" />
+          <figcaption>图 01 · 三层不得叠合为现实场地图。背景定位不是测绘，临时容器不是官方红线，设计关系不是坐标或批准顺序。</figcaption>
+        </figure>
+        <div class="truth-frames" aria-label="三层真实性合同">
+          <article class="truth-frame"><strong>A · 背景定位</strong><p>公开报道只用于提出现场问题；不能证明竣工、可达、容量、权属或准确线位。</p></article>
+          <article class="truth-frame"><strong>B · 临时容器</strong><p><code>PROV-SITE-001</code> 与三处 <code>PROV-KEY</code> 只用于概念组织和 intake 自检。</p></article>
+          <article class="truth-frame"><strong>C · 设计关系</strong><p>只表达任务接力、旁侧验证、人工交接、停止、恢复与退出；不表达坐标、距离或建设顺序。</p></article>
+        </div>
+          <div class="notice"><strong>未裁决，不静默修图：</strong>既有 OSM 背景核查记录 0% 相交与约 412.5 米间距，但不能据此改官方未知的边界；<code>PROV-KEY-003</code> 仍未与大钟寺站、道路、地块或建筑锚定。本轮不平移 geometry。结构化合同：<a href="assets/site-grounding-register.json"><code>JZ-SITE-READING-R17</code></a>。</div>
+        </details>
+      </section>
+      <nav class="primary-nav" aria-label="评审主导航">
+        <a href="#jury-entry">01 双轨总纲</a><a href="#ordinary-life">02 普通生活</a><a href="#four-state-motion">03 四态旅程</a><a href="#areas">04 三处空间</a><a href="#public-signal-interface">05 公共信号</a><a href="#review-handoff">06 专业交接</a>
+        <details class="evidence-index"><summary>展开 15 分钟完整证据库</summary><div class="evidence-links"><a href="#review-handoff">专业交接</a><a href="#accessible-review-walk">可访问离线漫游</a><a href="#twin-track">双轨总纲</a><a href="#non-ai-first">非 AI 优先</a><a href="#maintenance">维护闭环</a><a href="#metabolism">城市代谢</a><a href="#failure-governance">失败治理</a><a href="#climate-resilience">气候韧性</a><a href="#first-test">首测协议</a><a href="#baseline">现实基线</a><a href="#time-museum">时间博物馆</a><a href="#mission-economy">公共任务经济</a><a href="#civic-operations">全年公共运营</a><a href="#overview">总体结构</a><a href="#system">后台 JZ-AIOS</a><a href="#scope">三层范围</a><a href="#scenario">AI 场景</a><a href="#mobility">日常路径</a><a href="#building">建筑</a><a href="#projects">更新项目</a><a href="#metrics">指标证据</a><a href="#coverage">任务覆盖</a><a href="#check">自检</a><a href="#rights">权利证据</a><a href="#sources">来源与假设</a></div></details>
       </nav>
+      <section id="ordinary-life" class="ordinary-life" aria-labelledby="ordinary-life-title">
+        <p class="tag">3 分钟阅读 · 普通任务优先 · 合成概念图</p>
+        <h2 id="ordinary-life-title">不注册、不扫码、不使用 AI，也能完成同一普通任务</h2>
+        <figure>
+          <img src="../assets/media/ordinary-life-scenes.webp" alt="三联合成概念图：众智园连续旁路与旁侧验证庭，原点社区无屏居民街与两院，大钟寺四向通勤与路外人工服务；普通路径在三处均保持连续。" loading="eager" />
+          <figcaption>合成概念展示，不是现场照片、确认视点、无障碍结果、运营证据或人员承诺。</figcaption>
+        </figure>
+        <div class="ordinary-contract">
+          <p><strong>完整非 AI 路径：</strong>实体导向、无屏信息、连续无障碍意图路径、纸面或口头说明、人工交接和清晰退出先独立成立。</p>
+          <p><strong>三处不复制：</strong>众智园保护旁路，原点社区保护居民日常与撤回，大钟寺保护通勤和来源纠错。</p>
+        </div>
+        <details><summary>生成、权利与机器证据</summary><p><a href="../assets/media/ordinary-life-scenes.md">中英文长描述与生成／权利披露</a> · <a href="assets/ordinary-life-media-register.json">普通生活媒体登记</a> · <a href="assets/non-ai-parity-contract.json">非 AI 同任务合同</a></p></details>
+      </section>
+      <section id="four-state-motion" class="jury-motion" data-motion-root aria-labelledby="motion-title">
+        <p class="tag">评审动态 · 用户启动 · 48 秒 · 静音 · G0</p>
+        <h2 id="motion-title">同一普通任务：普通 → 验证 → 故障 → 恢复</h2>
+        <p>同一条连续日常轨在四态中保持可见，只有旁侧验证层出现、停止／隔离，再成为恢复候选。每态 12 秒、总计 48 秒只是<strong>界面节奏，不是现实恢复时长</strong>；页面不自动播放，必须由按钮启动。</p>
+        <div class="motion-track" aria-hidden="true"><span class="civic-rail"></span><span class="proof-rail"></span><span class="motion-marker" data-motion-marker></span><span class="failure-spur"></span></div>
+        <div class="motion-states">
+          <article data-motion-state><span>01</span><h3>普通</h3><p>日常轨、无屏信息和人工服务可用；验证关闭。</p></article>
+          <article data-motion-state><span>02</span><h3>验证</h3><p>自愿、公告、限域；同任务非 AI 对照仍在旁侧。</p></article>
+          <article data-motion-state><span>03</span><h3>故障 / 停止</h3><p>自动化停机，人工接管；公众绕行、询问或离开。</p></article>
+          <article data-motion-state><span>04</span><h3>恢复</h3><p>先还原普通路径和服务；未闭合则保持 G0 或退出。</p></article>
+        </div>
+        <div class="motion-controls" aria-label="四态动态控制"><button type="button" data-motion-toggle>开始 48 秒旅程</button><button type="button" data-motion-reset>复位</button><span aria-live="polite" data-motion-live>静止于 01 普通</span></div>
+        <div class="motion-progress" aria-hidden="true"><span data-motion-progress></span></div>
+        <p class="review-boundary"><strong>静态替代：</strong> 上述四张卡即为完整文字稿；禁用 JavaScript 时全部可读。系统启用“减少动态效果”时不计时，只按按钮逐态查看。现实事故、恢复时长、班次、验收和 GO 决定仍为 0 或 unknown。结构化回链：<a href="assets/jury-motion-journey.json"><code>jury-motion-journey.json</code></a>。</p>
+      </section>
+      <section id="areas" class="front-stage-areas" aria-labelledby="areas-title">
+        <p class="tag">三处共享公共底线，不共享空间构图</p>
+        <h2 id="areas-title">三座不可互换的换轨场</h2>
+        <div class="area-signatures">
+          <article><strong>VERIFY · 众智园</strong><p>平行双带、设备隔离边、实体停止点；故障对象是旁侧验证庭。</p></article>
+          <article><strong>CO-CREATE · 原点社区</strong><p>一街两院四节点、逐点撤回；故障对象是单个可选节点。</p></article>
+          <article><strong>PUBLISH · 大钟寺</strong><p>四向通勤十字、路外发布厅与人工台；故障对象是服务支线。</p></article>
+        </div>
+        <p class="figure-scroll-hint">移动端仅在标注容器内横向浏览；上方三段文字提供等价空间读法。</p>
+        <figure class="core-figure-scroll" tabindex="0" aria-label="三处差异化概念平面，可横向浏览"><img src="../assets/figures/key-areas.png" alt="众智园平行验证庭、原点社区一街两院四节点、大钟寺四向通勤与路外服务的差异化概念平面。" /><figcaption>概念平面 · G0 · 临时几何 · 不按比例</figcaption></figure>
+        <figure class="core-figure-scroll" tabindex="0" aria-label="三处差异化关系剖面与四态，可横向浏览"><img src="../assets/figures/key-area-sections.png" alt="三处不同关系剖面中，普通路径连续，验证层旁侧出现，故障时隔离，恢复先还原普通空间。" /><figcaption>关系剖面与四态 · 尺寸、材料、连接、专业核验和现实恢复时间均未知</figcaption></figure>
+        <details><summary>展开三处完整对照与限制</summary><p><a href="#areas-evidence">读取三处普通任务、人工交接、故障对象、恢复对象和缺失资料对照</a>。图件不证明现状建筑、站点锚定、设施、批准或建成结果。</p></details>
+      </section>
+      <section id="public-signal-interface" class="public-signal-interface" data-signal-interface data-default-area="zhongzhiyuan" data-default-state="ordinary" data-selection-prefix="G0 概念态 · " data-carrier-prefix="概念载体：" aria-labelledby="public-signal-interface-title">
+        <p class="tag">第 18 轮 · G0 示意 · 非实时系统</p>
+        <h2 id="public-signal-interface-title">公共信号界面：三载体 × 四态 × 六问</h2>
+        <p class="signal-intro">同一组入口、时段、状态、人工、来源与退出信号，在三座换轨场承担不同空间职责。选择场地与状态可定位对应读法；交互只读取下方静态表，不联网、不采集、不计算现场结果，也不把概念时刻表写成真实排班。</p>
+        <figure>
+          <img src="../assets/figures/public-signal-interface.png" alt="公共信号界面图：六类信号、普通验证故障恢复四态、众智园原点社区大钟寺三种载体，以及现实边界。" loading="lazy">
+          <figcaption>图 02 · 颜色之外同时使用编号、文字与线型。图面不证明设施已建、人工在线、公告时段、专业验收或场地批准。</figcaption>
+        </figure>
+        <div class="signal-console">
+          <div class="signal-control-bar" aria-label="公共信号界面选择器">
+            <div class="signal-control-group">
+              <strong>1 · 选择空间载体</strong>
+              <div class="signal-choice-row">
+                <button type="button" data-area-choice="zhongzhiyuan" aria-pressed="true">众智园</button>
+                <button type="button" data-area-choice="origin" aria-pressed="false">原点社区</button>
+                <button type="button" data-area-choice="dazhongsi" aria-pressed="false">大钟寺</button>
+              </div>
+            </div>
+            <div class="signal-control-group">
+              <strong>2 · 选择运行状态</strong>
+              <div class="signal-choice-row">
+                <button type="button" data-state-choice="ordinary" aria-pressed="true">01 普通</button>
+                <button type="button" data-state-choice="proof" aria-pressed="false">02 验证</button>
+                <button type="button" data-state-choice="failure" aria-pressed="false">03 故障</button>
+                <button type="button" data-state-choice="recovery" aria-pressed="false">04 恢复</button>
+              </div>
+            </div>
+          </div>
+          <p class="signal-console-status" aria-live="polite"><strong data-selection-output>G0 概念态 · 众智园 · 普通</strong><span data-carrier-output>概念载体：连续观察绕行 + 关闭的隔离验证边</span><span class="signal-concept-label">非现状记录 · 设施、精确位置、人工和运行均未建或未确认</span></p>
+          <div class="signal-output-grid">
+            <article><span>01 · ENTRY</span><h3>入口信号</h3><p data-signal-output="entry">概念实施时，主路径应进入连续观察绕行，验证庭入口应实体关闭；均非现状设施。</p></article>
+            <article><span>02 · TIME</span><h3>时段信号</h3><p data-signal-output="time">概念规则以日常使用为默认；真实开放时段、值班与静音参数 unknown。</p></article>
+            <article><span>03 · STATE</span><h3>状态信号</h3><p data-signal-output="state">概念普通态；验证叠层关闭；全部场景仍为 G0。</p></article>
+            <article><span>04 · HUMAN</span><h3>人工信号</h3><p data-signal-output="human">概念中的人工接管点类型已定义；确认人员、班次和责任主体均为 0。</p></article>
+            <article><span>05 · SOURCE</span><h3>来源信号</h3><p data-signal-output="source">纸面说明回链既有证据；现场校核与批准均为 0。</p></article>
+            <article><span>06 · EXIT</span><h3>退出信号</h3><p data-signal-output="exit">沿同一无屏绕行离开；无需账户、扫码或 AI。</p></article>
+          </div>
+          <p class="signal-reality-strip">现实读数：人工在线 0 · 已确认时段 0 · 现场测试 0 · 批准 0 · GO 0 · G0 · 临时几何 · 权利 not_fully_cleared · 概念显示不等于现场状态</p>
+          <details class="signal-static-fallback" open>
+            <summary>完整静态替代：展开三处 × 四态的 12 行信号合同</summary>
+            <div class="signal-table-scroll" tabindex="0">
+              <table data-signal-matrix>
+                <caption>以下每一格均为 G0 概念实施规则，不是现状记录；设施、精确位置、人工在线和运行均未建或未确认。</caption>
+                <thead><tr><th scope="col">场地</th><th scope="col">运行态</th><th scope="col">概念载体</th><th scope="col">入口</th><th scope="col">时段</th><th scope="col">状态信号</th><th scope="col">人工</th><th scope="col">来源</th><th scope="col">退出</th></tr></thead>
+                <tbody>
+                  <tr data-area="zhongzhiyuan" data-state="ordinary" data-carrier="连续观察绕行 + 关闭的隔离验证边" data-selection="众智园 · 普通"><th scope="row">众智园</th><td>01 普通</td><td>连续观察绕行 + 关闭的隔离验证边</td><td data-signal="entry">概念实施时，主路径应进入连续观察绕行，验证庭入口应实体关闭；均非现状设施。</td><td data-signal="time">概念规则以日常使用为默认；真实开放时段、值班与静音参数 unknown。</td><td data-signal="state">概念普通态；验证叠层关闭；全部场景仍为 G0。</td><td data-signal="human">概念中的人工接管点类型已定义；确认人员、班次和责任主体均为 0。</td><td data-signal="source">纸面说明回链既有证据；现场校核与批准均为 0。</td><td data-signal="exit">概念实施时应可沿同一无屏绕行离开；无需账户、扫码或 AI。</td></tr>
+                  <tr data-area="zhongzhiyuan" data-state="proof" data-carrier="连续绕行 + 旁侧隔离验证边" data-selection="众智园 · 验证"><th scope="row">众智园</th><td>02 验证</td><td>连续绕行 + 旁侧隔离验证边</td><td data-signal="entry">概念验证态只允许日常绕行保持，并从旁侧自愿门进入隔离验证边；现实入口为 0。</td><td data-signal="time">公告、批准且责任人到位后才可开窗；当前确认窗口为 0。</td><td data-signal="state">验证候选；设备与人流限域；成熟度仍为 G0。</td><td data-signal="human">人工接管须在物理停止前可达；确认人员和值班为 0。</td><td data-signal="source">显示待测对象、方法、来源与停止条件；现实测试为 0。</td><td data-signal="exit">概念规则要求可随时回到绕行或离场；拒绝不影响日常任务。</td></tr>
+                  <tr data-area="zhongzhiyuan" data-state="failure" data-carrier="连续绕行 + 已隔离的失败侧线" data-selection="众智园 · 故障"><th scope="row">众智园</th><td>03 故障</td><td>连续绕行 + 已隔离的失败侧线</td><td data-signal="entry">若未来发生故障，概念规则要求验证入口实体关闭并隔离，连续绕行不得被阻断；现实故障为 0。</td><td data-signal="time">触发即停止；现实故障事件为 0，恢复时长 unknown。</td><td data-signal="state">故障 / 停止；界面不得假装服务仍在运行。</td><td data-signal="human">显示人工接管责任类型；确认责任主体仍为 0。</td><td data-signal="source">冻结故障记录与来源版本；现实记录为 0。</td><td data-signal="exit">概念规则要求非 AI 绕行继续，并可询问、申诉或离开。</td></tr>
+                  <tr data-area="zhongzhiyuan" data-state="recovery" data-carrier="恢复规则：绕行优先 + 验证边继续关闭" data-selection="众智园 · 恢复"><th scope="row">众智园</th><td>04 恢复</td><td>恢复规则：绕行优先 + 验证边继续关闭</td><td data-signal="entry">未来恢复只可先恢复连续绕行并继续关闭验证入口；现实恢复验收为 0。</td><td data-signal="time">还场与独立复测闭合后才可候选；现实决定为 0。</td><td data-signal="state">恢复候选；缺一项即 NO-GO，不自动回到验证。</td><td data-signal="human">未来责任角色签收恢复材料；签收不等于场地批准。</td><td data-signal="source">还场材料、维护关闭与独立复测均保持 pending。</td><td data-signal="exit">概念规则要求普通路径完全可用后，才讨论是否重开验证。</td></tr>
+                  <tr data-area="origin" data-state="ordinary" data-carrier="一条日常街 + 两院 + 四个关闭的无屏节点" data-selection="原点社区 · 普通"><th scope="row">原点社区</th><td>01 普通</td><td>一条日常街 + 两院 + 四个关闭的无屏节点</td><td data-signal="entry">概念实施时，一条日常街须保持连续，四节点可全部无屏关闭；现状构型与位置 unknown。</td><td data-signal="time">居民日常与静音优先；真实开放和服务时段 unknown。</td><td data-signal="state">概念普通态；节点可分别关闭，不影响街与两院。</td><td data-signal="human">纸面、口头与人工接口类型已定义；确认人员为 0。</td><td data-signal="source">问题来源与同意边界可读；现实居民提交为 0。</td><td data-signal="exit">概念实施时应可沿同一街或两院离开；不注册、不扫码。</td></tr>
+                  <tr data-area="origin" data-state="proof" data-carrier="连续日常街 + 单节点自愿验证" data-selection="原点社区 · 验证"><th scope="row">原点社区</th><td>02 验证</td><td>连续日常街 + 单节点自愿验证</td><td data-signal="entry">概念验证态一次只允许激活一个旁侧节点，不得占用日常街与两院；现实节点为 0。</td><td data-signal="time">公告、居民同意且可撤回后才开窗；当前窗口为 0。</td><td data-signal="state">局部验证；其他节点及居民日常继续。</td><td data-signal="human">纸面或口头同意与撤回由人工解释；确认人员为 0。</td><td data-signal="source">说明问题来源、用途与不采集默认；现实输入为 0。</td><td data-signal="exit">概念规则要求节点级即时无惩罚撤回，并回到日常街。</td></tr>
+                  <tr data-area="origin" data-state="failure" data-carrier="故障规则：连续街院 + 退出单节点" data-selection="原点社区 · 故障"><th scope="row">原点社区</th><td>03 故障</td><td>故障规则：连续街院 + 退出单节点</td><td data-signal="entry">若未来单节点故障，概念规则要求只隔离该节点，其他节点、街与两院继续；现实故障为 0。</td><td data-signal="time">触发即停；现实节点故障事件为 0。</td><td data-signal="state">故障只落在所选节点，不把社区整体标为失败。</td><td data-signal="human">人工说明、纠错与申诉接口保留；确认人员为 0。</td><td data-signal="source">故障原因、影响范围与记录均待真实事件填写。</td><td data-signal="exit">概念规则要求离开节点即回居民日常，撤回继续有效。</td></tr>
+                  <tr data-area="origin" data-state="recovery" data-carrier="恢复规则：街院持续 + 节点待复核" data-selection="原点社区 · 恢复"><th scope="row">原点社区</th><td>04 恢复</td><td>恢复规则：街院持续 + 节点待复核</td><td data-signal="entry">日常街与两院普通使用始终持续；未来只清除并恢复受影响节点，现实验收为 0。</td><td data-signal="time">居民确认、节点还场与独立复核后才候选；现实验收为 0。</td><td data-signal="state">只恢复受影响节点；未闭合则保持关闭或退役。</td><td data-signal="human">未来居民、维护与复核角色分别签收，不互相替代。</td><td data-signal="source">节点还场回执、同意状态和复核材料均为 pending。</td><td data-signal="exit">概念规则保持撤回权，节点可不重开并进入退役。</td></tr>
+                  <tr data-area="dazhongsi" data-state="ordinary" data-carrier="四向连续通勤 + 路外关闭的一厅一台" data-selection="大钟寺 · 普通"><th scope="row">大钟寺</th><td>01 普通</td><td>四向连续通勤 + 路外关闭的一厅一台</td><td data-signal="entry">概念实施时，四向步行须直达，一厅一台只可候选布置于通勤流线之外；精确锚点 unknown。</td><td data-signal="time">通勤与静音优先；真实时刻表、班次与人员 unknown。</td><td data-signal="state">概念普通态；发布与验证叠层关闭，仍为 G0。</td><td data-signal="human">双入口人工台是服务类型；确认点位与人员为 0。</td><td data-signal="source">未来实体板须说明来源状态 unknown，不冒充已发布成果。</td><td data-signal="exit">概念规则要求四向路径持续可用，不因服务关闭而绕行。</td></tr>
+                  <tr data-area="dazhongsi" data-state="proof" data-carrier="四向连续通勤 + 路外发布 / 服务界面" data-selection="大钟寺 · 验证"><th scope="row">大钟寺</th><td>02 验证</td><td>四向连续通勤 + 路外发布 / 服务界面</td><td data-signal="entry">概念验证态必须保持通勤不变，只允许公众自愿转入路外一厅一台候选；现实设施为 0。</td><td data-signal="time">只在已公告、已批准窗口候选；现实窗口为 0。</td><td data-signal="state">发布 / 服务候选；文件可读不升级 G0。</td><td data-signal="human">人工台负责来源与队列纠错；确认人员为 0。</td><td data-signal="source">显示版本、范围、限制和回链；现实发布为 0。</td><td data-signal="exit">概念规则要求可随时回到最近通勤方向或直接离开。</td></tr>
+                  <tr data-area="dazhongsi" data-state="failure" data-carrier="故障规则：四向通勤 + 关闭服务支线" data-selection="大钟寺 · 故障"><th scope="row">大钟寺</th><td>03 故障</td><td>故障规则：四向通勤 + 关闭服务支线</td><td data-signal="entry">若未来发生故障，概念规则只关闭厅台与服务支线，不得关闭四向步行交叉；现实事故为 0。</td><td data-signal="time">触发即停；现实事故、拥堵或来源错误事件为 0。</td><td data-signal="state">故障仅影响旁侧叠层，不把通勤标为中断。</td><td data-signal="human">未来人工台受理纠错与申诉；当前在线为 0。</td><td data-signal="source">未来须张贴纠错告示并冻结版本；不得静默改写。</td><td data-signal="exit">概念规则要求四向路径保持开放，公众可绕过厅台离开。</td></tr>
+                  <tr data-area="dazhongsi" data-state="recovery" data-carrier="恢复规则：通勤先核 + 厅台待复核" data-selection="大钟寺 · 恢复"><th scope="row">大钟寺</th><td>04 恢复</td><td>恢复规则：通勤先核 + 厅台待复核</td><td data-signal="entry">未来恢复只可先核验四向步行，再让厅台进入恢复候选；现实验收为 0。</td><td data-signal="time">来源纠错、可达、队列与还场闭合后候选；现实为 0。</td><td data-signal="state">恢复 / NO-GO；未闭合不得重新发布。</td><td data-signal="human">未来发布、服务、维护与复核角色分别签收。</td><td data-signal="source">未来须显示修正版本、复核范围与未关闭限制。</td><td data-signal="exit">概念规则要求任何重开前，通勤连续与无服务退出先成立。</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+        </div>
+        <p class="signal-interface-boundary"><strong>结构化回链：</strong><a href="assets/key-area-evidence-matrix.json"><code>key-area-evidence-matrix.json#public_signal_interface_round18</code></a> · <a href="assets/civic-operations-contract.json"><code>civic-operations-contract.json</code></a> · <a href="assets/site-grounding-register.json"><code>site-grounding-register.json#public_signal_interface_round18</code></a>。本界面只使既有合同可读，不新增场景、项目、几何、设施、排班、批准或现实结果。</p>
+      </section>
+
+      <section id="review-handoff">
+        <h2>评审收束与专业深化交接</h2>
+        <div class="notice">
+          <strong>评审收束：</strong>
+          先读“一概念、三原型、一内核”，再用六项任务核对证据，最后把 D01—D08 现实缺口交给七类专业。评审收束不新增品牌、场景、项目、geometry 或成熟度；任何重大缺口继续 NO-GO。
+        </div>
+        <section id="package-index" aria-labelledby="package-index-title">
+          <h3 id="package-index-title">包内导航与评审交接索引</h3>
+          <p>本包 141 个路径的评审定位统一见 <a href="assets/review-handoff-index.json"><code>review-handoff-index.json</code></a>：七条阅读路线（30 秒／3 分钟／15 分钟、五步可访问漫游、21 个章节单元、D01—D08/H01—H07 交接、八问冷读）与逐文件登记（现行／历史快照／机器输入／冻结／临时五种状态、语言对、轮次来源与权利回链）。索引只负责定位，不生成新证据、不改变成熟度或权利状态。</p>
+          <table tabindex="0">
+            <thead><tr><th scope="col">阅读路线</th><th scope="col">入口</th></tr></thead>
+            <tbody>
+              <tr><td>30 秒：一个概念与一个边界</td><td><code>proposal.md</code> 一句话判断 · 封面与三框总图</td></tr>
+              <tr><td>3 分钟：一个普通任务的完整非 AI 旅程</td><td>本页 <a href="#ordinary-life">普通生活</a> · <a href="#four-state-motion">四态</a> · <a href="#public-signal-interface">公共信号</a></td></tr>
+              <tr><td>15 分钟：逐对象追证与证据库</td><td>本页 <a href="#review-handoff">专业交接</a> · <a href="#accessible-review-walk">五步漫游</a> · 索引进阶登记</td></tr>
+              <tr><td>D01—D08 / H01—H07 专业交接</td><td><code>implementation-handoff-matrix.json</code> · <code>field-evidence-intake-contract.json</code> · <code>readiness-closure-contract.json</code></td></tr>
+              <tr><td>八问冷读（仅编辑复核）</td><td>前台正文 + 本页六段 + A3/A0（逐问入口见索引）</td></tr>
+            </tbody>
+          </table>
+          <p class="review-limit"><strong>状态标注：</strong><code>round15-baseline.json</code> 为历史快照；<code>t02-g0-g1-replay-fixtures.json</code> 为合成回放机器输入；全部 geometry 保持临时约束并冻结哈希；现行计数以 manifest 与权利台账为准。</p>
+        </section>
+        <figure>
+          <img src="../assets/figures/review-professional-handoff.png" alt="评审收束与专业交接总图：一概念、三原型、一内核、六项任务、八类资料替换、七专业和 NO-GO 停止线" />
+          <figcaption>图件是 G0 评审索引，不是官方资料、专业意见、责任接受、审批或实施成果。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>冻结</b><p>双轨京张、三处不可互换原型、JZ-AIOS、四条状态轴、七项公共权利和既有编号。</p></article>
+          <article class="card"><b>替换</b><p>临时几何、类型化占位、角色类型、未核验来源与内容；不得修改官方或锁定图层来迁就方案。</p></article>
+          <article class="card"><b>复算</b><p>containment、面积、路径、图注、双语 HTML/PDF、manifest 和逐文件权利摘要全部同步。</p></article>
+          <article class="card"><b>复核 / 停止</b><p>专业冲突、同任务共测、停机恢复、独立复测和权利授权；任一重大缺口维持 NO-GO。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">当前现实计数</th><th scope="col">专业接手的第一动作</th><th scope="col">不能被替代</th></tr></thead>
+          <tbody><tr><td>权威替换材料 0 · 专业责任接受 0 · 99 槽提交 0 · 批准 0 · 现场测试 0 · GO 0</td><td>选择一个既有项目或场景，向 H01—H07 提交真实、可追踪材料；不新增场景 ID 绕开缺口。</td><td>概念图≠规划判断；绿线≠无障碍合规；OSM≠边界/交通；合成 PASS≠现实表现；活动日历≠责任与预算。</td></tr></tbody>
+        </table>
+        <p>结构化回链：<code>visual/assets/implementation-handoff-matrix.json#review_synthesis</code>、<code>#agent_task_review_crosswalk</code>、<code>#official_data_replacement_register</code>、<code>#professional_discipline_matrix</code>。</p>
+      </section>
+      <details class="backstage-library" open>
+        <summary>展开 15 分钟后台证据：合同、场景、指标、权利与来源</summary>
+        <div class="backstage-content">
+          <section id="accessible-review-walk" class="review-walk-shell" aria-labelledby="review-walk-title"><p class="tag">G0 · OFFLINE · NO ACCOUNT · NO AI REQUIRED</p><h2 id="review-walk-title">后台五步可访问证据漫游</h2>
+<p>这是 15 分钟追证入口，不是前台 3 分钟路径；按空间—三原型—普通任务—故障恢复—专业 NO-GO 阅读，交互只负责定位，呈现不是证据。</p><p class="notice"><strong>静态回退：</strong> 无 JavaScript 时，以下五步、限制与证据回链仍全部展开。</p><nav aria-label="Review steps"><ol class="review-step-nav"><li><a data-step-link href="#step-1">1. 先分三框，再读双轨关系</a></li><li><a data-step-link href="#step-2">2. 比较三种不可互换的公共空间原型</a></li><li><a data-step-link href="#step-3">3. 先完成一个不依赖 AI 的普通任务</a></li><li><a data-step-link href="#step-4">4. 沿普通—验证—故障—恢复读一次连续旅程</a></li><li><a data-step-link href="#step-5">5. 把概念交给真实资料与专业 NO-GO</a></li></ol><span class="review-live" aria-live="polite" data-live>1 / 5</span></nav><article class="review-step" id="step-1" data-step aria-labelledby="step-1-title"><p class="review-kicker">1 / 5 · G0</p><h3 id="step-1-title" tabindex="-1">先分三框，再读双轨关系</h3><p><strong>为什么不能把三类信息拼成一张现实总图？</strong></p><p>公开背景只供定位，临时容器只供组织，双轨只表达任务接力；三者绝不套准成现实场地图。连续日常轨先成立，验证只在自愿、公告、限域且有责任人的条件下旁侧出现。</p><figure><img src="../assets/figures/site-overview.png" alt="三框场地读取：公开背景、临时设计容器和双轨设计关系分开呈现；不套准、不标比例、不冒充红线或站点锚定。" loading="eager"><figcaption>先分三框，再只在设计关系框读取双轨；G0 图式不证明连续占地、既建设施、铁路结论、站点锚定或审批边界。</figcaption></figure><p class="review-limit"><strong>边界：</strong> 先分三框，再只在设计关系框读取双轨；G0 图式不证明连续占地、既建设施、铁路结论、站点锚定或审批边界。</p><details><summary>证据与限制</summary><ul><li><a href="../geometry/site_boundary.geojson"><code>../geometry/site_boundary.geojson</code></a></li><li><a href="assets/site-grounding-register.json"><code>assets/site-grounding-register.json</code></a></li><li><a href="assets/non-ai-parity-contract.json"><code>assets/non-ai-parity-contract.json</code></a></li></ul></details><div class="review-controls"><button type="button" data-prev>上一步</button><button type="button" data-next>下一步</button></div></article><article class="review-step" id="step-2" data-step aria-labelledby="step-2-title"><p class="review-kicker">2 / 5 · G0</p><h3 id="step-2-title" tabindex="-1">比较三种不可互换的公共空间原型</h3><p><strong>为什么三处不能机械复制？</strong></p><p>众智园用平行验证庭隔离设备并保留人工接管；原点社区以一街两院四节点支持无屏共学和逐点撤回；大钟寺以四象限步行、一厅一台守住通勤连续与人工服务。</p><figure><img src="../assets/figures/key-areas.png" alt="众智园、原点社区和大钟寺三种不可互换的关系原型；PROV-KEY-003 不证明大钟寺车站、道路、地块或建筑位置。" loading="lazy"><figcaption>体量、构件与位置均为概念类型；PROV-KEY-003 不是大钟寺站域平面，尺寸、材料、连接、专项核验、消防、铁路保护与市政结论仍 unknown。</figcaption></figure><p class="review-limit"><strong>边界：</strong> 体量、构件与位置均为概念类型；PROV-KEY-003 不是大钟寺站域平面，尺寸、材料、连接、专项核验、消防、铁路保护与市政结论仍 unknown。</p><details><summary>证据与限制</summary><ul><li><a href="assets/key-area-evidence-matrix.json"><code>assets/key-area-evidence-matrix.json</code></a></li><li><a href="assets/reversible-component-restoration-register.json"><code>assets/reversible-component-restoration-register.json</code></a></li><li><a href="../geometry/key_areas.geojson"><code>../geometry/key_areas.geojson</code></a></li></ul></details><div class="review-controls"><button type="button" data-prev>上一步</button><button type="button" data-next>下一步</button></div></article><article class="review-step" id="step-3" data-step aria-labelledby="step-3-title"><p class="review-kicker">3 / 5 · G0</p><h3 id="step-3-title" tabindex="-1">先完成一个不依赖 AI 的普通任务</h3><p><strong>不注册、不扫码、不使用 AI，公众能否完成同一任务？</strong></p><p>可以。无屏入口、连续非 AI／无障碍意图路径、人工站房、纸面或口头说明和清晰离开路径构成完整主路径；AI 只作为旁侧可选叠层。</p><figure><img src="../assets/media/ordinary-life-scenes.webp" alt="三联合成概念图：普通居民、儿童、通勤者和工作人员使用三处空间，验证活动始终位于连续日常路径旁侧。" loading="lazy"><figcaption>这是合成概念图，不是现场照片、确认视点、无障碍合规结果、运营证据或人员承诺。</figcaption></figure><p class="review-limit"><strong>边界：</strong> 这是合成概念图，不是现场照片、确认视点、无障碍合规结果、运营证据或人员承诺。</p><details><summary>证据与限制</summary><ul><li><a href="assets/non-ai-parity-contract.json"><code>assets/non-ai-parity-contract.json</code></a></li><li><a href="assets/ordinary-life-media-register.json"><code>assets/ordinary-life-media-register.json</code></a></li><li><a href="../assets/media/ordinary-life-scenes.md"><code>../assets/media/ordinary-life-scenes.md</code></a></li></ul></details><div class="review-controls"><button type="button" data-prev>上一步</button><button type="button" data-next>下一步</button></div></article><article class="review-step" id="step-4" data-step aria-labelledby="step-4-title"><p class="review-kicker">4 / 5 · G0</p><h3 id="step-4-title" tabindex="-1">沿普通—验证—故障—恢复读一次连续旅程</h3><p><strong>失败发生后，谁停、谁接管、如何恢复？</strong></p><p>物理停止优先于界面提示；人工接管、隔离和非 AI 绕行立即保住普通任务。只有恢复材料、居民确认、维护关闭和责任复核齐备，验证叠层才可重新候选。</p><figure><img src="../assets/figures/failure-governance-writeback.png" alt="失败侧线与回写图：停止、人工接管、隔离、普通任务继续、恢复验收和证据回写。" loading="lazy"><figcaption>合成回放 PASS 只证明文件合同可重放；现实事故、恢复时长、班次、场所验收与 GO 决定均为 0 或 unknown。</figcaption></figure><p class="review-limit"><strong>边界：</strong> 合成回放 PASS 只证明文件合同可重放；现实事故、恢复时长、班次、场所验收与 GO 决定均为 0 或 unknown。</p><details><summary>证据与限制</summary><ul><li><a href="assets/failure-governance-register.json"><code>assets/failure-governance-register.json</code></a></li><li><a href="assets/civic-operations-contract.json"><code>assets/civic-operations-contract.json</code></a></li><li><a href="assets/t02-g0-g1-replay-result.json"><code>assets/t02-g0-g1-replay-result.json</code></a></li></ul></details><div class="review-controls"><button type="button" data-prev>上一步</button><button type="button" data-next>下一步</button></div></article><article class="review-step" id="step-5" data-step aria-labelledby="step-5-title"><p class="review-kicker">5 / 5 · G0</p><h3 id="step-5-title" tabindex="-1">把概念交给真实资料与专业 NO-GO</h3><p><strong>哪些内容必须被替换，谁有权拒绝？</strong></p><p>D01—D08 真实资料替换临时几何、类型占位与未核验来源；H01—H07 专业复算、核验责任并可修改、拒绝或删除概念。重大缺口、权利不清或普通权利受损时保持 NO-GO。</p><figure><img src="../assets/figures/review-professional-handoff.png" alt="评审收束与专业交接总图：一概念、三原型、一内核、六任务、八类资料、七专业与 NO-GO。" loading="lazy"><figcaption>文件、图件、机器检查、PR 审查或合并均不构成规划判断、专业责任接受、现场批准、运营成绩或权利许可。</figcaption></figure><p class="review-limit"><strong>边界：</strong> 文件、图件、机器检查、PR 审查或合并均不构成规划判断、专业责任接受、现场批准、运营成绩或权利许可。</p><details><summary>证据与限制</summary><ul><li><a href="assets/implementation-handoff-matrix.json"><code>assets/implementation-handoff-matrix.json</code></a></li><li><a href="assets/readiness-closure-contract.json"><code>assets/readiness-closure-contract.json</code></a></li><li><a href="assets/rights-clearance-ledger.json"><code>assets/rights-clearance-ledger.json</code></a></li></ul></details><div class="review-controls"><button type="button" data-prev>上一步</button><button type="button" data-next>下一步</button></div></article><p class="review-boundary">D01–D08 · H01–H07 · 12 SCENES · 8 PROJECTS · 3 KEY AREAS · 99 CLOSURE SLOTS · G0 · not_fully_cleared · PROFESSIONAL MAY REJECT/DELETE</p></section>
       <section id="twin-track">
         <h2>双轨京张：前台空间总纲 / Twin-track Jing-Zhang</h2>
         <div class="notice">
           <strong>先读空间，再读治理：</strong>
           连续日常轨是任何人都能进入的普通公共生活底盘；间歇验证轨是自愿、公告、限域、可拆除的短段叠层，不能被理解为连续建设或已建验证设施。三处换轨场分别承担共创、验证、发布；失败侧线负责停止、人工接管、绕行和恢复。无需注册、扫码或使用 AI。
         </div>
-        <figure>
-          <img
-            src="../assets/figures/site-overview.png"
-            alt="双轨京张总体图、典型剖面、四态、六类信号与公共时刻表"
-          />
-        </figure>
+        <p class="figure-backlink"><a href="#jury-entry">返回图 01 三层场地读取总图</a>；本节只展开其空间语法，不重复放置同一图件。</p>
         <div class="grid">
           <article class="card">
             <b>连续日常轨 / Continuous Civic Track</b>
@@ -204,9 +381,9 @@
             <p>普通—验证—故障—恢复四态可读；入口、时段、状态、人工、来源、退出六类信号把“现在能做什么”说清楚。</p>
           </article>
         </div>
-        <table>
+        <table tabindex="0">
           <thead>
-            <tr><th>普通</th><th>验证</th><th>故障 / 停止</th><th>恢复</th></tr>
+            <tr><th scope="col">普通</th><th scope="col">验证</th><th scope="col">故障 / 停止</th><th scope="col">恢复</th></tr>
           </thead>
           <tbody>
             <tr>
@@ -221,6 +398,211 @@
           结构化回链：<code>visual/assets/key-area-evidence-matrix.json#twin_track_frontend_contract</code>；该合同只记录概念空间关系、公众旅程、时段和成熟度护栏，不新增场景编号、几何或现场成绩。JZ-AIOS、G0—G3、T-02、证据门和权利台账继续在后续章节作为后台治理内核。
         </p>
       </section>
+      <section id="non-ai-first" aria-labelledby="non-ai-first-title">
+        <h2 id="non-ai-first-title">非 AI 优先公共城市：七项权利与同任务双路径</h2>
+        <div class="notice">
+          <strong>先有不依赖技术的完整服务，再谈可选 AI：</strong>
+          公众从实体权利图例进入，沿纸面、口头、实体导视和人工主路径完成基本任务；AI 只是在易懂披露和单独自愿同意后的可选支线。两条路径必须汇入同一结果、费用规则、责任队列、申诉纠正和停止恢复。这里的“永久”是未来服务窗口不得删除的设计权利，不是现状值班或批准声明。
+        </div>
+        <figure>
+          <img src="../assets/figures/non-ai-service-blueprint.png" alt="非 AI 优先公共服务蓝图：七项永久权利、主非 AI 路径、可选 AI 路径、三处服务接口、群体分层验收和失败侧线" />
+          <figcaption>绿色主线可独立完成基本任务；蓝色虚线只表示可选 AI；橙色失败侧线要求停止、人工接管、退出临时叠层并独立复测。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>七项不可删除权利</b><p>无需账户/扫码、完整非 AI、连续无障碍意图、人工交接、同意撤回、申诉纠正、无屏安静。现场无障碍合规仍待勘测、共测和专业复核。</p></article>
+          <article class="card"><b>三处不复制</b><p>众智园以设备隔离和接管恢复为核心；原点社区以无屏共学、口头/纸面撤回和居民日常为核心；大钟寺以四向通勤、来源纠错和双入口人工台为核心。</p></article>
+          <article class="card"><b>四组分别验收</b><p>老年人、残障/行动不便者、低数字素养者、无账户/无智能设备者分别记录完成、放弃、断点、等待、交接和权利实现，不能被总体平均掩盖。</p></article>
+          <article class="card"><b>停止不是断服</b><p>硬性失败停止自动化，不赋予 AI 继续权；普通路径和非 AI 任务保留，或给出安全拒绝与人工转交。独立复测和还场未闭合则保持停止或退役。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">可核验文件覆盖</th><th scope="col">现实计数</th><th scope="col">仍待提交</th><th scope="col">当前决定</th></tr></thead>
+          <tbody><tr><td>7 项权利 · 3 处合同 · 4 类群体 · 6 条旅程</td><td>运营主体 0 · 人员 0 · 现实交互 0 · 已知群体结果 0</td><td>地点、时段、责任主体、无障碍复核、样本、阈值、现场记录、独立复测</td><td>全部 G0；不允许成熟度升级</td></tr></tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/non-ai-parity-contract.json"><code>visual/assets/non-ai-parity-contract.json</code></a> 与 <a href="assets/key-area-evidence-matrix.json"><code>key-area-evidence-matrix.json#non_ai_first_public_city_contract</code></a>。临时 geometry、现有场景编号和 <code>not_fully_cleared</code> 权利状态不变。</p>
+      </section>
+      <section id="maintenance" aria-labelledby="maintenance-title">
+        <h2 id="maintenance-title">维护型城市：普通问题怎样回到普通日常</h2>
+        <div class="notice">
+          <strong>AI 不是进入条件：</strong>
+          居民可从普通、人工或非 AI 路径提出问题；图中“问题壳”和“工单壳”只是待填结构，不是已收集投诉或已派发工单。责任接受前不生成现实工单，独立复核后才能继续；重复故障、无安全人工路径或无法恢复日常时必须停止并进入退役复核。
+        </div>
+        <figure>
+          <img
+            src="../assets/figures/implementation-roadmap.png"
+            alt="维护型城市图：十二个既有场景进入五类任务族，沿维修缝线经过问题壳、责任、人工工时、修复和独立复核，再继续、修正、停止或退役并恢复日常；季度地图保持空白"
+          />
+          <figcaption>双语同构的概念维护图；Q1—Q4 保持空白，真实工单为 0，不填伪结果。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card">
+            <b>先维护既有设施</b>
+            <p>顺序固定为检查 → 清洁/调整 → 维修 → 可维修部件替换 → 最后才讨论采购。图中没有预算数字、采购清单或已建设施。</p>
+          </article>
+          <article class="card">
+            <b>让人工劳动可见</b>
+            <p>维修、保洁、有人值守服务、策展和无障碍共同测试都进入责任与复核链；这些是所需角色类型，不代表人员已经确认。</p>
+          </article>
+          <article class="card">
+            <b>现实边界</b>
+            <p>真实投诉、工单、预算、人员、修复、复核、成效、批准和运营均为 0；计划与实际人工工时为 unknown。全部场景仍为 G0。</p>
+          </article>
+        </div>
+        <p>
+          机器可审计入口：<a href="assets/key-area-evidence-matrix.json#maintenance_urbanism_contract"><code>visual/assets/key-area-evidence-matrix.json#maintenance_urbanism_contract</code></a>。该合同只组织既有 12 个场景和八个项目，不新增场景、几何、成熟度、批准、人员或现实服务。
+        </p>
+      </section>
+      <section id="metabolism" aria-labelledby="metabolism-title">
+        <h2 id="metabolism-title">AI 城市代谢账本：先看完整负担，再谈“更绿色”</h2>
+        <div class="notice">
+          <strong>字段覆盖不是环境成绩：</strong>
+          十二个既有 G0 场景都获得七类资源护照，但当前没有一个有效任务分母，也没有能源、算力、设备寿命或人工分钟实测。供应商、责任接受、采购和退出条款均未确认；行业均值、设备铭牌、模拟值和供应商材料不能冒充项目数据。
+        </div>
+        <figure>
+          <img src="../assets/figures/urban-metabolism-ledger.png" alt="京张 AI 城市代谢账本，显示七类完整系统资源、三处十二场景、退出去向、显式未知和公共 NO-GO 门" />
+          <figcaption>从云与边缘一直算到终端、人工、非 AI 基线和场所恢复；12/12 只表示字段存在，现实测量仍为 0。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>七类资源一起看</b><p>算力、能源、设备材料、数据、人工复核、供应商依赖、失败退出成本必须在同一任务分母下解释；不能只报服务器或模型。</p></article>
+          <article class="card"><b>三处负担不复制</b><p>众智园突出设备/电池、事故记录和接管；原点社区突出同意撤回、共享设备、保障与清场；大钟寺突出路线/来源更新、人工台和四向通勤。</p></article>
+          <article class="card"><b>退出要有去向</b><p>保留、维修复用、异地部署、供应商回收、合规处置、数据与日志关闭、普通场所和同任务服务恢复，均需责任与证据。</p></article>
+          <article class="card"><b>显式未知不染绿</b><p><code>not_measured</code>、<code>external_confirmation_required</code> 等状态必须写明理由和替换证据；100% 字段覆盖不能解释成节能或可实施。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">设计覆盖</th><th scope="col">现实证据</th><th scope="col">硬性 NO-GO</th><th scope="col">授权边界</th></tr></thead>
+          <tbody><tr><td>12 场景 · 7 资源 · 7 类退出去向</td><td>有效分母 0 · 实测能源 0 · 实测算力 0 · 人工分钟 0 · 供应商 0</td><td>只算服务器、借用均值、遗漏人工/还场、无导出维修退出、普通路径变弱</td><td>PASS 也不等于部署、场地、采购、成熟度、清权或环境收益</td></tr></tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/urban-metabolism-ledger.json"><code>visual/assets/urban-metabolism-ledger.json</code></a> 与 <a href="assets/key-area-evidence-matrix.json#urban_metabolism_contract"><code>key-area-evidence-matrix.json#urban_metabolism_contract</code></a>。geometry、现有场景编号、G0 与 <code>not_fully_cleared</code> 均不变。</p>
+      </section>
+      <section id="failure-governance" aria-labelledby="failure-governance-title">
+        <h2 id="failure-governance-title">反脆弱失败治理：三载体同步，恢复不越权</h2>
+        <div class="notice">
+          <strong>先恢复普通使用，再讨论继续：</strong>
+          暂停、复核、恢复、撤回或退役必须同步准备场景护照、公共时刻表和证据矩阵三份回写。任一缺失或矛盾即向最保守状态 fail-closed；运行态、G0—G3、授权态和服务态不能压成一个颜色。T-02 是合成治理回放，不是现实事故或现场恢复。
+        </div>
+        <figure>
+          <img src="../assets/figures/failure-governance-writeback.png" alt="反脆弱失败治理图，显示六类失败、停止恢复七步故事板、场景护照公共时刻表证据矩阵三载体回写、四轴状态、申诉和主动退役" />
+          <figcaption>同一事件写回三个载体；旧证据保留，申诉进入 go/no-go，未闭合则停止或退役。图为 G0 概念合同，现实事件与责任确认均为 0。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>六类失败，不做羞辱榜</b><p>安全/无障碍、权利/同意、来源/版本、服务/交接、证据/决策、场所/退出分别决定停止强度。公开任务、状态、纠正和角色，不公开身份、敏感叙述或个人数据。</p></article>
+          <article class="card"><b>三载体原子回写</b><p>护照保存后台事实，时刻表说明公众现在能做什么，证据矩阵说明主张怎样暂停、缩小、更正或退出。缺一项就不重启。</p></article>
+          <article class="card"><b>申诉必须改变决策</b><p>口头、纸面或人工入口无需账户、扫码或 AI；回执必须落到暂停、缩小、更正、复测、撤回、退役或有理由不改变。</p></article>
+          <article class="card"><b>退役是合法 NO-GO</b><p>重复硬失败、无停止权限、普通路径无法恢复、权利未闭合、复测不能复现或退出无去向时，主动退役并留下组件、数据、服务和场所回执。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">设计合同</th><th scope="col">现实计数</th><th scope="col">显式未知</th><th scope="col">常驻授权边界</th></tr></thead>
+          <tbody><tr><td>6 失败类 · 5 回写事件 · 8 人工角色类型 · 4 分离状态轴</td><td>现实失败 0 · 确认停止权限 0 · 公开纠正 0 · 现实独立复测 0 · 退役 0</td><td>停止到人工交接时间 unknown · 普通使用恢复时间 unknown · 责任与阈值待确认</td><td>文件检查、合成 PASS、复测或恢复验收均不授权试用、采购、建设或部署</td></tr></tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/failure-governance-register.json"><code>visual/assets/failure-governance-register.json</code></a> 与 <a href="assets/key-area-evidence-matrix.json#antifragile_failure_governance_contract"><code>key-area-evidence-matrix.json#antifragile_failure_governance_contract</code></a>。geometry、现有 SCENE/JZ/T 编号、G0 和 <code>not_fully_cleared</code> 均不变。</p>
+      </section>
+      <section id="climate-resilience" aria-labelledby="climate-resilience-title">
+        <h2 id="climate-resilience-title">气候韧性验证走廊：普通蓝绿基线先成立</h2>
+        <div class="notice">
+          <strong>绿地率不是热舒适，传感器不是园林水务：</strong>
+          连续普通路径、遮阴与可达休息意图、静态非 AI 提示、人工巡检和雨洪/生态维护净空先形成完整日常服务；AI 辅助提示与小月河观察翼只作为未来可能获批的间歇、可拒绝、可停止、可拆叠层。观察翼是概念关系，不是精确河岸位置、现状建筑、法定退界或已建设施。
+        </div>
+        <figure>
+          <img src="../assets/figures/climate-resilience-corridor.png" alt="气候韧性验证走廊总图和剖面：普通蓝绿路径、遮阴休息、静态提示、人工巡检、雨洪与生态维护净空、可选 AI 提示、可拆观察边和脆弱群体四态旅程" />
+          <figcaption>G0 概念合同：实测 0、设备 0、现实提示 0、责任确认 0、还场回执 0；图件不产生水文、热舒适、无障碍、批准或成熟度结论。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>普通剖面先完整</b><p>普通通行、实体导视、遮阴/休息意图、静态提示、口头或纸面人工交接和直接离开均不依赖账户、扫码、屏幕、传感器、模型、网络或 AI。</p></article>
+          <article class="card"><b>同任务两种提示</b><p>静态非 AI 是主路径；可选支线必须由同一未来责任人确认同一行动、人工、申诉和退出。来源过期、两支线冲突、无人确认或不可达时只停辅助层。</p></article>
+          <article class="card"><b>雨洪与维护净空</b><p>渗透、溢流、园林水务检修与生态过程优先；设备、固定件、排队和活动不得进入。极端天气活动全停，传感器不能替代现场专业判断。</p></article>
+          <article class="card"><b>退出恢复普通场所</b><p>构件、固定、电源/网络、数据/服务、标识/排队和表面逐项关闭并独立验收；场所与同任务服务在无设备时仍完整，恢复不自动升级 G0。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">未来实测对象</th><th scope="col">类型化证据锚点</th><th scope="col">当前值</th><th scope="col">不得证明</th></tr></thead>
+          <tbody>
+            <tr><td>连续遮阴 / 可达休息</td><td>测绘路径或节点 + 有日期观察 / 无障碍共测</td><td>unknown</td><td>绿地率和图面覆盖不能证明热舒适或可达</td></tr>
+            <tr><td>人工巡检 / 提示误报漏报</td><td>版本化路线日志 + 预注册同任务事件 + 独立复测</td><td>0 次现实事件</td><td>模板和合成 PASS 不能证明人员或准确率</td></tr>
+            <tr><td>雨洪维护 / 停止 / 设备退出</td><td>官方设施清单 + 事件时间戳 + 全组件还场回执</td><td>unknown / 0 回执</td><td>概念剖面不能证明水文、市政、海绵或恢复绩效</td></tr>
+          </tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/climate-resilience-contract.json"><code>visual/assets/climate-resilience-contract.json</code></a> 与 <a href="assets/key-area-evidence-matrix.json#climate_resilience_corridor_contract"><code>key-area-evidence-matrix.json#climate_resilience_corridor_contract</code></a>。geometry、现有 SCENE/JZ/T 编号、G0、后台治理和 <code>not_fully_cleared</code> 均不变。</p>
+      </section>
+      <section id="time-museum" aria-labelledby="time-museum-title">
+        <h2 id="time-museum-title">百年时间博物馆：可核验·可纠错·无屏可达的城市时间教育线</h2>
+        <div class="notice">
+          <strong>史实不是比喻，生成内容必须标识：</strong>
+          京张铁路的勘测、通车、高铁、遗址公园与 AI 的训练、验证、失败、纠错、退役并置为一条可纠错的时间教育线；每个史实携带来源等级，争议内容可停止下架纠错版本保留恢复，所有节点无需账号扫码屏幕或 AI。
+        </div>
+        <figure>
+          <img src="../assets/figures/century-timeline.png" alt="百年时间博物馆：双轨对照图谱、史实来源等级表、争议纠错五步流与无屏节点链" />
+          <figcaption>G0 概念合同：馆藏 0 · 口述史 0 · 实测 0 · 责任确认 0；图件不声称馆藏、精确档案位置或已运营展览。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>百年时间轴</b><p>五条史实对象，每条标注来源等级（官方档案/包内登记/公开报道/待复核/Osm背景/生成内容/口述史待定），允许用途和未知项一一对应。</p></article>
+          <article class="card"><b>争议纠错五步流</b><p>停止→下架→纠错→版本保留→恢复；独立复核 + 公众说明后恢复，否则保持下架或主动退役；停止/下架不阻断普通路径与人工服务。</p></article>
+          <article class="card"><b>无屏节点链</b><p>起点站牌→对照图谱牌→证据更新墙；全程无需账号、二维码、屏幕或 AI；数字增强仅作可选补充且不成为理解门槛。</p></article>
+          <article class="card"><b>口述史同意模板</b><p>采集前合同状态；同意可随时撤回，撤回后内容从公开侧下架，版本保留仅限内部最小化存证；不伪造访谈记录。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">文化指标</th><th scope="col">设计期状态</th><th scope="col">现实核验方式</th><th scope="col">禁止误读</th></tr></thead>
+          <tbody>
+            <tr><td>史实来源可核验率</td><td>unknown</td><td>现场观察 + 独立复测</td><td>字段覆盖率 ≠ 现实成效</td></tr>
+            <tr><td>生成内容标识覆盖</td><td>unknown</td><td>人工检查 + 抽样审计</td><td>设计覆盖 ≠ 现实标识兑现</td></tr>
+            <tr><td>争议处理时间</td><td>unknown</td><td>过程日志 + 时间戳</td><td>模板 ≠ 现实响应速度</td></tr>
+            <tr><td>无屏完成导览率</td><td>unknown</td><td>现场或受控测试</td><td>设计字段覆盖 ≠ 实际完成率</td></tr>
+            <tr><td>年度退役内容数</td><td>0</td><td>退役清单 + 回执</td><td>机制定义 ≠ 现实退役事件</td></tr>
+          </tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/century-time-museum-contract.json"><code>visual/assets/century-time-museum-contract.json</code></a>。geometry、现有 SCENE/JZ/T 编号、G0 和 <code>not_fully_cleared</code> 均不变。</p>
+      </section>
+
+      <section id="mission-economy" aria-labelledby="mission-economy-title">
+        <h2 id="mission-economy-title">公共任务经济：问题驱动的产业与人才转化</h2>
+        <div class="notice">
+          <strong>验证通过 ≠ 采购或部署授权：</strong>
+          不以虚构企业名单、投资额或招商承诺证明产业价值；以真实公共问题、可复测任务、专业服务、独立复测和退出机制连接企业、高校、社区与城市部门；原型采购、有限试用、采购与常态部署逐级独立书面授权。
+        </div>
+        <figure>
+          <img src="../assets/figures/industry-public-value-state.png" alt="产业—公共价值状态图：公共任务生命周期、四轴分离、授权阶梯与公共收益回流" />
+          <figcaption>G0 概念机制：任务 0 · 小团队 0 · 复测 0 · 书面确认 0；图件不声称企业、采购、投资、伙伴或已部署服务。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>公共任务生命周期</b><p>问题发布→问题质量门→小团队公平准入→离线原型→独立复测门→结果回流→退出或退役；任何一步失败即 fail-closed，停止/退出不阻断普通公共路径与人工服务。</p></article>
+          <article class="card"><b>准入与退出</b><p>无账号门槛、不要求预付合规成本、同一任务存在人工或非 AI 路径；小团队与大机构同池竞争；退出记录不进入招聘或人才排名。</p></article>
+          <article class="card"><b>采购与知识产权边界</b><p>原型采购≠采购授权≠部署授权；知识产权边界保持 not_cleared，独立逐文件审计（当前 0）完成前不写成已解决。</p></article>
+          <article class="card"><b>公共收益回流</b><p>任务结果、失败归档与独立复测结论以可理解形式回到沿线普通使用者，不依赖投资额；反馈只作下一轮问题输入。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">决定指标</th><th scope="col">设计期状态</th><th scope="col">现实核验方式</th><th scope="col">禁止误读</th></tr></thead>
+          <tbody>
+            <tr><td>公共任务可验证度</td><td>unknown</td><td>现场观察 + 独立复测</td><td>机器 PASS ≠ 现实成效</td></tr>
+            <tr><td>小团队参与比例</td><td>unknown</td><td>现场观察 + 责任记录</td><td>设计覆盖 ≠ 现实参与</td></tr>
+            <tr><td>独立复测覆盖</td><td>unknown</td><td>独立复测记录</td><td>证据门通过 ≠ 独立复测完成</td></tr>
+            <tr><td>任务退出率</td><td>0</td><td>退出事件记录</td><td>机制定义 ≠ 现实退出事件</td></tr>
+            <tr><td>机构书面确认状态</td><td>0</td><td>书面确认文件</td><td>建议角色 ≠ 已承诺合作</td></tr>
+          </tbody>
+        </table>
+        <p>机器可审计入口：<a href="assets/mission-economy-contract.json"><code>visual/assets/mission-economy-contract.json</code></a>。责任主体均为角色待确认；geometry、现有 SCENE/JZ/T 编号、G0 和 <code>not_fully_cleared</code> 均不变。</p>
+      </section>
+
+      <section id="civic-operations" aria-labelledby="civic-operations-title">
+        <h2 id="civic-operations-title">长期公共运营：普通日常不断轨</h2>
+        <div class="notice">
+          <strong>概念日历不是排班表：</strong>
+          全年默认是普通公共日；问题季、开源季、城市 Beta 季和 Proof Week 均为未排期、未授权或待条件关闭的 G0 叠层。既有 22:00—07:00 只表示设计上的静音/无屏优先，不是现实开放时间、夜班、噪声或照度承诺。活动热度、国际传播和无偿志愿劳动不能替代居民日常、维护、投诉和退役责任。
+        </div>
+        <figure>
+          <img src="../assets/figures/year-round-civic-operations.png" alt="全年公共运营审查图：普通日与条件季节、同一居民昼夜故障恢复旅程、角色与三载体回写、年度失败公开和保持修正扩展退役决策" />
+          <figcaption>G0 概念合同：已确认活动 0 · 人员/班次 0 · 预算 0 · 国际伙伴 0 · 现实投诉/失败/恢复/退役 0；开放时段与运行成绩 unknown。</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><b>全年普通日 + 无活动日</b><p>连续日常轨、无账户/无扫码、非 AI 完整任务、无屏信息、维护和投诉入口先成立。无活动日用于证明空间不依赖节庆；已确认日期为 0。</p></article>
+          <article class="card"><b>同一居民四窗旅程</b><p>昼间、夜间/低人员、故障、恢复始终使用同一任务和权利。人工只能如实显示在线/离线/unknown；故障先隔离验证，恢复先还普通路径。</p></article>
+          <article class="card"><b>角色与劳动不隐身</b><p>普通服务、社区议程、事故值班、停止、维护退役、回写、权利、独立复核八类角色均待确认；志愿劳动不得填补连续服务、安全、事故或法定责任。</p></article>
+          <article class="card"><b>失败公开 + 年度去留</b><p>通过、失败、投诉、纠错、责任空缺、劳动、维护退役和本地公共收益同时公开；只报成功失败。保持/修正/扩展/退役不受年份、热度、CI 或 PR 自动驱动。</p></article>
+        </div>
+        <table tabindex="0">
+          <thead><tr><th scope="col">三载体</th><th scope="col">运营回写</th><th scope="col">冲突处理</th><th scope="col">现实边界</th></tr></thead>
+          <tbody><tr><td>场景护照 · 公共时刻表 · 证据矩阵</td><td>准入/暂停 · 人工状态 · 投诉 · 故障/恢复 · 纠错/撤回 · 退役 · 年度决定</td><td>任一缺失或矛盾，发布最保守状态并禁止验证重启</td><td>12 场景、8 项目、3 重点区、geometry、G0 与 not_fully_cleared 均不变</td></tr></tbody>
+        </table>
+        <p>三处仍不互换：众智园保护设备隔离与独立还场；原点社区保护一街两院、撤回和居民静音；大钟寺保护四向通勤、人工台和来源纠错。国际远程复测只有改善本地决定、无障碍、维护、安全或普通服务才有公共收益，传播规模不计。</p>
+        <p>机器可审计入口：<a href="assets/civic-operations-contract.json"><code>visual/assets/civic-operations-contract.json</code></a> 与 <a href="assets/key-area-evidence-matrix.json#long_term_civic_operations_contract"><code>key-area-evidence-matrix.json#long_term_civic_operations_contract</code></a>。本节不构成活动、排班、预算、伙伴、运营、试用、采购、建设、部署或专项批准。</p>
+      </section>
+
       <section id="review-path">
         <h2>命名与评审路径</h2>
         <p>
@@ -239,12 +621,6 @@
           是文档字段覆盖，不是测试成绩；已完成预注册、获批窗口、现场执行和已知结果均为
           0，全部节点仍为 G0。
         </div>
-        <figure>
-          <img
-            src="../assets/figures/implementation-roadmap.png"
-            alt="G1 预注册、停止恢复与独立复测路径"
-          />
-        </figure>
         <div class="grid">
           <article class="card">
             <b>T-03 · 空间与公共利益示例测试</b>
@@ -289,12 +665,12 @@
           公开报道显示京张铁路遗址公园二期已于 2026-08-06
           开放。本方案不再把连续绿廊、基础慢行和全龄活动写成待建成果，而只提出可逆、可退出、必须证明净增益的服务层。桌面研究不等于现场踏勘、竣工图或审批证据。
         </div>
-        <table>
+        <table tabindex="0">
           <thead>
             <tr>
-              <th>公开报道的现实基线</th>
-              <th>本方案只增加什么</th>
-              <th>进入 G1 前必须核验</th>
+              <th scope="col">公开报道的现实基线</th>
+              <th scope="col">本方案只增加什么</th>
+              <th scope="col">进入 G1 前必须核验</th>
             </tr>
           </thead>
           <tbody>
@@ -369,80 +745,116 @@
         </div>
       </section>
       <section id="scope">
-        <h2>三层范围与用地分区</h2>
+        <h2>三层范围与临时投稿用地分区</h2>
         <p>
-          43.6 km² 统筹层研究协同机制，约 11.4 km²
-          总体层表达概念结构，三处临时重点区表达可继续深化的状态站。36
-          个单元完整分区；法定红线、容积率、高度与道路控制保持未知。
+          43.6 km² 仅是公开任务语境；约 11.4 km²
+          只由临时投稿容器派生，三处重点区也只是待真实资料替换的任务角色容器。36
+          个编码对象是包内功能信封，不是 36 个法定地块；红线、容积率、高度、道路控制与精确位置均保持未知。
         </p>
         <figure>
           <img
             src="../assets/figures/land-use-structure.png"
-            alt="用地与三层范围传导"
+            alt="36 个包内功能信封及三类空间责任；不代表法定地块、精确位置或建设控制"
           />
         </figure>
       </section>
-      <section id="areas">
-        <h2>三处重点区域</h2>
+      <section id="areas-evidence">
+        <h2>重点区域：三座换轨场与三种公共空间原型</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>VERIFY · 众智园平行验证庭</h3>
+            <p><strong>先保什么：</strong>公众观察边与非 AI 通行。</p>
+            <p><strong>怎么换轨：</strong>自愿从人工点进入公告离线验证；设备隔离带与维护边不穿越日常路径。</p>
+            <p><strong>怎么还场：</strong>设备、围挡、线缆退场，表面、绿化、声光复核；独立复测前不重启。</p>
+          </article>
+          <article class="card">
+            <h3>CO-CREATE · 原点社区一街两院四节点</h3>
+            <p><strong>先保什么：</strong>居民日常街、无屏停留与无账号通行。</p>
+            <p><strong>怎么换轨：</strong>在问题院或评议院自愿参与，可在四个节点撤回；所有工具离开通行线。</p>
+            <p><strong>怎么还场：</strong>屏幕、扩声、采集与标识退出，纸面与人工保留，两院恢复居民日常。</p>
+          </article>
+          <article class="card">
+            <h3>PUBLISH · 大钟寺四象限步行 + 一厅一台</h3>
+            <p><strong>先保什么：</strong>四向通勤、静音休憩、实体导视与人工同任务服务。</p>
+            <p><strong>怎么换轨：</strong>证据发布退到路径外；过期、冲突或转接失败即下线。</p>
+            <p><strong>怎么还场：</strong>发布物料与声光退出，来源纠正并全量复测；四向只表示待核方向，不锚定车站。</p>
+          </article>
+        </div>
         <figure>
           <img
             src="../assets/figures/key-areas.png"
-            alt="三处重点区差异化概念平面、G1 前置与四态切换"
+            alt="三座换轨场的差异化概念平面、首层公共界面、连续非 AI 路径和四步使用旅程"
           />
         </figure>
         <figure>
           <img
             src="../assets/figures/key-area-sections.png"
-            alt="三处重点区差异化概念剖面与可逆模式切换"
+            alt="三座换轨场的差异化关系剖面、普通验证故障恢复四态和场所恢复验收"
           />
         </figure>
         <p>
-          平面、剖面与证据矩阵使用同一套四态名称：众智园为生态日常—预约离线验证—未来获批限域共测—事故隔离；原点社区为社区日常—问题门诊与共学—未来获批共创共测—静音与保障恢复；大钟寺为通勤与休憩—预约证据发布—未来获批服务试用—来源与服务恢复。12
-          项均为 G0 概念状态。
+          两张图使用同一读法：先画普通状态，再叠加可停止服务；绿线始终连续，活动、排队、设备和线缆不得侵占。三处共同遵守 22:00—07:00 静音门，测试、扩声和活动不得取得优先权，普通路径、无屏信息与人工求助仍须可用。众智园、原点社区和大钟寺分别以设备隔离、同意撤回和通勤/来源纠错形成三组四态；全部仍为 G0 概念关系，恢复验收均为
+          <code>unknown / 未执行</code>。
         </p>
         <div class="notice">
-          平面与剖面只显示关系；淡色虚线为临时范围，图面不按比例，全部节点仍为
-          G0。正式边界、测绘/竣工证据、权属/责任角色、专业控制、批准和现场复测均尚未取得；现场审计、责任主体确认、批准、测试执行和已知结果仍全部为
-          0。证据交叉矩阵把每处临时重点区连到状态站、公共锚点、I/GATE 接口、AI
-          服务区、场景节点和概念验收包；矩阵字段覆盖率 100%
-          只表示文档字段齐全，不代表现场覆盖或运行效果。<code
-            >key-area-evidence-matrix.json</code
-          >
+          <strong>图面入口与证据边界：</strong>平面、关系剖面、首层原型和四态均不按比例；体量不是现状建筑，概念验收不是场地批准。准确边界、测绘/竣工、权属、消防、铁路保护、市政、无障碍和运营责任尚未取得；现场审计、责任确认、批准、测试和已知结果仍全部为
+          0。结构化回链：<code>key-area-evidence-matrix.json#round2_spatial_deepening</code>；字段齐全不代表现场连续、构件可拆或恢复合格。
         </div>
-        <table>
+        <table tabindex="0">
           <thead>
             <tr>
-              <th>重点区</th>
-              <th>状态站 / 空间响应</th>
-              <th>场景</th>
-              <th>G1 前置</th>
-              <th>边界</th>
+              <th scope="col">原型</th>
+              <th scope="col">连续普通路径</th>
+              <th scope="col">人工交接</th>
+              <th scope="col">故障 → 恢复</th>
+              <th scope="col">不可复制 / 尚缺资料</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>PROV-KEY-001 众智园</td>
-              <td>VERIFY · 一园一栈两界面</td>
-              <td>AI-ZONE-001 · SCENE-001—004</td>
-              <td>场地、安全、责任、非 AI 基线、独立复测</td>
-              <td>临时 / 未获批 / 未测试</td>
+              <td>PROV-KEY-001 · VERIFY</td>
+              <td>观察边通行、休憩、申诉；公众永不进入设备维护线</td>
+              <td>人工说明、拒绝、绕行、实体急停</td>
+              <td>隔离验证庭 → 设备退场 → 表面/绿化/声光复核 → 独立复测</td>
+              <td>实体隔离带与维护边；准确缓冲、消防/铁路、恢复结果未知</td>
             </tr>
             <tr>
-              <td>PROV-KEY-002 原点社区</td>
-              <td>CO-CREATE · 一街两院四节点</td>
-              <td>AI-ZONE-002 · SCENE-005—008</td>
-              <td>场地保障、权利同意、撤回、非技术参与、复测</td>
-              <td>临时 / 无合作承诺 / 未测试</td>
+              <td>PROV-KEY-002 · CO-CREATE</td>
+              <td>日常街无账号通过、无屏停留；工具与活动离开通行线</td>
+              <td>纸面说明、可撤回同意、保障支持</td>
+              <td>停止采集/匹配 → 撤牌撤具 → 同意闭合 → 两院回归日常</td>
+              <td>双院关系与四撤回节点；真实街巷、时段、保障责任未知</td>
             </tr>
             <tr>
-              <td>PROV-KEY-003 大钟寺</td>
-              <td>PUBLISH · 四象限步行 + 一厅一台</td>
-              <td>AI-ZONE-003 · SCENE-009—012</td>
-              <td>路线权属、人工窗口、来源维护、同任务对照、复测</td>
-              <td>临时 / 无批准服务点 / 未测试</td>
+              <td>PROV-KEY-003 · PUBLISH</td>
+              <td>四向通勤、实体导视、静音休憩与人工同任务服务</td>
+              <td>来源解释、人工办事、投诉与错误转接</td>
+              <td>错误服务下线 → 发布退场 → 来源纠正 → 全量复测</td>
+              <td>四向通勤十字与来源台账；站域锚定、窗口能力、消防/市政未知</td>
             </tr>
           </tbody>
         </table>
+        <div class="notice" id="ordinary-life-scenes">
+          <strong>先看普通生活，再看可选叠层：</strong>
+          下图是无文字的合成概念可视化，不是现状照片、确认视点、获批设计、设备选型或运行记录。三处都先保留无需账户、扫码、屏幕、网络或 AI 的连续日常路径；
+          <a href="../assets/media/ordinary-life-scenes.md">跳过图像，直接阅读中英文长描述与生成/权利披露</a>。
+        </div>
+        <figure>
+          <img
+            src="../assets/media/ordinary-life-scenes.webp"
+            alt="三联概念场景：左为众智园普通旁路与平行验证庭，中为原点社区无屏居民街与两院，右为大钟寺连续通勤与旁侧人工服务；所有技术叠层均位于普通路径之外"
+          />
+          <figcaption>普通生活空间场景册 · 合成概念图 · 不是现场证据 · 现实成熟度保持 G0</figcaption>
+        </figure>
+        <div class="grid">
+          <article class="card"><h3>普通</h3><p>实体导向、无屏停留、连续无障碍意图和人工说明先独立成立。</p></article>
+          <article class="card"><h3>验证</h3><p>仅表达未来可选、限时、有人负责的路径外可拆叠层；不证明获准时窗存在。</p></article>
+          <article class="card"><h3>故障</h3><p>停止并隔离叠层，人工说明与普通绕行继续；基本任务不得随之关闭。</p></article>
+          <article class="card"><h3>恢复</h3><p>先撤除叠层并还场；独立复核未闭合则保持 G0、继续停止或退役。</p></article>
+        </div>
+        <p>
+          众智园以设备隔离保护旁路，原点社区以同意撤回保护居民日常，大钟寺以来源纠错保护通勤与人工服务。真实照片、确认视点、现场观察、获批构件、运营交互、无障碍结果和恢复结果均为 0；图像不能推出位置、尺度、材料、班次、建设、运行或审批。结构化回链：<code>ordinary-life-media-register.json</code>。
+        </p>
       </section>
       <section id="scenario">
         <h2>AI 场景：从清单到护照</h2>
@@ -455,16 +867,16 @@
           012；公共学习与协作：SCENE-004 / 006 / 007 / 008。各组均为 G0
           概念，不代表批准、部署或现场结果。
         </p>
-        <table>
+        <table tabindex="0">
           <thead>
             <tr>
-              <th>Feature</th>
-              <th>场景</th>
-              <th>风险</th>
-              <th>当前运行门</th>
-              <th>空间边界</th>
-              <th>时段边界</th>
-              <th>公共保护</th>
+              <th scope="col">Feature</th>
+              <th scope="col">场景</th>
+              <th scope="col">风险</th>
+              <th scope="col">当前运行门</th>
+              <th scope="col">空间边界</th>
+              <th scope="col">时段边界</th>
+              <th scope="col">公共保护</th>
             </tr>
           </thead>
           <tbody>
@@ -583,12 +995,12 @@
         <h2>交通慢行与蓝绿公共空间</h2>
         <p>
           I01—I06
-          六个空间接口把横向缝合从口号变成可追踪接口；主绿脊、六条海绵缝合带、九处可逆公共空间和十二个场景节点形成线—面—点网络。
+          是六类包内接口记录；主绿脊、六条海绵缝合带、九处可逆公共空间和十二个场景节点也只是概念数据对象。它们用于检查“日常路径先成立、验证只旁侧出现”，不证明现状网络、精确线位、容量或已建设施。
         </p>
         <figure>
           <img
             src="../assets/figures/mobility-bluegreen.png"
-            alt="六个空间接口、慢行与蓝绿公共空间"
+            alt="普通慢行和维护净空优先、可选验证旁侧叠加的关系图；不表达精确蓝绿网络位置"
           />
         </figure>
       </section>
@@ -626,13 +1038,13 @@
           0。
         </p>
         <h3>年份窗口 + 证据门</h3>
-        <table>
+        <table tabindex="0">
           <thead>
             <tr>
-              <th>阶段</th>
-              <th>进入条件</th>
-              <th>毕业条件</th>
-              <th>回滚触发</th>
+              <th scope="col">阶段</th>
+              <th scope="col">进入条件</th>
+              <th scope="col">毕业条件</th>
+              <th scope="col">回滚触发</th>
             </tr>
           </thead>
           <tbody>
@@ -658,83 +1070,86 @@
         </table>
       </section>
       <section id="metrics">
-        <h2>核心指标</h2>
+        <h2>核心指标：包内计数、临时几何派生与现实证据</h2>
+        <p class="notice">
+          下列数字只分为三类：包内对象计数、临时几何派生值和文件合同覆盖率。“完整／高”只描述文件可审计性，不代表现场绩效、建设完成或批准；现实采集、GO 和批准仍为 0。
+        </p>
         <div class="metrics">
           <article
             class="metric"
             data-metric="site_area_sqm"
             data-value="11412825.385554"
           >
-            <small>临时范围</small><strong>11.41 km²</strong><span>LOW</span>
+            <small>临时几何派生范围</small><strong>11.41 km²</strong><span>非官方</span>
           </article>
           <article
             class="metric"
             data-metric="land_use_unit_count"
             data-value="36"
           >
-            <small>空间单元</small><strong>36</strong><span>HIGH</span>
+            <small>包内功能信封</small><strong>36</strong><span>文件计数</span>
           </article>
           <article class="metric" data-metric="building_count" data-value="180">
-            <small>体量原型</small><strong>180</strong><span>HIGH</span>
+            <small>包内体量原型</small><strong>180</strong><span>文件计数</span>
           </article>
           <article
             class="metric"
             data-metric="key_area_building_count"
             data-value="135"
           >
-            <small>重点区体量原型</small><strong>135</strong><span>MEDIUM</span>
+            <small>包内重点区体量原型</small><strong>135</strong><span>文件计数</span>
           </article>
           <article
             class="metric"
             data-metric="green_ratio"
             data-value="0.126157"
           >
-            <small>绿地比例</small><strong>12.6%</strong><span>LOW</span>
+            <small>临时几何派生绿地比</small><strong>12.6%</strong><span>非绩效</span>
           </article>
           <article
             class="metric"
             data-metric="public_space_ratio"
             data-value="0.012831"
           >
-            <small>公共空间比例</small><strong>1.3%</strong><span>LOW</span>
+            <small>临时几何派生公共空间比</small><strong>1.3%</strong><span>非绩效</span>
           </article>
           <article
             class="metric"
             data-metric="public_space_node_count"
             data-value="9"
           >
-            <small>公共节点</small><strong>9</strong><span>HIGH</span>
+            <small>包内可逆公共节点</small><strong>9</strong><span>文件计数</span>
           </article>
           <article class="metric" data-metric="gateway_count" data-value="6">
-            <small>城市接口</small><strong>6</strong><span>HIGH</span>
+            <small>包内城市接口</small><strong>6</strong><span>文件计数</span>
           </article>
           <article
             class="metric"
             data-metric="mapped_scenario_node_count"
             data-value="12"
           >
-            <small>场景护照节点</small><strong>12</strong><span>HIGH</span>
+            <small>包内场景护照节点</small><strong>12</strong><span>文件计数</span>
           </article>
           <article
             class="metric"
             data-metric="ai_service_zone_count"
             data-value="3"
           >
-            <small>AI 服务区</small><strong>3</strong><span>HIGH</span>
+            <small>包内 AI 服务角色区</small><strong>3</strong><span>文件计数</span>
           </article>
           <article
             class="metric"
             data-metric="scenario_passport_coverage_ratio"
             data-value="1.0"
           >
-            <small>护照覆盖</small><strong>100.0%</strong><span>HIGH</span>
+            <small>G0 护照字段覆盖</small><strong>100.0%</strong><span>文件合同</span>
           </article>
           <article
             class="metric"
             data-metric="manual_fallback_coverage_ratio"
             data-value="1.0"
           >
-            <small>人工兜底覆盖</small><strong>100.0%</strong><span>HIGH</span>
+            <small>人工兜底字段覆盖</small><strong>100.0%</strong><span>文件合同</span>
           </article>
           <article
             class="metric"
@@ -742,10 +1157,10 @@
             data-value="1.0"
           >
             <small>非 AI 通道覆盖</small><strong>100.0%</strong
-            ><span>HIGH</span>
+            ><span>文件合同</span>
           </article>
           <article class="metric" data-metric="phase_count" data-value="3">
-            <small>阶段门</small><strong>3</strong><span>HIGH</span>
+            <small>包内阶段门</small><strong>3</strong><span>文件计数</span>
           </article>
         </div>
         <figure>
@@ -780,7 +1195,7 @@
             <p>项任务映射到特定章节、图层、指标、来源、假设与检查</p>
           </article>
           <article class="card">
-            <strong>29</strong>
+            <strong>35</strong>
             <p>条来源分别记录允许与禁止用途</p>
           </article>
           <article class="card">
@@ -800,12 +1215,12 @@
             <p>项包内自检，含双语视觉等价检查与一项明确 UNKNOWN 的权利放行门</p>
           </article>
         </div>
-        <table>
+        <table tabindex="0">
           <thead>
             <tr>
-              <th>检查</th>
-              <th>结果</th>
-              <th>含义</th>
+              <th scope="col">检查</th>
+              <th scope="col">结果</th>
+              <th scope="col">含义</th>
             </tr>
           </thead>
           <tbody>
@@ -910,7 +1325,7 @@
         <h2>来源—资产—权利证据</h2>
         <div class="grid">
           <article class="card">
-            <strong>29 / 29</strong>
+            <strong>50 / 50</strong>
             <p>
               来源记录与 schema
               化权利证据一一对应；缺失发布日期、原格式、摘要或条款时明确记为
@@ -925,7 +1340,7 @@
             </p>
           </article>
           <article class="card">
-            <strong>70 / 70</strong>
+            <strong>125 / 125</strong>
             <p>
               manifest 预期路径与逐文件资产记录严格对应；5
               个粗组仅保留兼容用途，最终摘要待从最终 Git blobs 刷新。
@@ -954,10 +1369,13 @@
           与 <code>manifest.json</code>。
         </p>
       </section>
+
+    <section id="reversible-assemblies"><h2>三处可逆构件与恢复装配册</h2><p>六阶段把安装前证据、开放前核验、普通使用、停止隔离、拆除退场和恢复验收连成一条可阻断链；三处共用审查语法但不共用构图。所有专业字段保持 unknown，现实安装与验收为 0。</p><figure><img src="../assets/figures/reversible-components.png" alt="三处可逆构件与恢复装配册"><figcaption>G0 · TYPE / DIMENSION / MATERIAL / CONNECTION / SPECIALIST CLEARANCE = UNKNOWN · D01-D08 + H01-H07 · not_fully_cleared</figcaption></figure><p><a href="assets/reversible-component-restoration-register.json">reversible-component-restoration-register.json</a> · Professionals may revise, reject or delete the concept.</p></section>
+    <section id="field-evidence-intake"><p class="tag">EMPTY INTAKE · ZERO FIELD DATA · NO MATURITY UPGRADE</p><h2>现场证据采集与替换入口</h2><p><strong>模板不等于证据。</strong> D01—D08 当前均为 <code>not_collected</code>；现实材料、现场值、专业接收、批准和完成走查均为 0。未来材料必须同时说明来源、时间/版本、范围、保管链、权利/隐私、哈希、能证明与不能证明事项。</p><figure><img src="../assets/figures/field-evidence-intake.png" alt="现场证据采集与替换总图：普通基线、八类空白资料包、保管链、专业处置和三处差异化未来采集路线。"><figcaption>接收用于复算不等于批准；重大缺口仍为 NO-GO。</figcaption></figure><div class="grid"><article class="card"><strong>众智园</strong><p>设备隔离、实体停止、人工接管、before-state 与还场回执。</p></article><article class="card"><strong>原点社区</strong><p>无屏同任务、同意撤回、保障、去身份化人群差异与居民日常。</p></article><article class="card"><strong>大钟寺</strong><p>四向高峰连续、计数分母、来源版本、路径外发布与纠错。</p></article></div><div class="notice">#2266 仅提供公开处置方法；不带入其品牌、构图、几何、指标、图件或临时结论。<a href="assets/field-evidence-intake-contract.json">读取结构化空白合同</a>。</div></section>
       <section id="sources">
         <h2>来源与假设</h2>
         <p>
-          <code>sources.json</code> 登记 29 条来源及用途边界，并以稳定
+          <code>sources.json</code> 登记 50 条来源及用途边界，并以稳定
           <code>rights_evidence_id</code> 回链权利证据。4 条公开网页证据记录包外
           Firecrawl 抓取摘要，15
           条网页没有内容摘要；抓取缓存均不进入投稿包。<code
@@ -967,7 +1385,9 @@
           只作背景，公开报道不等于踏勘，任何外部区域协同均为建议，不代表机构已承诺。
         </p>
       </section>
-    </main>
+        </div>
+      </details>
+</main>
     <footer>
       COMMUNITY-DISPLAY-ONLY · Offline static artifact · No remote scripts,
       tracking, forms or APIs. Provisional geometry / Concept design / Human and

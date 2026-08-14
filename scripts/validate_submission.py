@@ -10,12 +10,16 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import os
 import re
 import sys
 from dataclasses import dataclass, field
 from pathlib import Path, PurePosixPath
 from typing import Iterable
+
+from front_matter import parse_front_matter
+from git_blob_hashes import git_blob_sha256
 
 
 POLICY_ROOT = Path(__file__).resolve().parents[1]
@@ -104,6 +108,13 @@ SPATIAL_ITEM_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{2,63}$")
 ITERATION_RE = re.compile(r"^v?\d+(?:\.\d+){0,2}(?:[-+][A-Za-z0-9.-]+)?$")
 CHANGELOG_VERSION_HEADING_RE = re.compile(r"^##\s+v?\d+(?:\.\d+){0,2}\s+-\s+\d{4}-\d{2}-\d{2}\s*$")
 ALLOWED_ASSET_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
+ALLOWED_VIDEO_EXTENSIONS = {".mp4", ".webm"}
+ALLOWED_AUDIO_EXTENSIONS = {".mp3", ".m4a", ".ogg"}
+ALLOWED_MEDIA_SIDECAR_EXTENSIONS = {".vtt", ".md"}
+ALLOWED_MEDIA_EXTENSIONS = (
+    ALLOWED_VIDEO_EXTENSIONS | ALLOWED_AUDIO_EXTENSIONS | ALLOWED_MEDIA_SIDECAR_EXTENSIONS
+)
+ALLOWED_MEDIA_FILE_EXTENSIONS = ALLOWED_MEDIA_EXTENSIONS | ALLOWED_ASSET_EXTENSIONS
 ALLOWED_DRAWING_EXTENSIONS = {".pdf"}
 PACKAGE_ROOT_JSON_FILES = {
     "manifest.json",
@@ -191,6 +202,34 @@ FORMAL_NONEMPTY_GEOMETRY_FILES = {
     "public_space.geojson",
     "phasing.geojson",
 }
+# constraints.geojson is deliberately absent from FORMAL_NONEMPTY_GEOMETRY_FILES: with no official
+# regulatory-control geometry published for this site, an empty constraint layer is a legitimate and
+# accepted outcome. The advisory below never changes that; it only asks that the gap be recorded
+# somewhere machine-readable, so "deliberately empty" is distinguishable from "never looked at".
+CONSTRAINTS_DATA_GAP_DECLARATION_KEYS = (
+    "data_gap",
+    "data_gaps",
+    "missing_official_layers",
+    "constraint_status",
+)
+CONSTRAINTS_GAP_ASSUMPTION_ID_PATTERN = re.compile(r"control|constraint|regulat", re.IGNORECASE)
+CONSTRAINTS_GAP_ASSUMPTION_TERMS = (
+    "regulatory control",
+    "regulatory plan",
+    "control plan",
+    "statutory control",
+    "road redline",
+    "road red line",
+    "redline",
+    "red line",
+    "constraint",
+    "控规",
+    "管控",
+    "红线",
+    "约束",
+    "控制线",
+    "文保",
+)
 TRUSTED_BOUNDARY_SOURCE_TYPES = {
     "official_public",
     "official_open_data",
@@ -254,6 +293,8 @@ MAX_MARKDOWN_BYTES = 256 * 1024
 MAX_JSON_BYTES = 512 * 1024
 MAX_GEOJSON_BYTES = 10 * 1024 * 1024
 MAX_ASSET_BYTES = 5 * 1024 * 1024
+MAX_VIDEO_BYTES = 20 * 1024 * 1024
+MAX_AUDIO_BYTES = 8 * 1024 * 1024
 MAX_DRAWING_BYTES = 10 * 1024 * 1024
 MAX_HTML_BYTES = 2 * 1024 * 1024
 MAX_VISUAL_ASSET_BYTES = 5 * 1024 * 1024
@@ -311,6 +352,7 @@ FORBIDDEN_VISUAL_HTML_PATTERNS = [
     (re.compile(r"<script\b[^>]*\bsrc\s*=\s*['\"]?(?:https?:)?//", re.I), "visual HTML must not load remote scripts"),
     (re.compile(r"<link\b[^>]*\bhref\s*=\s*['\"]?(?:https?:)?//", re.I), "visual HTML must not load remote linked resources"),
     (re.compile(r"<(?:img|source|video|audio)\b[^>]*\bsrc\s*=\s*['\"]?(?:https?:)?//", re.I), "visual HTML must not load remote media"),
+    (re.compile(r"<(?:video|audio)\b[^>]*\bautoplay\b", re.I), "visual HTML must not autoplay media"),
 ]
 
 
@@ -325,6 +367,7 @@ class ValidationReport:
     ai_package_stages: dict[str, str] = field(default_factory=dict)
     total_bytes: int = 0
     maintainer_bypass: bool = False
+    strict_manifest_paths: set[str] = field(default_factory=set)
 
     def add_error(self, message: str) -> None:
         self.ok = False
@@ -405,26 +448,6 @@ def load_changed_files(args: argparse.Namespace) -> list[str]:
         if item.strip():
             normalized.append(normalize_changed_path(item))
     return sorted(dict.fromkeys(normalized))
-
-
-def parse_front_matter(text: str) -> tuple[dict[str, str], str]:
-    text = text.lstrip("\ufeff\n")
-    if not text.startswith("---\n"):
-        return {}, text
-    end = text.find("\n---", 4)
-    if end == -1:
-        return {}, text
-    raw = text[4:end].strip()
-    body = text[end + len("\n---") :].lstrip("\n")
-    metadata: dict[str, str] = {}
-    for line in raw.splitlines():
-        line = line.strip()
-        if not line or line.startswith("#") or ":" not in line:
-            continue
-        key, value = line.split(":", 1)
-        value = value.strip().strip('"').strip("'")
-        metadata[key.strip()] = value
-    return metadata, body
 
 
 def requires_bilingual_display(repo_root: Path, proposal_dir: str) -> bool:
@@ -664,6 +687,131 @@ def is_under_assets(parts: list[str]) -> bool:
     return len(parts) >= 5 and parts[3] == "assets"
 
 
+def is_under_media(parts: list[str]) -> bool:
+    return len(parts) == 6 and parts[3] == "assets" and parts[4] == "media"
+
+
+def media_signature_is_valid(path: Path) -> bool:
+    extension = path.suffix.lower()
+    data = path.read_bytes()[:16]
+    if extension in {".mp4", ".m4a"}:
+        return len(data) >= 8 and data[4:8] == b"ftyp"
+    if extension == ".webm":
+        return data.startswith(b"\x1a\x45\xdf\xa3")
+    if extension == ".mp3":
+        return data.startswith(b"ID3") or (
+            len(data) >= 2 and data[0] == 0xFF and data[1] & 0xE0 == 0xE0
+        )
+    if extension == ".ogg":
+        return data.startswith(b"OggS")
+    return True
+
+
+def validate_media_manifest_entries(
+    report: ValidationReport,
+    repo_root: Path,
+    proposal_dir: str,
+    files: list[object],
+    listed_paths: set[str],
+) -> None:
+    entries: dict[str, dict] = {}
+    for item in files:
+        if not isinstance(item, dict) or not isinstance(item.get("path"), str):
+            continue
+        try:
+            safe_path = normalize_changed_path(item["path"])
+        except ValueError:
+            # The main manifest loop reports the unsafe path. Never inspect it here.
+            continue
+        entries[safe_path] = item
+    media_roles = {"video", "audio", "media_poster", "caption_track", "transcript"}
+    for rel_path, item in entries.items():
+        role = item.get("role")
+        extension = Path(rel_path).suffix.lower()
+        if role not in media_roles and not rel_path.startswith("assets/media/"):
+            continue
+        if not rel_path.startswith("assets/media/") or extension not in ALLOWED_MEDIA_FILE_EXTENSIONS:
+            report.add_error(
+                f"{proposal_dir}/manifest.json: media `{rel_path}` must stay under assets/media/ with a supported extension"
+            )
+            continue
+        expected_role = (
+            "video"
+            if extension in ALLOWED_VIDEO_EXTENSIONS
+            else "audio"
+            if extension in ALLOWED_AUDIO_EXTENSIONS
+            else "caption_track"
+            if extension == ".vtt"
+            else "transcript"
+            if extension == ".md"
+            else "media_poster"
+        )
+        if role != expected_role:
+            report.add_error(
+                f"{proposal_dir}/manifest.json: `{rel_path}` must use role={expected_role}"
+            )
+            continue
+        repository_path = f"{proposal_dir}/{rel_path}"
+        linked_path = first_symbolic_link(repo_root, repository_path)
+        if linked_path is not None:
+            report_symbolic_link(report, repo_root, linked_path)
+            continue
+        full_path = repo_root / repository_path
+        if not full_path.is_file():
+            continue
+        if extension in ALLOWED_VIDEO_EXTENSIONS | ALLOWED_AUDIO_EXTENSIONS:
+            if not media_signature_is_valid(full_path):
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: `{rel_path}` does not match its declared media container"
+                )
+            for field in ("title_zh", "title_en", "description_zh", "description_en"):
+                value = item.get(field)
+                if not isinstance(value, str) or len(value.strip()) < 2:
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: media `{rel_path}` needs {field}"
+                    )
+            required_refs = ["transcript"]
+            if role == "video":
+                required_refs.extend(["poster", "caption"])
+            for field in required_refs:
+                reference = item.get(field)
+                if not isinstance(reference, str) or reference not in listed_paths:
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: media `{rel_path}` needs a manifest-listed {field}"
+                    )
+                    continue
+                referenced_role = entries.get(reference, {}).get("role")
+                expected_ref_role = {
+                    "poster": "media_poster",
+                    "caption": "caption_track",
+                    "transcript": "transcript",
+                }[field]
+                if referenced_role != expected_ref_role:
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: media `{rel_path}` {field} must reference role={expected_ref_role}"
+                    )
+        elif role == "caption_track":
+            try:
+                if not full_path.read_text(encoding="utf-8").lstrip().startswith("WEBVTT"):
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: caption `{rel_path}` must be UTF-8 WebVTT"
+                    )
+            except UnicodeDecodeError:
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: caption `{rel_path}` must be UTF-8 WebVTT"
+                )
+        elif role == "transcript":
+            try:
+                if len(full_path.read_text(encoding="utf-8").strip()) < 20:
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: transcript `{rel_path}` must describe the media content"
+                    )
+            except UnicodeDecodeError:
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: transcript `{rel_path}` must be UTF-8 Markdown"
+                )
+
+
 def is_under_geometry(parts: list[str]) -> bool:
     return len(parts) == 5 and parts[3] == "geometry"
 
@@ -829,6 +977,10 @@ def load_string_enums(repo_root: Path, relative_path: str) -> dict[str, set[str]
     }
 
 
+def allowed_values_hint(values: set[str]) -> str:
+    return ", ".join(sorted(values))
+
+
 def load_required_standard_ids(repo_root: Path) -> set[str]:
     standards_path = policy_file(repo_root, "brief/site-package/standards/standards.json")
     if not standards_path.exists():
@@ -853,9 +1005,14 @@ def load_required_standard_ids(repo_root: Path) -> set[str]:
 def coordinate_pair_is_valid(value: object) -> bool:
     if not isinstance(value, list) or len(value) < 2:
         return False
-    lon, lat = value[0], value[1]
-    if not isinstance(lon, (int, float)) or not isinstance(lat, (int, float)):
+    if any(
+        isinstance(item, bool)
+        or not isinstance(item, (int, float))
+        or (isinstance(item, float) and not math.isfinite(item))
+        for item in value
+    ):
         return False
+    lon, lat = value[0], value[1]
     return -180 <= lon <= 180 and -90 <= lat <= 90
 
 
@@ -897,6 +1054,80 @@ def geometry_coordinates_are_valid(geometry: dict) -> bool:
     return False
 
 
+def _collect_strings(value: object, sink: list[str]) -> None:
+    """Flatten every string (including object keys) reachable from ``value``."""
+    if isinstance(value, str):
+        sink.append(value)
+    elif isinstance(value, dict):
+        for key, item in value.items():
+            sink.append(str(key))
+            _collect_strings(item, sink)
+    elif isinstance(value, list):
+        for item in value:
+            _collect_strings(item, sink)
+
+
+def constraints_file_declares_data_gap(data: object) -> bool:
+    """True when constraints.geojson itself records why its feature set is empty."""
+    if not isinstance(data, dict):
+        return False
+    return any(bool(data.get(key)) for key in CONSTRAINTS_DATA_GAP_DECLARATION_KEYS)
+
+
+def assumptions_declare_constraints_gap(data: object) -> bool:
+    """True when assumptions.json registers the missing regulatory-control inputs.
+
+    Both the scaffold default (`A-CONTROLS-001`) and the many hand-written variants in
+    existing packages are accepted: an entry qualifies when its identifier names controls,
+    constraints or regulation, or when any of its text mentions the missing control inputs.
+    """
+    if not isinstance(data, dict):
+        return False
+    entries = data.get("assumptions")
+    if not isinstance(entries, list):
+        return False
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        for key in ("id", "assumption_id"):
+            value = entry.get(key)
+            if isinstance(value, str) and CONSTRAINTS_GAP_ASSUMPTION_ID_PATTERN.search(value):
+                return True
+        strings: list[str] = []
+        _collect_strings(entry, strings)
+        blob = " ".join(strings).lower()
+        if any(term in blob for term in CONSTRAINTS_GAP_ASSUMPTION_TERMS):
+            return True
+    return False
+
+
+def validate_empty_constraints_declaration(
+    report: ValidationReport, path: Path, data: object, display_path: str
+) -> None:
+    """Advise (never block) when an empty constraint layer leaves the gap unrecorded.
+
+    An empty constraints.geojson stays valid: no official regulatory-control geometry is
+    published for this site, and inventing one is worse than leaving the set empty. This
+    only asks for the gap to be stated once, either in the file or in assumptions.json.
+    """
+    if constraints_file_declares_data_gap(data):
+        return
+    assumptions_path = path.parent.parent / "assumptions.json"
+    try:
+        assumptions = json.loads(assumptions_path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+        assumptions = None
+    if assumptions_declare_constraints_gap(assumptions):
+        return
+    report.add_warning(
+        f"{display_path}: empty constraint layer is accepted and is not a blocking issue, but the "
+        "missing official control data is not recorded anywhere; add a top-level `data_gap` object to "
+        "this file, or an assumptions.json entry covering the missing regulatory controls. Keep the "
+        "feature list empty unless you have citable official or cleared geometry - never fabricate "
+        "constraint geometry, and never label an inferred surface `official_constraint`."
+    )
+
+
 def validate_geojson_file(
     report: ValidationReport,
     repo_root: Path,
@@ -918,6 +1149,8 @@ def validate_geojson_file(
         return 0
     if require_features and not features:
         report.add_error(f"{display_path}: this geometry file needs at least one feature")
+    if geometry_name == "constraints.geojson" and not features:
+        validate_empty_constraints_declaration(report, path, data, display_path)
 
     allowed_layers = load_allowed_layers(repo_root)
     source_enums = load_string_enums(repo_root, "brief/site-package/enums/source_types.json")
@@ -955,28 +1188,49 @@ def validate_geojson_file(
                 report.add_error(f"{feature_label}: missing property `{key}`")
         layer = properties.get("layer")
         if allowed_layers and layer and layer not in allowed_layers:
-            report.add_error(f"{feature_label}: unknown layer `{layer}`")
+            report.add_error(
+                f"{feature_label}: unknown layer `{layer}`; allowed: "
+                f"{allowed_values_hint(allowed_layers)}"
+            )
         source_type = properties.get("source_type")
         allowed_source_types = source_enums.get("source_types", set())
         if allowed_source_types and source_type and source_type not in allowed_source_types:
-            report.add_error(f"{feature_label}: unknown source_type `{source_type}`")
+            report.add_error(
+                f"{feature_label}: unknown source_type `{source_type}`; allowed: "
+                f"{allowed_values_hint(allowed_source_types)}"
+            )
         confidence = properties.get("confidence")
         allowed_confidence = source_enums.get("confidence_levels", set())
         if allowed_confidence and confidence and confidence not in allowed_confidence:
-            report.add_error(f"{feature_label}: unknown confidence `{confidence}`")
+            report.add_error(
+                f"{feature_label}: unknown confidence `{confidence}`; allowed: "
+                f"{allowed_values_hint(allowed_confidence)}"
+            )
         geometry_role = properties.get("geometry_role")
         allowed_roles = source_enums.get("geometry_roles", set())
         if allowed_roles and geometry_role and geometry_role not in allowed_roles:
-            report.add_error(f"{feature_label}: unknown geometry_role `{geometry_role}`")
+            report.add_error(
+                f"{feature_label}: unknown geometry_role `{geometry_role}`; allowed: "
+                f"{allowed_values_hint(allowed_roles)}"
+            )
         land_use_code = properties.get("land_use_code")
         if land_use_codes and land_use_code and str(land_use_code) not in land_use_codes:
-            report.add_error(f"{feature_label}: unknown land_use_code `{land_use_code}`")
+            report.add_error(
+                f"{feature_label}: unknown land_use_code `{land_use_code}`; allowed: "
+                f"{allowed_values_hint(land_use_codes)}"
+            )
         road_class = properties.get("road_class")
         if road_classes and road_class and str(road_class) not in road_classes:
-            report.add_error(f"{feature_label}: unknown road_class `{road_class}`")
+            report.add_error(
+                f"{feature_label}: unknown road_class `{road_class}`; allowed: "
+                f"{allowed_values_hint(road_classes)}"
+            )
         building_type = properties.get("building_type")
         if building_types and building_type and str(building_type) not in building_types:
-            report.add_error(f"{feature_label}: unknown building_type `{building_type}`")
+            report.add_error(
+                f"{feature_label}: unknown building_type `{building_type}`; allowed: "
+                f"{allowed_values_hint(building_types)}"
+            )
         if not isinstance(geometry, dict):
             report.add_error(f"{feature_label}: geometry must be an object")
         elif not geometry_coordinates_are_valid(geometry):
@@ -1307,6 +1561,26 @@ def validate_manifest_file(report: ValidationReport, repo_root: Path, proposal_d
     strict_bilingual = requires_bilingual_display(repo_root, proposal_dir)
     files = data.get("files")
     listed_paths: set[str] = set()
+    git_digests: dict[Path, str] | None = None
+    if isinstance(files, list):
+        manifest_files: list[Path] = []
+        for item in files:
+            if not isinstance(item, dict) or not item.get("path"):
+                continue
+            try:
+                safe_path = normalize_changed_path(str(item["path"]))
+            except ValueError:
+                continue
+            if safe_path == "manifest.json":
+                continue
+            listed_file = repo_root / proposal_dir / safe_path
+            if listed_file.is_file():
+                manifest_files.append(listed_file)
+        try:
+            git_digests = git_blob_sha256(manifest_files, cwd=repo_root)
+        except RuntimeError as exc:
+            report.add_error(f"{proposal_dir}/manifest.json: cannot hash pending Git blobs: {exc}")
+            git_digests = {}
     if not isinstance(files, list) or not files:
         report.add_error(f"{proposal_dir}/manifest.json: files must be a non-empty array")
     else:
@@ -1346,13 +1620,43 @@ def validate_manifest_file(report: ValidationReport, repo_root: Path, proposal_d
                     report.add_error(message)
                 else:
                     report.add_warning(message + " (legacy package compatibility)")
+            elif declared_digest and safe_path == "manifest.json":
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: manifest.json must not declare sha256; remove the field"
+                )
             elif declared_digest:
-                actual_digest = hashlib.sha256(listed_file.read_bytes()).hexdigest()
+                raw = listed_file.read_bytes()
+                actual_digest = (
+                    git_digests.get(listed_file.resolve())
+                    if git_digests is not None
+                    else hashlib.sha256(raw).hexdigest()
+                )
                 if declared_digest != actual_digest:
                     message = (
                         f"{proposal_dir}/manifest.json: sha256 mismatch for `{safe_path}`; "
                         f"declared={declared_digest}, actual={actual_digest}"
                     )
+                    lf_raw = raw.replace(b"\r\n", b"\n")
+                    crlf_raw = lf_raw.replace(b"\n", b"\r\n")
+                    if (
+                        lf_raw != crlf_raw
+                        and actual_digest == hashlib.sha256(lf_raw).hexdigest()
+                        and declared_digest == hashlib.sha256(crlf_raw).hexdigest()
+                    ):
+                        message += (
+                            "; declared digest matches the CRLF form, but Git is validating LF bytes. "
+                            "Regenerate manifest.json from the exact bytes committed to Git (for example, "
+                            "use an LF checkout or repository-local core.autocrlf=false before a fresh checkout)"
+                        )
+                    elif (
+                        lf_raw != crlf_raw
+                        and actual_digest == hashlib.sha256(crlf_raw).hexdigest()
+                        and declared_digest == hashlib.sha256(lf_raw).hexdigest()
+                    ):
+                        message += (
+                            "; declared digest matches the LF form, but Git is validating CRLF bytes. "
+                            "Regenerate manifest.json from the exact bytes committed to Git"
+                        )
                     if translation_entry and not strict_bilingual:
                         report.add_warning(message + "; legacy bilingual metadata does not block review")
                     else:
@@ -1362,6 +1666,34 @@ def validate_manifest_file(report: ValidationReport, repo_root: Path, proposal_d
                 report.add_error(
                     f"{proposal_dir}/manifest.json: required file `{required}` must be listed in files"
                 )
+        validate_media_manifest_entries(report, repo_root, proposal_dir, files, listed_paths)
+        cover_image = data.get("cover_image")
+        if cover_image not in (None, ""):
+            if not isinstance(cover_image, str) or not cover_image.startswith("assets/media/"):
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: cover_image must be empty or a local assets/media/ image"
+                )
+            elif cover_image not in listed_paths:
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: cover_image `{cover_image}` must be listed in files"
+                )
+            elif Path(cover_image).suffix.lower() not in {".png", ".jpg", ".jpeg", ".webp"}:
+                report.add_error(
+                    f"{proposal_dir}/manifest.json: cover_image must use PNG, JPEG, or WebP"
+                )
+            else:
+                cover_entry = next(
+                    (
+                        item
+                        for item in files
+                        if isinstance(item, dict) and item.get("path") == cover_image
+                    ),
+                    {},
+                )
+                if cover_entry.get("role") != "media_poster":
+                    report.add_error(
+                        f"{proposal_dir}/manifest.json: cover_image must reference role=media_poster"
+                    )
     validation_claim = data.get("validation_claim")
     if isinstance(validation_claim, dict):
         known_blockers = validation_claim.get("known_blockers")
@@ -1369,6 +1701,29 @@ def validate_manifest_file(report: ValidationReport, repo_root: Path, proposal_d
             report.add_warning(
                 f"{proposal_dir}/manifest.json: known_blockers present; submission may pass intake but cannot enter formal professional scoring until resolved"
             )
+    from manifest_schema import schema_errors
+
+    manifest_path = f"{proposal_dir}/manifest.json"
+    strict_schema = (
+        manifest_path in report.strict_manifest_paths
+        or str(data.get("schema_version", "")).startswith("0.2.")
+    )
+    if strict_schema and not str(data.get("schema_version", "")).startswith("0.2."):
+        report.add_error(
+            f"{manifest_path}: new manifests must adopt schema_version 0.2.x; "
+            "legacy 0.1.x packages remain advisory until their manifest is revised"
+        )
+    schema_issues = schema_errors(data)
+    if schema_issues:
+        mode = "blocking" if strict_schema else "legacy advisory"
+        detail = "; ".join(schema_issues[:5])
+        if len(schema_issues) > 5:
+            detail += f"; ... {len(schema_issues) - 5} more"
+        message = f"{manifest_path}: published schema {mode}: {detail}"
+        if strict_schema:
+            report.add_error(message)
+        else:
+            report.add_warning(message + "; update this manifest before adopting schema 0.2.x")
     return data, stage
 
 
@@ -1621,6 +1976,14 @@ def validate_design_depth_matrix_file(
             report.add_error(f"{label}: required must be true for formal design depth items")
         if item.get("status") != "complete":
             report.add_error(f"{label}: formal design depth item status must be complete")
+        completeness_limited_by = item.get("completeness_limited_by")
+        if completeness_limited_by is not None:
+            if not isinstance(completeness_limited_by, list) or not completeness_limited_by or any(
+                not isinstance(value, str) or not value.strip() for value in completeness_limited_by
+            ):
+                report.add_error(
+                    f"{label}: completeness_limited_by must be a non-empty string array when present"
+                )
         if not isinstance(item.get("evidence_summary_zh"), str) or not item.get("evidence_summary_zh", "").strip():
             report.add_error(f"{label}: evidence_summary_zh must be non-empty")
         for key in required_arrays:
@@ -2483,6 +2846,7 @@ def validate_submission(
     *,
     allow_pending_self_check: bool = False,
     required_readiness_contract_dirs: Iterable[str] = (),
+    strict_manifest_paths: Iterable[str] = (),
 ) -> ValidationReport:
     report = ValidationReport()
     repo_root = repo_root.resolve()
@@ -2493,6 +2857,9 @@ def validate_submission(
         str(proposal_dir).strip().rstrip("/")
         for proposal_dir in required_readiness_contract_dirs
         if str(proposal_dir).strip()
+    }
+    report.strict_manifest_paths = {
+        normalize_changed_path(path) for path in strict_manifest_paths
     }
 
     if not pr_author or not GITHUB_LOGIN_RE.match(pr_author):
@@ -2599,6 +2966,12 @@ def validate_submission(
             ai_package_dirs.add(proposal_dir)
         elif len(parts) == 4 and parts[3] in PACKAGE_ROOT_JSON_FILES:
             ai_package_dirs.add(proposal_dir)
+        elif is_under_media(parts):
+            ai_package_dirs.add(proposal_dir)
+            extension = Path(path).suffix.lower()
+            if extension not in ALLOWED_MEDIA_FILE_EXTENSIONS:
+                allowed = ", ".join(sorted(ALLOWED_MEDIA_FILE_EXTENSIONS))
+                report.add_error(f"{path}: media assets must use one of {allowed}")
         elif is_under_assets(parts):
             extension = Path(path).suffix.lower()
             if extension not in ALLOWED_ASSET_EXTENSIONS:
@@ -2654,7 +3027,28 @@ def validate_submission(
             report.add_error(f"{path}: JSON files must be <= {MAX_JSON_BYTES} bytes")
         if path.endswith(".geojson") and size > MAX_GEOJSON_BYTES:
             report.add_error(f"{path}: GeoJSON files must be <= {MAX_GEOJSON_BYTES} bytes")
-        if is_under_assets(parts) and size > MAX_ASSET_BYTES:
+        if (
+            is_under_media(parts)
+            and Path(path).suffix.lower() in ALLOWED_VIDEO_EXTENSIONS
+            and size > MAX_VIDEO_BYTES
+        ):
+            report.add_error(f"{path}: video files must be <= {MAX_VIDEO_BYTES} bytes")
+        elif (
+            is_under_media(parts)
+            and Path(path).suffix.lower() in ALLOWED_AUDIO_EXTENSIONS
+            and size > MAX_AUDIO_BYTES
+        ):
+            report.add_error(f"{path}: audio files must be <= {MAX_AUDIO_BYTES} bytes")
+        elif (
+            is_under_media(parts)
+            and Path(path).suffix.lower() not in ALLOWED_VIDEO_EXTENSIONS
+            and Path(path).suffix.lower() not in ALLOWED_AUDIO_EXTENSIONS
+            and size > MAX_ASSET_BYTES
+        ):
+            report.add_error(
+                f"{path}: media sidecars and posters must be <= {MAX_ASSET_BYTES} bytes"
+            )
+        elif is_under_assets(parts) and not is_under_media(parts) and size > MAX_ASSET_BYTES:
             report.add_error(f"{path}: assets must be <= {MAX_ASSET_BYTES} bytes")
         if is_under_drawings(parts) and size > MAX_DRAWING_BYTES:
             report.add_error(f"{path}: drawings must be <= {MAX_DRAWING_BYTES} bytes")

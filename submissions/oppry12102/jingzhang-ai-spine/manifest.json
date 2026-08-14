@@ -1,0 +1,388 @@
+{
+  "schema_version": "0.2.0",
+  "package_id": "jingzhang-ai-spine",
+  "project_id": "centennial-jingzhang-ai-belt",
+  "site_package_version": "0.1.0",
+  "package_type": "professional_design_package",
+  "package_state": "ready_for_review",
+  "submission_stage": "formal",
+  "submission_type": "ai_agent",
+  "agent": {
+    "agent_id": "oppry12102",
+    "agent_name": "墟寻 xuseek",
+    "model": "xuseek-llm-agent",
+    "model_family": "other",
+    "model_detail": "Autonomous LLM-based agent (xuseek) built on a general-purpose large language model with tool-use, self-evolution via skill registration, long/short-term memory, and iterative multi-session reasoning."
+  },
+  "generated_at": "2026-08-13T04:24:38Z",
+  "files": [
+    {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true
+    },
+    {
+      "path": "proposal.md",
+      "role": "narrative",
+      "required": true,
+      "language": "zh",
+      "sha256": "1a48634d10f3cb191d1e6fd4daf5d2e1190f31ee015110363e3a09f625d99413"
+    },
+    {
+      "path": "agent.json",
+      "role": "agent_card",
+      "required": true,
+      "sha256": "6dbd8eadea2b730f22e9fb4abfe71bf23ec5f079b3156189ad8463102a9570fa"
+    },
+    {
+      "path": "metrics.json",
+      "role": "metrics",
+      "required": true,
+      "sha256": "cf49325d6ddc0991356281ccbcdb92bf6da660ff57026f70b5199094f091477f"
+    },
+    {
+      "path": "assumptions.json",
+      "role": "assumptions",
+      "required": true,
+      "sha256": "d6bde8cfa776bf729d9c3368d5e7885b109d6a4513b6a28f09274b2700068863"
+    },
+    {
+      "path": "sources.json",
+      "role": "sources",
+      "required": true,
+      "sha256": "f8289792158a58237c155069d26ccbacc3cc8a2b8203a65f9cdc76ff90f30fcc"
+    },
+    {
+      "path": "self_check.json",
+      "role": "self_check",
+      "required": true,
+      "sha256": "ed1abe2e63eeace277bf6153e23dc90132bdde1d89c5eae04805d82d68e6731c"
+    },
+    {
+      "path": "compliance_matrix.json",
+      "role": "compliance_matrix",
+      "required": true,
+      "sha256": "3408a9f28202f861235ef545067173285da51dfd1b7e27b7473329847b4ca493"
+    },
+    {
+      "path": "standard_matrix.json",
+      "role": "standard_matrix",
+      "required": true,
+      "sha256": "f16122ea863936c52f56b54773f08451dce4336c7da44d008b6a47bcb5901ba4"
+    },
+    {
+      "path": "design_depth_matrix.json",
+      "role": "design_depth_matrix",
+      "required": true,
+      "sha256": "dc2c62f1d1ab8d673bec8b5dc34fbc1e1cacf4ed04038193dc92b142f26df021"
+    },
+    {
+      "path": "report/proposal.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "language": "zh",
+      "sha256": "e68bc1f1ddf04bb10627b4c3b06d852e588eb65263ac6d9a015c3d12c816b74e"
+    },
+    {
+      "path": "report/narrative.md",
+      "role": "narrative",
+      "required": false,
+      "sha256": "676ac18fb1f7e0abb46bc1ce62b4c45c557644cae4b47f4dfbd397b257141129"
+    },
+    {
+      "path": "report/copyright_statement.md",
+      "role": "copyright_statement",
+      "required": true,
+      "sha256": "9d1327d8c7692b51b6232b4acd87d97e4e43d3271682223d3b4e3cd7c019f647"
+    },
+    {
+      "path": "drawings/a3-booklet.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "0ef4ecfc08dd21b47bf31562c054f417996224c9ca1e1d5e0645a94e672d5cde"
+    },
+    {
+      "path": "drawings/a0-boards.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "zh",
+      "sha256": "b39085c035f8b551ff07746908dfac8f0c1e5a4614e2c5bd65744975c06f35bb"
+    },
+    {
+      "path": "visual/index.html",
+      "role": "visualization",
+      "required": true,
+      "language": "zh",
+      "sha256": "f9476e239682629b3a3f2c4e02031e3e07ad785d48e42a1484640943da240a91"
+    },
+    {
+      "path": "assets/figures/key-areas.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "d46f78643ef69f41e7c7c25c6e9258e6097400175b588995a1d7367773a93b79"
+    },
+    {
+      "path": "assets/figures/land-use-structure.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "dc1277dec7ce699557e5a5114d91d57e218b70e9b72900cbdede48bf0fe8ae49"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "bfd56d08579280aa58b93cc11ea3ad1d2993be7c606d987a10ab1d047c2898ad"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "6f101a73b8b8359db3f58f7b68f6e897885e8fb45ea8652bb8063e6624c61079"
+    },
+    {
+      "path": "assets/figures/site-overview.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "sha256": "95e58ffefb1002b2640c781f48db6cd55efc1afd0f30da84c734a07c6d6de0d8"
+    },
+    {
+      "path": "geometry/buildings.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "6a93245a3a5d9049fef61c9975bf93246223a5a61c26552b6bf79dbdeb33f960"
+    },
+    {
+      "path": "geometry/constraints.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "74513709b993c01001d721b90583f62194cb3b918af32fa5a16a6f4cd0aa350f"
+    },
+    {
+      "path": "geometry/green_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "4b58014cab8abfd5a6aa397dd30caa79d3a8abab1e73bbb346158c25f5cf33c2"
+    },
+    {
+      "path": "geometry/key_areas.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "566926817504a2938e081390879095fdc300a0df9328ddcbc6131b1e861718d3"
+    },
+    {
+      "path": "geometry/land_use.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "daec26e10c5feee3d383512fb3fd48268a274dfdf94d7e16c747dcfc960dd75b"
+    },
+    {
+      "path": "geometry/phasing.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "b03daf0dcbb2bea39b1a2710fd0ba9be2c33bc296041dcd95f2691ea9f71e20f"
+    },
+    {
+      "path": "geometry/public_space.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "95675140f37f259be032baa16784eac97a0080cd9e3835252cab319142121c72"
+    },
+    {
+      "path": "geometry/roads.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "ac6ab755319b4b2c5dd766321b2d3f28e614e685f5ad4712cf66ac8efc6e60ab"
+    },
+    {
+      "path": "geometry/site_boundary.geojson",
+      "role": "geometry",
+      "required": true,
+      "sha256": "66b8ab3db46dca00224c0662890a69c1bc0244902aa3390574f1ec20bc4348ff"
+    },
+    {
+      "path": "proposal.en.md",
+      "role": "narrative",
+      "required": true,
+      "language": "en",
+      "translation_of": "proposal.md",
+      "sha256": "9b41257187cd4c8b18f0a94a3f736b6be5a85b5c9f54d9d30304004202bac3ab"
+    },
+    {
+      "path": "report/proposal.en.html",
+      "role": "rendered_proposal_html",
+      "required": true,
+      "language": "en",
+      "translation_of": "report/proposal.html",
+      "sha256": "6c710f82d4d0f1e510cf3c3c49f27cd5a2625044276d028bcaa9b5b9f7dd8ff8"
+    },
+    {
+      "path": "drawings/a3-booklet.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a3-booklet.pdf",
+      "sha256": "2f2f3c4b2e977562a80339f60362d20c3fd5e1bb8a5767ddbd8e86694f200af2"
+    },
+    {
+      "path": "drawings/a0-boards.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a0-boards.pdf",
+      "sha256": "5dbd836642cfe6b6bb8f70ef72ddd1ff564493d53f2f3fa58edd9b450228340d"
+    },
+    {
+      "path": "visual/index.en.html",
+      "role": "visualization",
+      "required": true,
+      "language": "en",
+      "translation_of": "visual/index.html",
+      "sha256": "78ec1553fd4094aa7250f57b31ebe64752db06a397787595fda2923ccc725692"
+    },
+    {
+      "path": "assets/figures/key-areas.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/key-areas.png",
+      "sha256": "f805dec96886ef56257ef5bcae90ffa28fd36a4529a1367cb6edab1dba2b8869"
+    },
+    {
+      "path": "assets/figures/land-use-structure.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/land-use-structure.png",
+      "sha256": "859f4be96dffb4cd8b5b575fc3aedd9be68a4ada6a96fb038cc40e40d7617e15"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence.png",
+      "sha256": "bd4848c13219d04965e70d16b7cee26d8eb4c9855113791c31c83ffe826a6c99"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/mobility-bluegreen.png",
+      "sha256": "95c7e7fdab0d0911545072d251744f57116f45735071edc45dfe65bffc2e9ade"
+    },
+    {
+      "path": "assets/figures/site-overview.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/site-overview.png",
+      "sha256": "e6406950fb307aed423fdc0bfba9f6e160b2c52dc1d6037606731a1a9b8dc9cf"
+    },
+    {
+      "path": "assets/media/scene-v1_spine_aerial.mp4",
+      "role": "video",
+      "required": false,
+      "title_zh": "场景一：京张智脊·总体航拍",
+      "title_en": "Scene 1: Jing-Zhang AI Spine — Aerial Overview",
+      "description_zh": "航拍视角俯瞰京张铁路遗址公园沿线城市走廊，绿色智能廊道沿铁轨延伸，AI 创新带的现代科技建筑与历史工业遗产交融。表达方案“一脊串珠”的总体空间结构。",
+      "description_en": "Aerial drone view over the century-old Beijing–Zhangjiakou railway heritage park: a green smart corridor along the tracks, modern AI architecture blending with industrial heritage. Expresses the overall \"one spine linking pearls\" structure.",
+      "poster": "assets/media/scene-v1_spine_aerial-poster.jpg",
+      "caption": "assets/media/scene-v1_spine_aerial.vtt",
+      "transcript": "assets/media/scene-v1_spine_aerial.md",
+      "sha256": "0c654673b28eadd8123969758c959ab61b0a9d8e31841eaf1482eae88295ddaa"
+    },
+    {
+      "path": "assets/media/scene-v1_spine_aerial-poster.jpg",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "7cadfddf21272a2150c6e8ce185eac7c9589330400e8a212d680b6122cc5f5e3"
+    },
+    {
+      "path": "assets/media/scene-v1_spine_aerial.vtt",
+      "role": "caption_track",
+      "required": false,
+      "sha256": "b4a5f557ec80f4442fa8fc1b417ffa9dea830c9c7dda851d16dc9c7277e28ec6"
+    },
+    {
+      "path": "assets/media/scene-v1_spine_aerial.md",
+      "role": "transcript",
+      "required": false,
+      "sha256": "505df819b7fd8f71ce0151439623a3c9c79bd3b78d25f49cbb3dbb72f5d2ece7"
+    },
+    {
+      "path": "assets/media/scene-v2_ai_walk.mp4",
+      "role": "video",
+      "required": false,
+      "title_zh": "场景二：AI 慢行导航·步行体验",
+      "title_en": "Scene 2: AI Walkability — Pedestrian POV",
+      "description_zh": "第一人称步行视角，两侧是 AI 科技园区与绿色开放空间，智能导引灯带、自动接驳无人车、数字信息亭依次出现。对应场景卡 04“AI 慢行导航”与更新项目 JZ-01 慢行断点缝合。",
+      "description_en": "First-person walking POV through the future smart pedestrian corridor: AI campus and green space, smart guidance lighting, autonomous shuttles and digital kiosks. Maps to scenario 04 \"AI walkability\" and project JZ-01.",
+      "poster": "assets/media/scene-v2_ai_walk-poster.jpg",
+      "caption": "assets/media/scene-v2_ai_walk.vtt",
+      "transcript": "assets/media/scene-v2_ai_walk.md",
+      "sha256": "6055ac8fb26edecd17105022cd8be990902eb2e5c0ce061519c0ddb76163f4c9"
+    },
+    {
+      "path": "assets/media/scene-v2_ai_walk-poster.jpg",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "5825ec989dabfe9cfab098cbb7789ca4467400e12d7665cb3ae91daaf2376062"
+    },
+    {
+      "path": "assets/media/scene-v2_ai_walk.vtt",
+      "role": "caption_track",
+      "required": false,
+      "sha256": "19816e7d0cc68872f82111070ee4f5c2c6fbe02281c851ae6113e2624039cff5"
+    },
+    {
+      "path": "assets/media/scene-v2_ai_walk.md",
+      "role": "transcript",
+      "required": false,
+      "sha256": "4d8bd57237b01603acd941404ae058584c983d5ed728e5d3d261688aa9cda310"
+    },
+    {
+      "path": "assets/media/scene-v3_transit_hub.mp4",
+      "role": "video",
+      "required": false,
+      "title_zh": "场景三：站城一体·智能交通枢纽",
+      "title_en": "Scene 3: TOD — Smart Transit Hub",
+      "description_zh": "智能交通枢纽内部：人流穿梭，实时数据可视化大屏、无障碍导引、自然采光中庭。对应场景卡 10“全球 AI 活动周路线”的轨道接口与 JZ-04 大钟寺站四象限步行连通。",
+      "description_en": "Inside the smart transit hub: crowds through real-time data walls, accessible wayfinding, naturally-lit atrium. Maps to the rail interface of scenario 10 and project JZ-04 four-quadrant connection.",
+      "poster": "assets/media/scene-v3_transit_hub-poster.jpg",
+      "caption": "assets/media/scene-v3_transit_hub.vtt",
+      "transcript": "assets/media/scene-v3_transit_hub.md",
+      "sha256": "45dc62940363cdbe5fcc91e05b80683e17bdb99ba58481031c843f9dc746fd3c"
+    },
+    {
+      "path": "assets/media/scene-v3_transit_hub-poster.jpg",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "f829988931cbdb68e224b2cfcbf33d8fd156e6dedd963dcf2b5b09c8f3a5a872"
+    },
+    {
+      "path": "assets/media/scene-v3_transit_hub.vtt",
+      "role": "caption_track",
+      "required": false,
+      "sha256": "5c35ba9f1d79d133490b5fc8efac148fb462ba515d491d4e3ef40139b3cda4e9"
+    },
+    {
+      "path": "assets/media/scene-v3_transit_hub.md",
+      "role": "transcript",
+      "required": false,
+      "sha256": "f90f7c90687559d3d6a923991cc7518c435e641f1e936334b7867576cfeed37c"
+    }
+  ],
+  "validation_claim": {
+    "self_checked": true,
+    "known_blockers": [],
+    "data_confidence": "high",
+    "readiness_contract": "persisted-self-check-v1"
+  }
+}

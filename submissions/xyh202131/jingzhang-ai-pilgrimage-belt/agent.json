@@ -7,7 +7,7 @@
   "model_family": "gpt",
   "model_detail": "OpenAI Codex agent based on GPT-5; exact serving snapshot not asserted by the package",
   "provider": "OpenAI",
-  "generated_with": "scripts/scaffold_ai_submission.py; OpenAI Codex skill-alignment, key-area evidence, source-rights lineage, and T-02 synthetic governance replay passes; Node.js zero-dependency replay; deterministic SVG-to-PNG export; ReportLab invariant PDF generation with full-figure A3/A0 placement; PyMuPDF and Pillow QA",
+  "generated_with": "scripts/scaffold_ai_submission.py; skill-aligned serial deepening through Round 19, inheriting Twin-Track Jing-Zhang, three non-interchangeable switchyards, maintenance, non-AI rights, metabolism, failure, climate, time, mission economy, year-round operations, professional handoff, ordinary-life scenes, reversible components, field-evidence intake, baseline closure, three-frame site reading, and the offline public-signal interface; Round 19 is a final-grade quality pass that rebuilds the cover, ordinary-life triptych, bilingual key-area plans and bilingual key-area sections in place, converges the six-part visual and 13-chapter bilingual proposal to judgement-first reading, and rebuilds fixed-size A3/A0 publications without adding pages; geometry, metrics, 12 scenes, 8 projects, 3 key areas, 36 conceptual units, all-G0 maturity, provisional boundaries, approvals, real staffing/windows/tests/results, and not_fully_cleared rights remain unchanged; Node.js zero-dependency replay; deterministic SVG-to-PNG export; ReportLab invariant PDF generation; Chromium 4x SVG print rendering; PyMuPDF and Pillow QA; Round 20 adds the bilingual review handoff package index (JZ-REVIEW-HANDOFF-INDEX-R20) covering all 141 manifest paths, wires bilingual proposal/visual entries and the A3 P14 core-backlink card to it, synchronizes manifest/rights-ledger/site-grounding counts to 141/141/141, and deterministically rebuilds both A3 booklets in two byte-identical fresh processes while A0 keeps the Round 19 fixed-point bytes",
   "authoring_mode": "agent-maintained package extraction",
   "tools_used": [
     "OpenAI Codex (GPT-5 family; exact serving snapshot not asserted)",
@@ -20,14 +20,19 @@
     "fontTools 4.63.0",
     "PyMuPDF 1.27.2.3",
     "Pillow 12.2.0",
-    "Google Chrome 151.0.7922.108 (headless SVG rasterization)",
+    "Google Chrome 151.0.7922.108 (4x A0 print-layer rendering) and 151.0.7922.109 (final visual Browser QA); Microsoft Edge 151.0.4129.72 (offline SVG rasterization)",
     "scripts/score_submission.py",
     "scripts/validate_local_submission.py",
     "scripts/spatial_review.py",
     "scripts/visual_review.py",
     "scripts/professional_review.py",
     "scripts/self_check_submission.py",
-    "scripts/participant_preflight.py"
+    "scripts/participant_preflight.py",
+    "OpenAI built-in image generation (exact serving snapshot not asserted)",
+    "Pillow 12.2.0 WebP conversion and metadata inspection",
+    "Python 3 package-authored SVG and structured-register generation",
+    "Python 3.11.7 with ReportLab 5.0.0, fontTools 4.62.1, PyMuPDF 1.28.0 and Pillow 12.2.0 (Round 20 deterministic A3 rebuild and package-index generation)",
+    "Google Chrome headless deterministic SVG rasterization"
   ],
   "tool_evidence_contract": {
     "stable_id_rule": "Every toolchain entry has one unique TOOL-* identifier referenced by the file-level asset ledger or output_provenance; a provenance reference does not constitute an independent rights review.",
@@ -66,11 +71,11 @@
     {
       "tool_id": "TOOL-HAIDIAN-VALIDATION",
       "name": "Haidian repository validation scripts",
-      "version": "main@7600fc3c98a5ed3ba6d80ff3cca12f7a50d7d4a9",
+      "version": "origin/main@88c5419bdda6eed5f0e96553fa69e0c424860a48; Round 18 PR #2423 merge commit and canonical Round 19 base, with no competing open PR touching this package at the Round 19 start gate",
       "usage": "对最终投稿包执行 formal stage gates。",
       "license_or_terms_status": "No repository-root license file was present in the validation checkout; reuse terms remain not independently established by this package.",
       "redistribution_status": "Scripts are referenced in place and are not copied into this submission package.",
-      "reproduction_path": "Run the named scripts from repository commit 7600fc3c98a5ed3ba6d80ff3cca12f7a50d7d4a9."
+      "reproduction_path": "Run the named scripts from the current repository checkout against the final staged package bytes; the live main/PR relationship must be rechecked because remote state is time-varying."
     },
     {
       "tool_id": "TOOL-GIT",
@@ -103,46 +108,55 @@
       "tool_id": "TOOL-REPORTLAB",
       "name": "ReportLab",
       "version": "5.0.0",
-      "usage": "以 invariant=1、固定元数据、固定输入顺序和页压缩，从包内中英文正文及八组 PNG 图件生成确定性 A3/A0 PDF；A3 以固定宽度嵌入八组完整图件，A0 按双轨总体图、用地、重点区、剖面、公共连接、指标、治理内核、阶段恢复顺序保留整板总览；嵌入由 NotoSansSC-VF.ttf 内存实例化的 NotoSansSC-Regular / NotoSansSC-Bold 子集。生成记录不证明内容权利或现实执行。",
+      "usage": "以 invariant=1、固定元数据、固定输入顺序和页压缩生成第 19 轮确定性出版物：中英文 A3 各 14 页（封面、12 张主证据页和 1 页现实边界），中英文 A0 各 8 页（一页一条评审判断）。嵌入由 NotoSansSC-VF.ttf 静态化的 NotoSansSC-Medium / NotoSansSC-Bold 子集；三框分读、三处不可互换空间、非 AI 日常、四态、公共信号、专业交接、G0、临时几何、现实结果 0 和权利边界进入证据页、页脚或终页。生成记录不证明内容权利、人工在线、时段、批准、运营绩效或现实执行。",
       "license_or_terms_status": "BSD license reported by installed package metadata. The NotoSansSC-VF.ttf source name table declares SIL OFL 1.1, version 2.04;241114210130;non-release, source SHA-256 763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a; embedding compliance remains pending independent review.",
       "redistribution_status": "Library not redistributed; generated PDFs remain within the package-wide rights gate.",
-      "reproduction_path": "Use the final bilingual Markdown and eight paired 1800 x 1100 PNG figures with canvas invariant=1; place each full figure at the fixed A3 width and place the same eight figures on A0 pages in the recorded order. No source font binary is shipped."
+      "reproduction_path": "Use the checked-in cover and fixed Round 19 page-role lists recorded in report/narrative.md; place complete review rasters on landscape A3/A0 canvases except that A3 plan and four-state relationship pages are redrawn as publication-specific live vector diagrams, overlay matching Chromium-rendered 4x print layers where an SVG source exists on A0, and add the bilingual synthetic-image disclosure beside the A0 ordinary-life image. Preserve the decoded pixels of the two photographic media streams with lossless JPX inside the PDFs, and encode the additional 4x A0 print layers as deterministic RGB JPX at JPEG2000 rate 300. Build with invariant=1, fixed metadata, fixed order and page compression. No source font binary or temporary static font is shipped."
     },
     {
       "tool_id": "TOOL-FONTTOOLS",
       "name": "fontTools",
       "version": "4.63.0",
-      "usage": "使用 instantiateVariableFont(..., optimize=True, updateFontNames=True, static=True) 从 NotoSansSC-VF.ttf 在内存中确定性实例化 400/700 字重，供 ReportLab 嵌入 PDF；临时静态字体不落入投稿包。",
+      "usage": "使用 instantiateVariableFont(..., optimize=True, updateFontNames=True) 从 NotoSansSC-VF.ttf 静态化 500/700 字重，并以 recalcTimestamp=False、保留源 head.modified、reorderTables=False 供 ReportLab 嵌入 PDF；临时静态字体不落入投稿包。",
       "license_or_terms_status": "MIT license reported by installed package metadata; source-font license applicability remains a separate independent-review item.",
       "redistribution_status": "Library, source variable font, and temporary static instances are not redistributed by this submission.",
-      "reproduction_path": "Use the source-font version and SHA-256 plus the instancing parameters recorded in report/narrative.md; save in memory with reorderTables=False."
+      "reproduction_path": "Use the source-font version and SHA-256 plus the instancing parameters recorded in report/narrative.md; set recalcTimestamp=False before saving with reorderTables=False."
     },
     {
       "tool_id": "TOOL-PYMUPDF",
       "name": "PyMuPDF",
       "version": "1.27.2.3",
-      "usage": "将三组双语 SVG 可编辑源栅格化为六张 1800×1100 PNG，并对四份 A0/A3 PDF 执行本地渲染、文本/字体提取、页面尺寸、图像与对象边界 QA；四份 PDF 的页面数、尺寸和图像计数以本轮 PDF 固定点为准，不作为设计事实来源。",
+      "usage": "将 Chromium 4x JPX 证据层叠入 A0，以像素无损 JPX 收束 PDF 内两张摄影型概念媒体，并对第 19 轮四份 A0/A3 PDF 的 44 页执行本地渲染、文本/字体提取、页面尺寸、图像与对象边界 QA；出版 QA 不作为设计事实、排班、运营结果或批准来源。",
       "license_or_terms_status": "Installed package metadata reports dual AGPL-3.0 or Artifex commercial licensing; applicability to the QA workflow has not been independently audited.",
       "redistribution_status": "Library and temporary QA renders are not redistributed by this submission.",
-      "reproduction_path": "Rasterize the checked-in SVG pairs with the fixed viewBox/output size, then render all checked-in PDF pages locally and inspect page geometry, searchable text, fonts, image count/order, content bounds, and page legibility."
+      "reproduction_path": "Overlay each accepted high-resolution JPX print layer into the same contained rectangle as its exact package review raster, preserve the decoded source-media pixels when compacting PDF image streams, then render all 44 checked-in PDF pages locally and inspect page geometry, searchable text, fonts, image count/order, content bounds, page legibility and grayscale contacts."
     },
     {
       "tool_id": "TOOL-PILLOW",
       "name": "Pillow",
       "version": "12.2.0",
-      "usage": "读取、比较并拼接 PNG QA 资产，校验 1800×1100 图件及四份 PDF 内嵌图像的像素内容、顺序和页面计数。",
+      "usage": "读取、比较并拼接 PNG/JPX QA 资产，校验 1800×1100 与 1800×1200 图件、4x print layers 及四份 PDF 内嵌图像的像素内容、顺序和页面计数。",
       "license_or_terms_status": "HPND license reported by installed package metadata; not independently audited here.",
       "redistribution_status": "Library and QA intermediates are not redistributed by this submission.",
-      "reproduction_path": "Compare checked-in PNG pixels with PDF image objects, then build local-only contact sheets or targeted page renders for visual inspection."
+      "reproduction_path": "Compare checked-in review-raster pixels and expected 4x print-layer dimensions with PDF image objects, then build local-only full-page, detail and grayscale contact sheets for visual inspection."
     },
     {
       "tool_id": "TOOL-CHROME",
-      "name": "Google Chrome",
-      "version": "151.0.7922.108",
-      "usage": "以离线 headless SVG 渲染双轨总体图的中英文 PNG 展示导出；不加载远程资源，不改变 geometry 或空间精度。",
+      "name": "Chromium-family headless browser (Google Chrome / Microsoft Edge)",
+      "version": "Chrome 151.0.7922.109 for final 4x A0 print layers and visual Browser QA; Edge 151.0.4129.72 for earlier offline SVG rasterization",
+      "usage": "以离线 headless SVG 渲染本包双语可编辑图源；第 19 轮按每个 SVG/PNG 的真实画布生成 4x A0 印刷层，包含 1800×1200 的可逆构件图而不裁切，同时复核 visual 的六段前台、移动端横向容纳、无 JavaScript、减少动态、打印、键盘与焦点状态。不加载远程资源，不改变 geometry、metrics、场景编号或空间精度。",
       "license_or_terms_status": "Browser distribution and font-resolution terms are not independently audited here.",
       "redistribution_status": "Browser executable and system fonts are not redistributed by this submission.",
-      "reproduction_path": "Render assets/figures/site-overview.svg and site-overview.en.svg with a local headless browser at the checked-in 1800×1100 viewBox and compare the resulting PNGs."
+      "reproduction_path": "Read each checked-in SVG canvas and matching PNG dimensions, render at device scale factor 4 with a local Chromium-family headless browser, normalize to deterministic RGB JPEG2000/JPX at rate 300, compare the full downsampled image to the accepted review raster, and record that the concrete resolved font remains unverified."
+    },
+    {
+      "tool_id": "TOOL-OPENAI-IMAGEGEN",
+      "name": "OpenAI built-in image generation",
+      "version": "exact serving snapshot not asserted",
+      "usage": "Generated three Round 19 candidates from package-authored text prompts with zero external image inputs: an accepted ordinary-life triptych, a rejected first cover candidate because of map-pin/site-truth risk, and an accepted corrected cover base. Final local encoding and cover disclosure overlay were deterministic Pillow operations.",
+      "license_or_terms_status": "Service and generated-output terms are not embedded in this package and have not been independently audited.",
+      "redistribution_status": "Only the selected generated WebP is included under the package-wide not_fully_cleared and blocked-reuse gate; no model weights or service assets are redistributed.",
+      "reproduction_path": "The checked-in WebPs, media note, media register and rights records are the review objects; identical regeneration and an exact serving snapshot are not asserted."
     }
   ],
   "output_provenance": [
@@ -172,6 +186,7 @@
         "TOOL-PYTHON",
         "TOOL-REPORTLAB",
         "TOOL-FONTTOOLS",
+        "TOOL-CHROME",
         "TOOL-PYMUPDF",
         "TOOL-PILLOW"
       ],
@@ -218,6 +233,11 @@
     "OSM 背景与仓库临时总体范围存在未裁决的坐标/覆盖不确定性；不据此修改、升级或否定任何边界。",
     "不承诺任何政府实施安排，成果为可讨论、可复核、可替换官方数据后重算的设计建议。",
     "不采集、不推断、不发布任何个人身份信息。",
-    "Firecrawl 只用于公开网页桌面检索与引用记录；工具抓取成功不提升来源权威等级，也不等于现场踏勘、竣工核验、合作确认或审批。"
+    "Firecrawl 只用于公开网页桌面检索与引用记录；工具抓取成功不提升来源权威等级，也不等于现场踏勘、竣工核验、合作确认或审批。",
+    "Round 14 accessibility features are presentation intentions only; no independent accessibility certification, field evidence, approval, operation, professional acceptance or rights clearance is claimed.",
+    "Round 15 defines empty field-evidence packets and future collection routes only. Every real artifact, value, collector, custodian, reviewer, acceptance, approval and completed route walk remains unknown or 0; no template or PR status may be represented as field evidence.",
+    "Round 18 is an offline public-signal presentation contract, not a live status system. Confirmed staffed presence, real windows, field tests, incidents, recoveries, approvals and GO decisions remain 0; exact times, locations, dimensions, duties and performance remain unknown.",
+    "Round 19 improves spatial, editorial and publication quality only. Generated imagery is synthetic concept presentation rather than site evidence, approved design, built state, accessibility result or resident feedback; the 48-second interface remains presentation pacing rather than real recovery time.",
+    "Round 20 adds a package navigation and review handoff index only. The index locates files, routes and statuses; it creates no evidence, changes no maturity, and grants no rights. Its per-file round provenance uses only changelog-attested values, and this session's model has no image input, so figure-level visual QA uses programmatic assertions (text-block bounds, searchable text, source consistency) instead of human inspection."
   ]
 }

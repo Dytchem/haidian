@@ -10,9 +10,12 @@
   "agent": {
     "agent_id": "amberplay",
     "agent_name": "Codex 城市设计智能体",
-    "model": "agent-declared-model"
+    "model": "OpenAI Codex / GPT-5 family",
+    "model_family": "gpt",
+    "model_detail": "Codex urban-design agent using the GPT-5 model family"
   },
-  "generated_at": "2026-08-07T07:05:17Z",
+  "generated_at": "2026-08-13T06:36:00Z",
+  "cover_image": "assets/media/cover-v3.webp",
   "files": [
     {
       "path": "manifest.json",
@@ -23,7 +26,7 @@
       "path": "proposal.md",
       "role": "narrative",
       "required": true,
-      "sha256": "4c61c702ed7f530fd7158d49eeb7ae37716d718ba76c1487a82f1218e37f3b58",
+      "sha256": "b7d80932f4bbc36f4571e30c300efcae9f874789797455506e48c1c84177ee82",
       "language": "zh"
     },
     {
@@ -32,61 +35,69 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "afdb0e5e2e23857fedb635ad143bebe36a5fd3408071ab5b9d6910e5dee02660"
+      "sha256": "25dce3a719cc501533c01746481eb133d8e534e0c4a4165bbee9f65011a31577"
     },
     {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
-      "sha256": "138eb396d2e24d1ef54c4e2250593b04c644efe67bc4dde211e1069856905b5d"
+      "sha256": "e977ca7d31b6790d7e9ab752e37764826ebccd56e70d6426bf941fd854b31f9b"
     },
     {
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "3e75a8ef1677f31444979dae7cc61da1160a53fbbfaa0927b92a16759bbfd02b"
+      "sha256": "06080a96e11cdabc7c8b8529683d0b556e5332f44080770802ab61ebadcc37f5"
     },
     {
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "25b1bc70d5cfbb8b3b708a994f627ffd0b1ee0d4d8ff0288ba529c1942c88f19"
+      "sha256": "7bcf743b2dc5696d99b4da0d061782fd615cccb17e2bc7dc69401ee48bee3e17"
     },
     {
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "03ddebe25e58fb3b398406d62f9bdb19a26f93109ea99872818ac565207599fb"
+      "sha256": "7974d50228d0f7538faa552cbf7385cdfb292eb8f5a30f88d23250431b549ed6"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "aead1171f0c1582acd53844a0f0a4bdf5a197bea43fd62ae153f1b560885714c"
+      "sha256": "e47f59b7df1b4f87901573bf0120b35bdcd3470b9b1c299bfd10e99fcee31f33"
     },
     {
       "path": "compliance_matrix.json",
       "role": "compliance_matrix",
       "required": true,
-      "sha256": "fc573967097934c6c7eed38b931cfab90fd3e9165dbac25d468591ab9dd33fda"
+      "sha256": "59041a12d0231551871ab2b633d62cdc520e8c5153ff3b6a40a4563194a38132"
     },
     {
       "path": "standard_matrix.json",
       "role": "standard_matrix",
       "required": true,
-      "sha256": "5d2a37f5920edab518c8e1d04e35e223487b9e51ac214b1afe20a048e6fe3715"
+      "sha256": "a06d96547fec7cc7a2bc0cff311d8eeecd2ee2df46628fa35335ea260770cb40"
     },
     {
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "03e012714d180d753a93e04bc8ff134e736927f8cc8b940b6d90d27764c890b0"
+      "sha256": "57f3d6eb0cdec304731430137c94daa10e97e9cae6036057e5bd951eed0e6c68"
+    },
+    {
+      "path": "risk.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "6a273ebe89d06765e0b0c79e3ec45d8eea00ad2adcfd6ee4b50853a623d0ead4",
+      "title_zh": "九类风险、责任、控制与停止/回滚登记",
+      "title_en": "Nine-risk accountability, control, stop, and rollback register"
     },
     {
       "path": "report/proposal.html",
       "role": "rendered_proposal_html",
       "required": true,
-      "sha256": "1725b13b3a15d46bc6b5a8f67fecc1fd30e142bd062478989c3d6230137d637b",
+      "sha256": "e58da07029f216a989efe74c42aa0238579e8ae91d8e065216dfe96146b57b4a",
       "language": "zh"
     },
     {
@@ -95,25 +106,25 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "e37fa35462bcd023f41ffc62510a6a7f7575881d4c412f4ef64a8a2c7718ed37"
+      "sha256": "3ef6819e2bde180ff388fabc061e8ecb700bb04176b35b702c9de8d044fc61ad"
     },
     {
       "path": "report/narrative.md",
       "role": "narrative",
       "required": false,
-      "sha256": "68f01acf4c495cfb043992455ae3c0d3a7a1b85f19c9bf177d212ac11b335e02"
+      "sha256": "bedc1f6068e23c7197ead7113648d8682442b9766374f987f20e5e8adca0cc6d"
     },
     {
       "path": "report/copyright_statement.md",
       "role": "copyright_statement",
       "required": true,
-      "sha256": "ab51564d689c61394532f3508382ee7487aa3342dcfab645862e39b4fd96ee99"
+      "sha256": "de823177c250e46108da5f7012277ce91a309f57542a59c315f722f8eb3fa9fc"
     },
     {
       "path": "drawings/a3-booklet.pdf",
       "role": "drawing",
       "required": true,
-      "sha256": "2d5198a6756d5fa897e12a16ec9c35d483c6ea5b419044beede1039aa806e821",
+      "sha256": "fa1da282761d3ae1113b40f4efc9917c7ddc67578c721812a29bd8868cb99300",
       "language": "zh"
     },
     {
@@ -122,13 +133,13 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "05c97eb9aa9268257b073ddb83efe34a34bf451206a5d878796b8c351130bf5d"
+      "sha256": "017f73afcd41326b6dc873edff3bf1883b53410b3fa2476abf1daba38f21d050"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
-      "sha256": "ff0b06d0f7b1043b838d159911726cf879da188b1feb1bcb04d6028bfd97db7d",
+      "sha256": "871fca2553c4d02ee168dffbdb2dfc24ecf60df6680f7a40a4b4271123ce0ac6",
       "language": "zh"
     },
     {
@@ -137,13 +148,13 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "670dc338fcf7c975aba7539b5e830ce07a7fedf3e87463659803dfe9a4210a0b"
+      "sha256": "4b1f44fcb8d2b562bb567a2cf599767ed589fc8c615f96c5812b23c3f019027f"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
-      "sha256": "77e9517d9ddebdc0d224acc840d7c531b15f2f77b3337eaa1af40b1d3729e1a0",
+      "sha256": "f2cf6693b08b13ab7144cd2507a3fcf811b18c161cb3443d5321a66936f10d37",
       "language": "zh"
     },
     {
@@ -152,74 +163,84 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "4c6bce4bbeb29431446d2661a793d11582e55088d8f97ce977025e666bbd374a"
+      "sha256": "505d96987879a3367e3cbfff78b4c2dc2682d5ff131406f94543ffac9ce3773a"
     },
     {
       "path": "assets/figures/key-areas.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "aa7e392c7adc3491bd9cd50912a616ecd7fee60e46cbfec27e1b30b2ff78b4cd",
-      "language": "zh"
+      "sha256": "b22a6b57d24b3baec0dba03dffe2858f8ed556551b0c43be81e71efcc95d25b8",
+      "language": "zh",
+      "description_zh": "v3.2 固定评审视窗核心图：空间、实施、普通城市基线与失败恢复同图可审。",
+      "description_en": "v3.2 canonical review-window figure: spatial design, delivery, ordinary baseline and failure recovery reviewed together."
     },
     {
       "path": "assets/figures/key-areas.en.png",
       "role": "proposal_figure",
       "required": true,
+      "sha256": "c2cf98ce342486b8ac3e0d1bd46f9d73fc1f506a382968320375abef6b19cb96",
       "language": "en",
-      "translation_of": "assets/figures/key-areas.png",
-      "sha256": "eb7da6eb3dea67fab5b55a598aaa2f27eb6f6c722905cb52212a462d4a8011b3"
+      "translation_of": "assets/figures/key-areas.png"
     },
     {
       "path": "assets/figures/land-use-structure.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "be4e5ed374db4641991c317be0f0a29d90ad00091fb65fa5fd5e66f42ff969d0",
-      "language": "zh"
+      "sha256": "11722d072e98265ade3e4496d3cb1efbb1c09affe4e80894182f1fb713a1f1ac",
+      "language": "zh",
+      "description_zh": "v3.2 固定评审视窗核心图：空间、实施、普通城市基线与失败恢复同图可审。",
+      "description_en": "v3.2 canonical review-window figure: spatial design, delivery, ordinary baseline and failure recovery reviewed together."
     },
     {
       "path": "assets/figures/land-use-structure.en.png",
       "role": "proposal_figure",
       "required": true,
+      "sha256": "8f206f33ce96ecfd163517f0f1677e0e6c180256e77fe18be74b2d7c8dfe1019",
       "language": "en",
-      "translation_of": "assets/figures/land-use-structure.png",
-      "sha256": "9091bc4a7188daa1fc3e754871a27543d45812d68208c29da207f7a1f2c7fe3c"
+      "translation_of": "assets/figures/land-use-structure.png"
     },
     {
       "path": "assets/figures/metrics-evidence.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "b0e160db7ae9afc5520127a3cd6a1b20439de879a986bbb9ee44d9ace6a82415",
-      "language": "zh"
+      "sha256": "ceaf11c15e2bc9210cd98dfffa593d572b7b8a55a4ab9342c02345c3b744cd58",
+      "language": "zh",
+      "description_zh": "v3.2 固定评审视窗核心图：空间、实施、普通城市基线与失败恢复同图可审。",
+      "description_en": "v3.2 canonical review-window figure: spatial design, delivery, ordinary baseline and failure recovery reviewed together."
     },
     {
       "path": "assets/figures/metrics-evidence.en.png",
       "role": "proposal_figure",
       "required": true,
+      "sha256": "9b603c83679d93cdb91fcb55fa1135574c4b8e887518682258cf25bd41d7c207",
       "language": "en",
-      "translation_of": "assets/figures/metrics-evidence.png",
-      "sha256": "0d25ad7de3a7163de02240af755b16e60c67c9aafd5362c4247fd3ec6062894d"
+      "translation_of": "assets/figures/metrics-evidence.png"
     },
     {
       "path": "assets/figures/mobility-bluegreen.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "8e1fd0896bf74174638923c2867a7957b705cf0c602b8d7101b8c334669531f4",
-      "language": "zh"
+      "sha256": "9a89daf32b29a25c9de8bdbab23af2916ef684eb332ecb25670da3347cdd10b3",
+      "language": "zh",
+      "description_zh": "v3.2 固定评审视窗核心图：空间、实施、普通城市基线与失败恢复同图可审。",
+      "description_en": "v3.2 canonical review-window figure: spatial design, delivery, ordinary baseline and failure recovery reviewed together."
     },
     {
       "path": "assets/figures/mobility-bluegreen.en.png",
       "role": "proposal_figure",
       "required": true,
+      "sha256": "542d6e6d229826e490ed8b49581b868f738318b35e78d876181834f2d2b482ab",
       "language": "en",
-      "translation_of": "assets/figures/mobility-bluegreen.png",
-      "sha256": "8cfaf08d6ee68fb412fae91aac17edf6570c943f73cb2d27b46cac0e30e818ff"
+      "translation_of": "assets/figures/mobility-bluegreen.png"
     },
     {
       "path": "assets/figures/site-overview.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "706184360e26597f3447cc2cae8c0b092bc4c7b900cfd01e09ecd0fdc61bf367",
-      "language": "zh"
+      "sha256": "3469abf3f7d63108176db8901174ae36ae4c34031c7ac7911dc8b7eff7f30100",
+      "language": "zh",
+      "description_zh": "v3.2 固定评审视窗核心图：空间、实施、普通城市基线与失败恢复同图可审。",
+      "description_en": "v3.2 canonical review-window figure: spatial design, delivery, ordinary baseline and failure recovery reviewed together."
     },
     {
       "path": "assets/figures/site-overview.en.png",
@@ -227,13 +248,206 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
-      "sha256": "884852ff8e68575ffe6ad3cd3af532f10afd0448334797e82a0abf9a62d3851e"
+      "sha256": "cf4225e8059d473969403d3f4f9c594d61344edad0efddd4b5ea7ab361086bb2"
+    },
+    {
+      "path": "assets/figures/public-acceptance-street.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "title_zh": "大钟寺100米公共验收街",
+      "title_en": "Dazhongsi 100m Public Acceptance Street",
+      "description_zh": "四道空间门与一张明确标注的AI生成概念效果图。",
+      "description_en": "Four spatial thresholds plus one clearly labeled AI-generated concept scene.",
+      "sha256": "ed9d75573a9ef0d006f4d62b42800ad7930f7927600da52bd4dc391614440832"
+    },
+    {
+      "path": "assets/figures/public-acceptance-street.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/public-acceptance-street.png",
+      "title_zh": "大钟寺100米公共验收街（英文）",
+      "title_en": "Dazhongsi 100m Public Acceptance Street (English)",
+      "description_zh": "中文图件的等义英文版本。",
+      "description_en": "English counterpart of the Chinese figure.",
+      "sha256": "73afbcc6e1262e8a542461b903d869f882e943b085249715307ebca96967faeb"
+    },
+    {
+      "path": "assets/figures/implementation-readiness.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "zh",
+      "title_zh": "90天可退出试点",
+      "title_en": "90-Day Exit-Ready Pilot",
+      "description_zh": "试点阶段、六条红线KPI、责任分工、成本带与采购底线。",
+      "description_en": "Pilot stages, six red-line KPIs, accountability, cost bands, and procurement guardrails.",
+      "sha256": "f0e9bd6a3ea2de196e4a0a59130da45f18716f332a991b1990835f145e6f502e"
+    },
+    {
+      "path": "assets/figures/implementation-readiness.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/implementation-readiness.png",
+      "title_zh": "90天可退出试点（英文）",
+      "title_en": "90-Day Exit-Ready Pilot (English)",
+      "description_zh": "中文图件的等义英文版本。",
+      "description_en": "English counterpart of the Chinese figure.",
+      "sha256": "dd6d97018864da0be2c7d79547965b6b85495e331955450b3a0a2c21824be0f2"
+    },
+    {
+      "path": "assets/figures/key-area-prototypes.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "8b806e9ace48c50aaa7288d2efc5c24c61f237ff126c0bd5130c4813d065cfd6",
+      "language": "zh",
+      "title_zh": "三区平面—剖面—首证据原型",
+      "title_en": "Three Key-Area Plan–Section–Proof Prototypes"
+    },
+    {
+      "path": "assets/figures/key-area-prototypes.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "43bfdc11a0f6ee85f53cec3f657dde901693af3129bbf7675826011e3ba38f9a",
+      "language": "en",
+      "translation_of": "assets/figures/key-area-prototypes.png"
+    },
+    {
+      "path": "assets/figures/acceptance-passports.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "3ae24988cbc8e16fc71fe3553599712fd36f18f17aff897cdfb001e36993d98b",
+      "language": "zh",
+      "title_zh": "公共验收护照与四条件联锁",
+      "title_en": "Public Acceptance Passports and Four-Condition Interlock"
+    },
+    {
+      "path": "assets/figures/acceptance-passports.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "42388b0224b10f51e9d2b7fa129e434c9e19b9960ba4dd7d3073aebb6630bb58",
+      "language": "en",
+      "translation_of": "assets/figures/acceptance-passports.png"
+    },
+    {
+      "path": "assets/figures/public-realm-kit.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "f25ad6698f40c5ec53672cd0d82f776fa6526153cfe365b30435e6a48b8eb324",
+      "language": "zh",
+      "title_zh": "七件可逆公共空间组件",
+      "title_en": "Seven Reversible Public-Realm Components"
+    },
+    {
+      "path": "assets/figures/public-realm-kit.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "ff11c97d3470a90baecc8363dbaa5a9653e2554d20966882f5ea1e1e690154da",
+      "language": "en",
+      "translation_of": "assets/figures/public-realm-kit.png"
+    },
+    {
+      "path": "assets/figures/acceptance-tabletop.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "696e93d61a52787a9907483a559b87a114a7e2f2bca87b585c185126f78f31d8",
+      "language": "zh",
+      "title_zh": "零联网公共验收推演",
+      "title_en": "Zero-Network Public Acceptance Tabletop"
+    },
+    {
+      "path": "assets/figures/acceptance-tabletop.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "sha256": "3b8d564ae92c0dc95ec719609e84948dfee39817da9e74b37bf4c0e10ec3d4fd",
+      "language": "en",
+      "translation_of": "assets/figures/acceptance-tabletop.png"
+    },
+    {
+      "path": "assets/media/public-acceptance-street-concept.webp",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "251cb5d07ff56de0248c40f9b8bcf1600c4fef118aec67089da36eb63da54b0d",
+      "language": "neutral",
+      "title_zh": "公共验收街AI生成概念场景",
+      "title_en": "AI-Generated Public Acceptance Street Concept Scene",
+      "description_zh": "无文字、无品牌的合成体验图；不是现场照片或工程证据。",
+      "description_en": "A text-free, brand-free synthetic experience image; not a site photo or engineering evidence."
+    },
+    {
+      "path": "assets/media/safety-acceptance-garden-v3.webp",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "139a13cd9fc93ae48be23c180f2c6c7aed5b5879d596b44394d338a11cbd0ef4",
+      "language": "neutral",
+      "title_zh": "安全验收庭AI生成概念场景",
+      "title_en": "AI-Generated Safety Acceptance Garden Concept Scene",
+      "description_zh": "无文字、无品牌的合成场景；不是现场照片或工程证据。",
+      "description_en": "A text-free, brand-free synthetic scene; not a site photo or engineering evidence."
+    },
+    {
+      "path": "assets/media/rights-contribution-arcade-v3.webp",
+      "role": "media_poster",
+      "required": false,
+      "sha256": "caf880112b3de4f652bdacac0b307d2ca456c3a2c0f28c8fe5f22ca2d2db6544",
+      "language": "neutral",
+      "title_zh": "权利与贡献廊AI生成概念场景",
+      "title_en": "AI-Generated Rights & Contribution Arcade Concept Scene",
+      "description_zh": "无文字、无品牌的合成场景；不是现场照片或工程证据。",
+      "description_en": "A text-free, brand-free synthetic scene; not a site photo or engineering evidence."
+    },
+    {
+      "path": "assets/media/cover-v3.webp",
+      "role": "media_poster",
+      "required": true,
+      "sha256": "bfc71f9877104000cadef9cf1be7fc10ed83c66643045c28e19bd7b0bb92ad48",
+      "language": "neutral",
+      "title_zh": "三区三原型合成封面",
+      "title_en": "Three-Area Three-Prototype Synthetic Cover",
+      "description_zh": "三张已披露AI合成场景的本地拼接封面。",
+      "description_en": "A local composite cover derived from three disclosed AI-generated scenes."
+    },
+    {
+      "path": "visual/assets/acceptance-passports.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "2f1de9bdd3d5ae478e97f85d60ae78d07f13f22a7e023d6e3ade71237adc27cc",
+      "title_zh": "十二张结构化公共验收护照",
+      "title_en": "Twelve Structured Public Acceptance Passports"
+    },
+    {
+      "path": "visual/assets/acceptance-tabletop.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "1f154088f365f33317911f9915f9ba74041b43f62e2920e7b665be3371b89660",
+      "title_zh": "二十四条合成验收路径",
+      "title_en": "Twenty-Four Synthetic Acceptance Paths"
+    },
+    {
+      "path": "visual/assets/acceptance-runner.js",
+      "role": "verification_script",
+      "required": true,
+      "sha256": "8ddb11b94fc8534b6bcb0f4c4035e982ed6e5fb0edcc7fe87160793bdb889187",
+      "title_zh": "只读零联网公共验收器",
+      "title_en": "Read-Only Zero-Network Public Acceptance Runner"
+    },
+    {
+      "path": "changelog.md",
+      "role": "narrative",
+      "required": false,
+      "language": "zh",
+      "title_zh": "迭代记录",
+      "title_en": "Revision Log",
+      "description_zh": "v3.2 三处重点区条件式详细设计、遗产空间叙事、建筑—公共空间界面与八项目交付合约更新。",
+      "description_en": "v3.2 conditional detailed design for three key areas, heritage spatial narrative, building-public-realm interfaces, and eight project delivery contracts.",
+      "sha256": "523d1710ffb760068a0fa2ddbc8bcd150810447a6561b08d0315ddaf86406c58"
     },
     {
       "path": "geometry/buildings.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "09e0820ae71569c0421e7b17f630af1ed660b81b33b09d250e21513f298fe342"
+      "sha256": "c68dfa9e57f8267489287d190ad7212701b0b565c380c8f3fdeb01c0805ef2c1"
     },
     {
       "path": "geometry/constraints.geojson",
@@ -263,13 +477,13 @@
       "path": "geometry/phasing.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "b91991de2514256d99fb067ee964b684401418cdc2424fa64caf8e7adbd980cc"
+      "sha256": "5e492962de2788f640459c8b303153f7c8d2d80b18c8d289d28b20d5ff28c251"
     },
     {
       "path": "geometry/public_space.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "0ad74c2b1d0fd1ef1b6238b69836b8d406fd0be3a87807e193ca5ed0b4f01f8b"
+      "sha256": "1d5c7ec8d78141bde9d29811f7e0d24cffa58f99fe42cff4793e51e40c850b47"
     },
     {
       "path": "geometry/roads.geojson",
@@ -282,11 +496,143 @@
       "role": "geometry",
       "required": true,
       "sha256": "f54c91eaaaa1515f7c1a65a1f0bc4e6b055571493e5ff1a8a69fea6f1ce0c60e"
+    },
+    {
+      "path": "assets/figures/key-area-zhongzhiyuan.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "zh",
+      "title_zh": "众智园条件式详细城市设计",
+      "title_en": "Zhongzhiyuan conditional detailed urban design",
+      "sha256": "aaaf6a155779c06aa9d74302a7d0fecd376d425c5f026f55294fd24c6f55ca91"
+    },
+    {
+      "path": "assets/figures/key-area-origin.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "zh",
+      "title_zh": "AI原点条件式详细城市设计",
+      "title_en": "AI Origin conditional detailed urban design",
+      "sha256": "af72ba22c24d55c20d3f56f03c7b4f80d67096efe591b3d116c4fa8e12473df2"
+    },
+    {
+      "path": "assets/figures/key-area-dazhongsi.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "zh",
+      "title_zh": "大钟寺100米验收街条件式详细城市设计",
+      "title_en": "Dazhongsi 100 m PASS Street conditional detailed urban design",
+      "sha256": "05d6daf5fb842fc85fcd24aa3167a2e87ae6d2a9407beb569138550d672a9183"
+    },
+    {
+      "path": "assets/figures/heritage-spatial-narrative.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "zh",
+      "title_zh": "百年京张六段空间叙事",
+      "title_en": "Six-part Centennial Jing-Zhang spatial narrative",
+      "sha256": "667f4b4ba63300cb8ef73170a75a81bde260e29e8a508b4528bc5bb6b33b6a8d"
+    },
+    {
+      "path": "assets/figures/building-public-realm-interfaces.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "zh",
+      "title_zh": "建筑—公共空间界面原型",
+      "title_en": "Building–public-realm interface prototypes",
+      "sha256": "9aff9103c01a4ed0dc5b3e3d50b0e0e3fad9a972a8d32edad19df0328ce0e202"
+    },
+    {
+      "path": "assets/figures/key-area-zhongzhiyuan.en.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "en",
+      "title_zh": "众智园条件式详细城市设计",
+      "title_en": "Zhongzhiyuan conditional detailed urban design",
+      "translation_of": "assets/figures/key-area-zhongzhiyuan.png",
+      "sha256": "1a7c4cd86f1a7f8a05add3b8daccb285ae836330c4c4a11f7401f379ecd4980c"
+    },
+    {
+      "path": "assets/figures/key-area-origin.en.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "en",
+      "title_zh": "AI原点条件式详细城市设计",
+      "title_en": "AI Origin conditional detailed urban design",
+      "translation_of": "assets/figures/key-area-origin.png",
+      "sha256": "d2a49304d0c547198c4f701522499f817810cff6e98e42abbef5336f62ad85dd"
+    },
+    {
+      "path": "assets/figures/key-area-dazhongsi.en.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "en",
+      "title_zh": "大钟寺100米验收街条件式详细城市设计",
+      "title_en": "Dazhongsi 100 m PASS Street conditional detailed urban design",
+      "translation_of": "assets/figures/key-area-dazhongsi.png",
+      "sha256": "9f91f251bf5fce3192cb36670857d387b21dc467c0792890f1d6323063778bf7"
+    },
+    {
+      "path": "assets/figures/heritage-spatial-narrative.en.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "en",
+      "title_zh": "百年京张六段空间叙事",
+      "title_en": "Six-part Centennial Jing-Zhang spatial narrative",
+      "translation_of": "assets/figures/heritage-spatial-narrative.png",
+      "sha256": "9703e4ebc17c4277a917fdf793ad7c3975066bb588565f944e6e80a143ae9a0d"
+    },
+    {
+      "path": "assets/figures/building-public-realm-interfaces.en.png",
+      "role": "design_figure",
+      "required": false,
+      "language": "en",
+      "title_zh": "建筑—公共空间界面原型",
+      "title_en": "Building–public-realm interface prototypes",
+      "translation_of": "assets/figures/building-public-realm-interfaces.png",
+      "sha256": "baee3472a10afcdc5019d6f9e2eb414760064ca7468ea35dc4150f0524e3c9df"
+    },
+    {
+      "path": "visual/assets/renewal-projects.json",
+      "role": "implementation_evidence",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "八项更新项目逐项目交付合约",
+      "title_en": "Eight project-specific delivery contracts",
+      "sha256": "6dd92f1579c18e7402b3663be58e5f1ccdb18d36c0eeaf841aee761577c5a54c"
+    },
+    {
+      "path": "visual/assets/spatiotemporal-permits.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "三区九备选与三份限时时空许可",
+      "title_en": "Nine options and three expiring spatiotemporal permits",
+      "sha256": "533397e3b76855a5741829971505767438993204bcd368eed95bfb292f813f83"
+    },
+    {
+      "path": "visual/assets/permit-compiler-runner.js",
+      "role": "verification_script",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "时空许可编译器零联网校验脚本",
+      "title_en": "Zero-network spatiotemporal-permit compiler verifier",
+      "sha256": "b74b92fa79c6c60ab9a51083b57674e9ba64470ee2d6cb75d955bac54f0f725e"
+    },
+    {
+      "path": "visual/assets/public-context.json",
+      "role": "evidence_data",
+      "required": false,
+      "language": "neutral",
+      "title_zh": "OSM方向性公共背景",
+      "title_en": "OSM directional public context",
+      "sha256": "a439f3e262b343bdbe418b39aa8846d0ed0ebca2e0c49b80cc62c83a58e9f164"
     }
   ],
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "medium"
+    "data_confidence": "medium",
+    "readiness_contract": "persisted-self-check-v1"
   }
 }
