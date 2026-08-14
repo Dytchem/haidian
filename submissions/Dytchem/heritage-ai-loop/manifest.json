@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "2c68c37ef01f21b587f6e965d255706157745dc7dea7b02cd63170715c5c7fa5"
+      "sha256": "6a68eb44cd397cb0e50ce16c9110f4d6bfcec22b4eb3452712bd29096610a52f"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "80f7316df071b37104d518ace2293b6de2f9fb400e3db49488701ac378ef1843"
+      "sha256": "cb7e8803e47b8511729b4a235f97dca526303a8d14437ec8e64dedc46dbbdb5b"
     },
     {
       "path": "report/copyright_statement.md",
@@ -120,7 +120,7 @@
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "7c63619f773d261b524ac14f36c3aa8804f75a7574b8fe44ec6cbadcb5fd124e"
+      "sha256": "fe990c3a4680af2e597f204799a741cc0724eba09d59c091ab85068657ce9187"
     },
     {
       "path": "assets/figures/key-areas.png",

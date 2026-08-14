@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "7575d28da633a39bb47e307e84c6d774c69f4c6c3f8fe370380ce59e89b85779"
+      "sha256": "7149b050e1412eb89d0a9c5e6e2e25ee90697cec2f39109f0736aa6a8c8457a0"
     },
     {
       "path": "compliance_matrix.json",
@@ -114,7 +114,7 @@
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "27caa1d9cd1d2ab11954313415ce02d70ba0ae1f0d7895e6775f80a075f6976c"
+      "sha256": "fa74f7d135951577713ca54eba67b7d44938b77414b4419850adabf790be3a5c"
     },
     {
       "path": "assets/figures/key-areas.png",
@@ -332,7 +332,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "96605bff8acd41459ee70d43d7ec46573db8548832966e5fed71e16d9a148c06"
+      "sha256": "09e21ed966789aba925bc5e7bd795f3d58f09714bc84e539695e95237ea9a37b"
     }
   ],
   "validation_claim": {

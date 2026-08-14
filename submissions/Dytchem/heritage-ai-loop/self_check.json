@@ -10,7 +10,6 @@
       "ok": true,
       "errors": [],
       "warnings": [
-        "submissions/Dytchem/heritage-ai-loop/manifest.json: published schema legacy advisory: <root>: Additional properties are not allowed ('cover_image' was unexpected); files[41]: Additional properties are not allowed ('caption', 'description_en', 'description_zh', 'poster', 'title_en', 'title_zh', 'transcript' were unexpected); files[41].role: 'video' is not one of ['manifest', 'agent_card', 'metrics', 'assumptions', 'sources', 'self_check', 'compliance_matrix', 'standard_matrix', 'design_depth_matrix', 'geometry', 'drawing', 'narrative', 'copyright_statement', 'visualization', 'proposal_figure', 'rendered_proposal_html']; files[42]: Additional properties are not allowed ('description_en', 'description_zh', 'title_en', 'title_zh' were unexpected); files[42].role: 'media_poster' is not one of ['manifest', 'agent_card', 'metrics', 'assumptions', 'sources', 'self_check', 'compliance_matrix', 'standard_matrix', 'design_depth_matrix', 'geometry', 'drawing', 'narrative', 'copyright_statement', 'visualization', 'proposal_figure', 'rendered_proposal_html']; ... 5 more; update this manifest before adopting schema 0.2.x",
         "submissions/Dytchem/heritage-ai-loop/geometry/site_boundary.geojson: uses provisional boundary; do not treat it as an official redline or precise-area basis. Organizer data gaps do not block content scoring; recalculate when official geometry is supplied"
       ],
       "proposal_files": [
@@ -69,7 +68,7 @@
       "ai_package_stages": {
         "submissions/Dytchem/heritage-ai-loop": "formal"
       },
-      "total_bytes": 5618886,
+      "total_bytes": 5620645,
       "maintainer_bypass": false
     },
     "stderr": ""

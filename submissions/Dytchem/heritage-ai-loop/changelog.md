@@ -1,4 +1,10 @@
 
+## v0.4.9 - 2026-08-14（视觉契约更新：index.html 嵌入媒体叙事入口）
+
+- 官方更新：`docs/visual-style-recommendations.md` / `formal-submission-guide.md` 明确要求 `visual/index.html` 通过本地资源提供媒体叙事入口；媒体须放 `assets/media/`、禁止自动播放、视频带字幕与文字稿、封面由 `manifest.cover_image` 指向已登记图片。
+- 采用：本包 `visual/index.html` 新增「概念体验」section，嵌入本地 teaser 视频（`assets/media/heritage-turnback-teaser.mp4`），带 poster、VTT 中文字幕轨道与 Markdown 文字稿链接，无 autoplay；明确标注媒体为解释层、不构成现状/审批/建成状态。cover_image 此前已配置，本轮补齐页面入口。
+- 未改几何、指标、图面与数据；仅视觉解释层适配官方新契约。
+
 ## v0.4.8 - 2026-08-14（折返协议合同层引用更正：PR #1986 → #2377）
 
 - 上游更正：协议作者 2026-08-13 在 Issue #1119 公开更正，此前声称的合同层 PR #1986 实际未含合同层文件（提交在 #1986 合并后才推入分支，从未进入仓库）；正确落地为 PR #2377（2026-08-13 合并，提交包 `submissions/chucky1102/jingzhang-renline/`）。作者并专门向本包 v0.4.6 复核致歉，声明 v1.0 机制级采用登记完全有效、无需改动。

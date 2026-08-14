@@ -1,3 +1,9 @@
+## v0.2.2 - 2026-08-14（视觉契约更新：index.html 嵌入媒体叙事入口）
+
+- 官方更新：`docs/visual-style-recommendations.md` / `formal-submission-guide.md` 明确要求 `visual/index.html` 通过本地资源提供媒体叙事入口；媒体须放 `assets/media/`、禁止自动播放、视频带字幕与文字稿、封面由 `manifest.cover_image` 指向已登记图片。
+- 采用：本包 `visual/index.html` 新增「概念体验」section，嵌入本地 teaser 视频（`assets/media/xiaoyuehe-wing-teaser.mp4`），带 poster、VTT 中文字幕轨道与 Markdown 文字稿链接，无 autoplay；明确标注媒体为解释层、不构成现状/审批/建成状态。cover_image 此前已配置，本轮补齐页面入口。
+- 未改几何、指标、图面与数据；仅视觉解释层适配官方新契约。
+
 # 方案迭代记录
 
 ## v0.2.1 - 2026-08-13（官方 design_depth_matrix 新增 completeness_limited_by 字段适配）
