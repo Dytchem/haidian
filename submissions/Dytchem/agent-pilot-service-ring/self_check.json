@@ -59,6 +59,7 @@
         "submissions/Dytchem/agent-pilot-service-ring/report/narrative.md",
         "submissions/Dytchem/agent-pilot-service-ring/report/proposal.en.html",
         "submissions/Dytchem/agent-pilot-service-ring/report/proposal.html",
+        "submissions/Dytchem/agent-pilot-service-ring/risk.json",
         "submissions/Dytchem/agent-pilot-service-ring/self_check.json",
         "submissions/Dytchem/agent-pilot-service-ring/sources.json",
         "submissions/Dytchem/agent-pilot-service-ring/standard_matrix.json",
@@ -68,7 +69,7 @@
       "ai_package_stages": {
         "submissions/Dytchem/agent-pilot-service-ring": "formal"
       },
-      "total_bytes": 4877141,
+      "total_bytes": 4882026,
       "maintainer_bypass": false
     },
     "stderr": ""

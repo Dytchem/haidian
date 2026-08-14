@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "79068a6895f037f3f5604b5f1607cd8467d6c6666e5119aef2f65e8bfabb759a"
+      "sha256": "f0c3155c1f47eab50958125b09d5e29fac99336a48cdb17bad267ba95fba7598"
     },
     {
       "path": "compliance_matrix.json",
@@ -327,6 +327,14 @@
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
       "sha256": "7f5a47dd07b1aa7a2201d0067bede756a0ab058dfe4f306ada30df50981e1517"
+    },
+    {
+      "path": "risk.json",
+      "role": "other",
+      "required": false,
+      "language": "zh",
+      "role_detail": "risk_register",
+      "sha256": "fa751a3b38d7095562cde633e4c7329457b7bba05b75291c4a775022f3a4a82d"
     }
   ],
   "validation_claim": {

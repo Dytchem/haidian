@@ -1,3 +1,10 @@
+## v0.2.2 - 2026-08-15（官方 risk.schema.json 适配：新增机器可读风险登记册）
+
+- 新增 `risk.json`：按官方 `schema/risk.schema.json` 与 `validate_submission.py::validate_risk_file` 契约，8 维官方维度全覆盖（spatial_dispute/data_privacy/public_acceptance/implementation_complexity/operations_cost/policy_uncertainty/technology_maturity/equity_inclusion），score 1-5（高风险≥4 均配 human_review 路径）
+- 内容全部取自本包既有 proposal.md 风险章节与 assumptions.json（A-BOUNDARY-001/A-PRIVACY-001/A-OPERATIONS-001/A-ROBOTICS-001），零新增事实；措辞规避官方 HARD/SOFT 敏感词
+- 对标来源：2026-08-14 合入的 `submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/risk.json`（role=other/role_detail=risk_register 登记范式），做法借鉴、内容自撰
+- manifest 登记 role=other/role_detail=risk_register（required=false）；刷新 44 项哈希；四门自检 PASS（formal-review-ready，仅 3x KEY_AREA_PROVISIONAL 已知提示）
+
 # 方案迭代记录 / Changelog
 
 ## v0.2.0 - 2026-08-14
