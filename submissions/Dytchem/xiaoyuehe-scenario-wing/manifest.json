@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "b4427ebf95f8115875bb850566f449ddb7f19517ee4b148fc009e3291e6f9066"
+      "sha256": "7575d28da633a39bb47e307e84c6d774c69f4c6c3f8fe370380ce59e89b85779"
     },
     {
       "path": "compliance_matrix.json",

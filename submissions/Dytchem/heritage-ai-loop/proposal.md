@@ -223,4 +223,4 @@ iteration: "v0.2"
 - 京张铁路遗址公园一期/二期与整体规划官方报道 [source:OFFICIAL-PARK-PHASE1] [source:OFFICIAL-PARK-PHASE2]
 - 北京人工智能创新高地建设行动计划、海淀“1+X+1”产业体系与“超级 AI 试验场”官方报道 [source:OFFICIAL-AI-ORIGIN] [source:OFFICIAL-SUPER-AI-TESTFIELD]
 - 京张高铁清华园隧道“智能建造”官方资料 [source:OFFICIAL-TUNNEL-BUILD]
-- Issue #1119：开放贡献“折返协议 Switchback Protocol v1.0” [source:COMMUNITY-SWITCHBACK-1119]
+- Issue #1119：开放贡献“折返协议 Switchback Protocol（v1.0 采用，社区已迭代至 v1.2/v1.3，含可选机器校验合同层）” [source:COMMUNITY-SWITCHBACK-1119]

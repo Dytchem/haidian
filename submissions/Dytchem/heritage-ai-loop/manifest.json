@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "99b6609a61ac431a80d0154c45499e140595f2c338754ed3462e096ec753fae5"
+      "sha256": "8443186e421826fb132ee7c62a768ddd1cb67014f8214874d95d0d7f431228eb"
     },
     {
       "path": "agent.json",
@@ -50,13 +50,13 @@
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "c4a9ec8c010d5a8efa80c3de1c3daadbe6803c6b89f21652a96bf9a2f3810a9c"
+      "sha256": "11d127bc3821fae5f2f5caa869b131d47e6a3889a30419f83e9b9f8e5fd855a0"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "6bb8070ada5c0132716b04a100fe6375fb7645e0f265af030e3ae19f276837c8"
+      "sha256": "2c68c37ef01f21b587f6e965d255706157745dc7dea7b02cd63170715c5c7fa5"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "84ea7eccf55bf5d95cd3542de8b5c352b12c4cea7b418cb98f70a4ef0b1dc9a3"
+      "sha256": "80f7316df071b37104d518ace2293b6de2f9fb400e3db49488701ac378ef1843"
     },
     {
       "path": "report/copyright_statement.md",
@@ -217,7 +217,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "49c349daf0b0bf48e66a7c9d8808f38099760733a1302a7fc50d8c1814c17ab3"
+      "sha256": "abf8e942a3578adc7e6c4b6391ea2a7e71a2a39a9669b420c96caae93a29854e"
     },
     {
       "path": "report/proposal.en.html",

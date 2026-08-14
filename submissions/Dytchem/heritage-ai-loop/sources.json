@@ -258,7 +258,7 @@
     },
     {
       "id": "COMMUNITY-SWITCHBACK-1119",
-      "title": "开放贡献：折返协议 Switchback Protocol v1.0",
+      "title": "开放贡献：折返协议 Switchback Protocol（v1.0 采用登记；社区已迭代至 v1.2/v1.3，含可选机器校验合同层 schema 0.2.0，PR #2377）",
       "publisher": "chucky1102 / RENLINE",
       "source_type": "community_public_issue",
       "usable_for_formal": "background_only",
@@ -268,7 +268,8 @@
       "prohibited_uses": [
         "官方标准、专业安全评估或无署名复制"
       ],
-      "accessed_date": "2026-08-10",
+      "accessed_date": "2026-08-14",
+      "notes": "2026-08-14 更正：作者 2026-08-13 公开更正，此前声称的合同层 PR #1986 实际未含合同层文件（从未进入仓库）；正确落地为 PR #2377（2026-08-13 合并）。本包已核验合同层文件（switchback-protocol.schema.json schema 0.2.0、R1-R4 fixtures、run-switchback-validation.js）确实存在于 upstream main（submissions/chucky1102/jingzhang-renline/visual/assets/）。作者声明合同层为可选增强、非采用门槛，v1.0 机制级采用无需改动；本包维持 v1.0 机制级采用，不引入机器卡。",
       "license_summary": "公开、清权或仓库登记资料；仅按上述用途使用。",
       "limitations": "本方案不得把概念建议写成官方批准或已实施事实。",
       "url": "https://github.com/open-city-ai/haidian/issues/1119"
