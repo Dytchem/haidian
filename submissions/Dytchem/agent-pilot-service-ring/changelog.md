@@ -1,3 +1,9 @@
+## v0.2.3 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
+
+- 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 一致；provisional 几何须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。
+- 适配：`metrics.json` 三项核心指标均补 `calculation_metadata`（method_source=PACKAGE-SPATIAL-RECALCULATION-METHOD、projection=EPSG:4548、verified_on、rounding、responsible_role、recalculation_trigger）；数值/状态/公式未变。visual/index.html 对应 data-value 已核对一致。
+- 未改几何、指标数值、图面与数据；校验门全 PASS。
+
 ## v0.2.2 - 2026-08-15（官方 risk.schema.json 适配：新增机器可读风险登记册）
 
 - 新增 `risk.json`：按官方 `schema/risk.schema.json` 与 `validate_submission.py::validate_risk_file` 契约，8 维官方维度全覆盖（spatial_dispute/data_privacy/public_acceptance/implementation_complexity/operations_cost/policy_uncertainty/technology_maturity/equity_inclusion），score 1-5（高风险≥4 均配 human_review 路径）

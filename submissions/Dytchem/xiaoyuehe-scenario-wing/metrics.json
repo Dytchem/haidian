@@ -14,7 +14,15 @@
    ],
    "formula": "polygon_area(geometry/site_boundary.geojson, EPSG:4548)",
    "confidence": "high",
-   "assumptions": []
+   "assumptions": [],
+   "calculation_metadata": {
+    "method_source": "PACKAGE-SPATIAL-RECALCULATION-METHOD",
+    "projection": "EPSG:4548",
+    "verified_on": "2026-08-16",
+    "rounding": "0.001 sqm",
+    "responsible_role": "spatial-analysis professional",
+    "recalculation_trigger": "official SITE_BOUNDARY / green-space / public-space geometry release triggers full package recalculation (site boundary, land use, roads, green/public space, buildings, phasing, metrics, figures, HTML, manifest)."
+   }
   },
   "announced_overall_area_sqm": {
    "status": "known",
@@ -150,7 +158,15 @@
    ],
    "formula": "green_area/site_area",
    "confidence": "high",
-   "assumptions": []
+   "assumptions": [],
+   "calculation_metadata": {
+    "method_source": "PACKAGE-SPATIAL-RECALCULATION-METHOD",
+    "projection": "EPSG:4548",
+    "verified_on": "2026-08-16",
+    "rounding": "0.000001 ratio",
+    "responsible_role": "spatial-analysis professional",
+    "recalculation_trigger": "official SITE_BOUNDARY / green-space / public-space geometry release triggers full package recalculation (site boundary, land use, roads, green/public space, buildings, phasing, metrics, figures, HTML, manifest)."
+   }
   },
   "public_space_area_sqm": {
    "status": "known",
@@ -173,7 +189,15 @@
    ],
    "formula": "public_area/site_area",
    "confidence": "high",
-   "assumptions": []
+   "assumptions": [],
+   "calculation_metadata": {
+    "method_source": "PACKAGE-SPATIAL-RECALCULATION-METHOD",
+    "projection": "EPSG:4548",
+    "verified_on": "2026-08-16",
+    "rounding": "0.000001 ratio",
+    "responsible_role": "spatial-analysis professional",
+    "recalculation_trigger": "official SITE_BOUNDARY / green-space / public-space geometry release triggers full package recalculation (site boundary, land use, roads, green/public space, buildings, phasing, metrics, figures, HTML, manifest)."
+   }
   },
   "building_footprint_area_sqm": {
    "status": "known",

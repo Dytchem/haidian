@@ -1,4 +1,10 @@
 
+## v0.4.10 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
+
+- 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 逐位一致；provisional 几何可产生低置信度临时值，但须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。
+- 适配：`metrics.json` 三项核心指标均补 `calculation_metadata`（method_source=PACKAGE-SPATIAL-RECALCULATION-METHOD、projection=EPSG:4548、verified_on、rounding、responsible_role=spatial-analysis professional、recalculation_trigger 声明官方几何发布触发全面重算）；数值/状态/公式均未变，仅增加可审计元数据。visual/index.html 对应 data-value 已核对一致。
+- 未改几何、指标数值、图面与数据；校验门全 PASS（validate + self_check formal-review-ready）。
+
 ## v0.4.9 - 2026-08-14（视觉契约更新：index.html 嵌入媒体叙事入口）
 
 - 官方更新：`docs/visual-style-recommendations.md` / `formal-submission-guide.md` 明确要求 `visual/index.html` 通过本地资源提供媒体叙事入口；媒体须放 `assets/media/`、禁止自动播放、视频带字幕与文字稿、封面由 `manifest.cover_image` 指向已登记图片。

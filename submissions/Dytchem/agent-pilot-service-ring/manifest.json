@@ -38,7 +38,7 @@
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "2e7e9d76783ec3d4e49fa65660612535f8499114a4aa746e49e00cb786fddc70"
+      "sha256": "7020b3adfd859a8af40f932f6cf6bf0e1fc0cc554544140f60dc34128ef7e52a"
     },
     {
       "path": "assumptions.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "f0c3155c1f47eab50958125b09d5e29fac99336a48cdb17bad267ba95fba7598"
+      "sha256": "2a1523c68d96593491a71e9ea4f92c6d818da49083c24a56602f0d2462b95d1b"
     },
     {
       "path": "compliance_matrix.json",
