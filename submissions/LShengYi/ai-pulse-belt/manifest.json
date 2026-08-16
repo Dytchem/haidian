@@ -17,6 +17,11 @@
   "generated_at": "2026-08-12T02:38:05Z",
   "files": [
     {
+      "path": "manifest.json",
+      "role": "manifest",
+      "required": true
+    },
+    {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
@@ -28,14 +33,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/ecosystem-map.png",
-      "sha256": "e77a7a80e5dfa26b5158750044336c736d153c16c95cf4a3cb705a6904f2e2e5"
+      "sha256": "48b3ee700aa827c037ace68b7238d43de76a2c495baa5a84b00260a8adb210e2"
     },
     {
       "path": "assets/figures/ecosystem-map.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "5f0b1251effa985a4910dc26fc496b4878a2f3bfe91293a78f31f2690d8c4fc0"
+      "sha256": "e0b22d8b7e8f4909e7ae9f638bc5db03fb8bf4e7255d72d31603e1d318b043e3"
     },
     {
       "path": "assets/figures/key-areas.en.png",
@@ -43,14 +48,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/key-areas.png",
-      "sha256": "f2819e8f126b3d343ba1d8299988a9da0ae551bda9974d820012b3767825e740"
+      "sha256": "ba97d2d2ab4f0fed1990916327629912cf00f73923b71824f33977f8d8c82b65"
     },
     {
       "path": "assets/figures/key-areas.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "49693b9d1b04b906f10dbf47ddb11db4193e1a14534562a935cbd982a379c2f9"
+      "sha256": "69652c684d1b808c71d2196809822ee823f91adfc21784b1b8d0c66566ee9893"
     },
     {
       "path": "assets/figures/land-use-structure.en.png",
@@ -58,14 +63,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/land-use-structure.png",
-      "sha256": "787b9048b9e78f083518bc8ace6e97dc2da2be32ce105d22b8a324398797cc47"
+      "sha256": "a3ffc121e3cf1847ec06cc4f3281e2722ee1f9b9df87085b2e11665cdb7f22f4"
     },
     {
       "path": "assets/figures/land-use-structure.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "fe2cf17cbee8cd249225b8b42f289ae3b81290b75fa3ff382f5395485154d079"
+      "sha256": "50dc1a9109254337c0cc0a583f95085ac843b6ffab8cc2e94d7bd42c3c3b20ec"
     },
     {
       "path": "assets/figures/metrics-evidence.en.png",
@@ -73,14 +78,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/metrics-evidence.png",
-      "sha256": "6d626e1fbb499098cc426d582e8334803cbafd61c550a4c2369375926a08e0d4"
+      "sha256": "9286f5125a1dbc190a49ff2fff4321f432013e7c4f38a1ad45b0a433e43ae04f"
     },
     {
       "path": "assets/figures/metrics-evidence.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "3b1696104a1cdfc7dd0e6c72c938ed66f013939e17ee7de1399981a61cc2bf6d"
+      "sha256": "a9cfbce4a7db5442ec163571a8885f3ae6a5efd8ed002101d2d10d3b3f15ad8b"
     },
     {
       "path": "assets/figures/mobility-bluegreen.en.png",
@@ -88,14 +93,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/mobility-bluegreen.png",
-      "sha256": "3b4ad529fca96df499398245adf8bf6ac0b9cdf1f948e388cbb2f154be51f8c1"
+      "sha256": "bf1d8c6f7dc61e14504a66beaffa6e67636df2ff334dcd46a1ff37a96c34df2c"
     },
     {
       "path": "assets/figures/mobility-bluegreen.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "89b7c4f5b2285a436ff978d6ebfeb6fcb452208336e97370fa5daf86f12b0bd8"
+      "sha256": "9d7a9943461aeb6446e5940ea35ad8a961580261bbe73b84a415639318607162"
     },
     {
       "path": "assets/figures/site-overview.en.png",
@@ -103,14 +108,14 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
-      "sha256": "3a0f6d6b164bb60694fa07933ea5747767efc4a34716f8ed0ce3ba67bd7ee4bb"
+      "sha256": "2131602c18edd2736844f04a72a23b17644dad4aee646fefe16a6e656a69bf64"
     },
     {
       "path": "assets/figures/site-overview.png",
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "a5b0238224736727c965adf4efd5e1cf079a10933c4eabccc13a4572e4968c2c"
+      "sha256": "07e3081341534942dfb41e424951db0c4227d9fa0899a880d46df75458bab077"
     },
     {
       "path": "assets/media/cover.webp",
@@ -133,7 +138,7 @@
     {
       "path": "changelog.md",
       "role": "changelog",
-      "sha256": "a5ce891b9e261ab3b95e05909e9a61b5dbebfccf65b52cbd13ab0099e30872cb",
+      "sha256": "1e0e5580d46f6411344cea986b825f23408d3bd7998479927224a9035b538c31",
       "required": false
     },
     {
@@ -146,7 +151,7 @@
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "2bcdd64ea77107cf947b0b7af012bb221ae8e2be0b161cbc304ba9cb90120d4a"
+      "sha256": "c04cdf0dee44a690d23a00245a26ef457c7c415272984b21fdf5c70c93bd7aca"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -154,14 +159,14 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "4cdb27878ceca31313a0aa4dbae5c02affc0009ffef38b9490829b5d135c783e"
+      "sha256": "237a86a1ce43dcca699b5561bccc01755f83e93c1127fc09d21da7d610ba752c"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "bcdf74abdc6f5b2f5d476c0d9fe688f1aa99b2eae90c1271d37d74e952595c57"
+      "sha256": "c9b45a91d5a684106ed378230e9cb345cb7da2f75b36e5793dd1ed9a89e90c31"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -169,73 +174,68 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "30f7bf579703000a30b6b552582ec71c792245895343785e6d816d6e4a9db6da"
+      "sha256": "9449ac28d98b69b4835b644b59ac31fc2a679985cb37f8d0ff8841e0cc67eb12"
     },
     {
       "path": "drawings/a3-booklet.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "e51ec8e8cd965f4efa6533d0cf86e25f5c63152787826764e953a4739abb1739"
+      "sha256": "87bae222379a941b752218e6c12e4d1e7d0f1c04730291e3726aa71719ff90df"
     },
     {
       "path": "geometry/buildings.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "2f24450ff6ee127df88b58704ee56674fb513839480a85c5fbbdd7279b4c7b65"
+      "sha256": "bc74003b585a3ecc36fd5eb323f0b05818caa8173869bc99ec987cc5b59d088e"
     },
     {
       "path": "geometry/constraints.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "5be5a624e5b41a9b42ed1ed1fc53db9054dbacd2d77ba308b86d1f905a7ab882"
+      "sha256": "c485854e550caa2d3f90f41042b7faa888962c6bf2a8ce504e6e589bd09d14f8"
     },
     {
       "path": "geometry/green_space.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "517a91d03a4fd94476f003b91af0261a82bdc462a2ce12c876705f8853b65faf"
+      "sha256": "057995d4703eecab4a124628bbfdd2fab9c710e7ee916dc96772caa664164ef5"
     },
     {
       "path": "geometry/key_areas.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "08bb86fd5c88bc28db4e24a03ac39fd74c4ed40058230a4e9c3ac07c05b1a80e"
+      "sha256": "a21dc231f76f87ffd6040a9a50405a7860a3a01c92bbdbcf5e4da6ce667a148c"
     },
     {
       "path": "geometry/land_use.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "5f2be3f066651c89d107012e92cc0b1259206898b00ee38852b0595a83742bb9"
+      "sha256": "9a328955c0b679440026ce46f426a0c1046d9b6d8684987557f3963c14dda53a"
     },
     {
       "path": "geometry/phasing.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "ab18e96d604c7cf68e41d7bb5be3f763b4e89e91e2b2902a73a8233b3430f5d5"
+      "sha256": "ed20c842c197cd00d23f678053201c8e6619032db2894a7c0c8b23425200a4ee"
     },
     {
       "path": "geometry/public_space.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "7874a3f44575db4028edb815dc18bbb5512b556a8c44cc737ee43c1ff1f90384"
+      "sha256": "895fc0e56f24be27ae1d01910ab23f95ebda5c088d30c6d4ca2439dc0337a250"
     },
     {
       "path": "geometry/roads.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "24ce484a08b041ca9d72b72d307efb0953f20b3fb6990daf39c86cc1af1e5ba2"
+      "sha256": "92ab207fa83fdbc20c4badb9b22b9d49ee5f30eadb8a6197c1e7b72cdc580309"
     },
     {
       "path": "geometry/site_boundary.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "f5c9de25885764727d24627bc394df06f2134d9fd0ea128046d11670885fe04e"
-    },
-    {
-      "path": "manifest.json",
-      "role": "manifest",
-      "required": true
+      "sha256": "ad9c2684c08f6c77d362935fbc650c04634101e91d3a9a4d2b319d3eb5229b1d"
     },
     {
       "path": "metrics.json",
@@ -249,14 +249,14 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "8cc03a24a1437a2cd637d989ce538d131d122e8b41a68d8b49d488f868a04686"
+      "sha256": "495b6198090104d3ff663c3d47b7066ba20f60fcfcc018b1ef2a217350f6b3bd"
     },
     {
       "path": "proposal.md",
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "f685f03897e2301e3858381e444e9596bec5180c042c4c661590814c5ebc5b73"
+      "sha256": "911a6bea223ff7ac516978036a83ddf128d226bbd8c3a9e5f65ea446eaa9575d"
     },
     {
       "path": "report/copyright_statement.md",
@@ -276,14 +276,14 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "caa2f973dd137b9ff7c0a043e2415f2675fd319e9b7f6b325ca691d991606580"
+      "sha256": "2356c6d96ecde662d86e85a5efe8863f368c531ad6f28bbb8c663b380831abf5"
     },
     {
       "path": "report/proposal.html",
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "1b06d82a7c5f7f5a1b640cb5d329886826acf786bf2e1a0e44adec2ef22185ff"
+      "sha256": "52b64d011ecb62038e95091f9bb9ff30739e326f4f785efcde070665b9fa458d"
     },
     {
       "path": "risk.json",
@@ -295,19 +295,19 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "46de02c57bd988f97e5c27140ff09ef9b940546f16e7722a755eede61dcf113c"
+      "sha256": "107e8ba6aa1e34079b290a4fb1dd0b89f02224eaa45b299bc971a05570c063ed"
     },
     {
       "path": "simulation.json",
       "role": "evidence_data",
-      "sha256": "6769f805402357dc52b4743af0b4c6d5d0d4b4e92571ec81e85bcb6b8efec559",
+      "sha256": "cf1e67bf53e86108c8f687cee0db39dffc85363dbab3f3b5d727ea0d0f315637",
       "required": false
     },
     {
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "96a4bd055c20fb89860b62b6aff50b31f7bb21cfe580baf9d55c36e2be2c7d17"
+      "sha256": "b95113c711b9a64d100b8fb248797cbdee5700454bffeb42b342d5f13e03ef88"
     },
     {
       "path": "spatial.json",
@@ -319,7 +319,7 @@
       "path": "standard_matrix.json",
       "role": "standard_matrix",
       "required": true,
-      "sha256": "ea5d1f66462b38c4707a63f02e61ab6079c2766a6a4d2222a160d89972badfec"
+      "sha256": "a36445531089b417efe89f9045f6c47f384ef1925a277fb145b130d7001a3a72"
     },
     {
       "path": "visual/assets/dividend-contracts.json",
@@ -373,7 +373,7 @@
       "path": "visual/assets/track_scan.json",
       "role": "evidence_data",
       "required": false,
-      "sha256": "d07439f5e5e953207936527a1f4df7fb163118b80aecfba12f69302ae6587bc0"
+      "sha256": "bc4d0b7896e229becbb22d814b9fb9829f1be61d562c354ffd86db3279980fa5"
     },
     {
       "path": "visual/assets/verify-counts.js",
@@ -387,14 +387,14 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "d72fd031968cee13e66b4e5b358255d437d289836da82687fab0e2230f79c29a"
+      "sha256": "a9ad76946e2ad82baa14fabb5524d90acc713b873b81d440d972ed80890aeac1"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "8431475994b196cbbea793a8149205d9a1d6ad1e9d0774fbb4d5f304a531fcdc"
+      "sha256": "68dad69243c138ac7bc53e1a87d217bc5ae9b663d04b9203aedf04c361f4e2a2"
     },
     {
       "path": "visual/assets/psab-spec.json",
@@ -441,7 +441,7 @@
       "path": "assets/media/pulse-belt-tour.mp4",
       "role": "video",
       "required": true,
-      "sha256": "15522ace700209bb420c3c81ee3036f963d9ba0c9420816e5829def87ddded0d",
+      "sha256": "a7f68fa5e41f5d23fe19d99418feb4cfbac2fbd401c32a2207bc8b23fbda472f",
       "title_zh": "智脉一带方案短片（2 分 52 秒）",
       "title_en": "AI Pulse Belt proposal film (2:52)",
       "description_zh": "六张方案图配解说逐段放映，含 PSAB 准入协议与三条自否缺口。",

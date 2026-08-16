@@ -209,6 +209,33 @@ code {
 <h3>城市风貌与适老化设计</h3>
 <p>城市风貌层面，方案建议沿线公共空间、服务设施、标识系统统一遵循适老化设计原则：大字号、高对比、图标化、双语音+方言、触觉导引、充足休憩与遮荫。视觉系统与Logo方向保持一致，强调&quot;温暖、可达、可信赖&quot;而非冷峻科技感 <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="BARRIER-FREE-ENVIRONMENT-LAW" title="标准：BARRIER-FREE-ENVIRONMENT-LAW">标准</sup>。这一适老化风貌是京张银龄服务带区别于一般AI创新带的视觉标志。</p>
 <h2>更新项目清单、实施政策与分期计划</h2>
+<h3>核心机制：银龄接力（Silver Relay，本方案原创）</h3>
+<p>AI 适老服务的通病是&quot;机器处理老人、人际连接消失&quot;——老人被变成被动接收者。本方案提出原创的<strong>银龄接力机制</strong>：每个 AI 适老服务点在服务边界必须把接力棒交给具名人工，老人始终是主动方 [E:SILVER-RELAY-MECHANISM] <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="BARRIER-FREE-ENVIRONMENT-LAW" title="标准：BARRIER-FREE-ENVIRONMENT-LAW">标准</sup>。</p>
+<p><strong>五条接力规则：</strong></p>
+<ul>
+<li><strong>R1 人工交接</strong>：AI 处理到边界必须交棒给具名人工（志愿者/家属/社区工作者）——就医导航结束即转导诊陪同，办事清单结束即转窗口人工核对。</li>
+<li><strong>R2 签收确认</strong>：交接有签收——老人或其代理确认收到服务，未确认即视为服务未完成。</li>
+<li><strong>R3 回访闭环</strong>：服务后 24-72 小时内必须回访，确认服务真正完成而非&quot;已答复&quot;。</li>
+<li><strong>R4 无AI等价</strong>：老人可全程走人工通道，不受任何 AI 环节影响——AI 是加法不是前提。</li>
+<li><strong>R5 代际通道</strong>：每个服务点配置代际志愿者通道（青年帮扶机制），让数字帮扶成为代际连接而非技术负担。</li>
+</ul>
+<p><strong>10 个适老场景的接力合同</strong>（完整见 <code>visual/assets/silver-relay-contracts.json</code>）：</p>
+<div class="proposal-table"><table><thead><tr><th>场景</th><th>AI 做什么</th><th>接棒人（R1）</th><th>回访（R3）</th><th>无AI路径（R4）</th></tr></thead><tbody><tr><td>银龄就医导航</td><td>挂号/科室/取药导航</td><td>健康服务台志愿者/导诊</td><td>24小时回访确认就诊</td><td>社区健康热线全程人工</td></tr><tr><td>银龄办事导航</td><td>社保/医保/民政材料清单</td><td>街道办窗口值班员</td><td>48小时回访确认受理</td><td>直接到窗口全程人工</td></tr><tr><td>银龄代取代办</td><td>重物/药品/证件下单</td><td>社区志愿者/代取专员</td><td>24小时回访确认送达</td><td>志愿者上门全程人工</td></tr><tr><td>银龄无障碍出行</td><td>无障碍路线导航</td><td>无障碍专员/志愿者陪同</td><td>24小时回访确认安全到达</td><td>电话预约陪同</td></tr><tr><td>银龄数字帮扶</td><td>手机使用教程</td><td>代际志愿者（青年学生）</td><td>72小时回访确认学会</td><td>社区数字帮扶站人工教学</td></tr></tbody></table></div>
+<p><strong>规则闭合验证。</strong> <code>run_silver_relay.js</code> 对 10 场景 × 6 条规则分支（完整/缺接棒人/无同意/无签收/缺回访/缺无AI路径）共 60 个合成案例全部正确分类（50 阻断/10 接力），证明接力规则逻辑闭合——但仅证明分类正确，不构成现场适老服务、合规或授权证据，现场绩效仍为 null、状态 <code>not_authorized_not_run</code> <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/relay-tabletop-evidence.json#blocked" title="空间数据：visual/assets/relay-tabletop-evidence.json#blocked">空间数据</sup>。</p>
+<p><strong>与&quot;老人是主动方&quot;的关系。</strong> 银龄接力的核心不是让 AI 更懂老人，而是<strong>让每个 AI 服务都必须把接力棒还给一个具名的人</strong>。签收、回访、无AI等价三条规则共同保证：AI 可以帮忙，但永远不会&quot;替老人决定&quot;——老人始终是服务的主动方，机器始终是助手 <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="ELDERLY-SMART-TECH-PLAN-2020-45" title="标准：ELDERLY-SMART-TECH-PLAN-2020-45">标准</sup>。</p>
+<h3>闭塞确认：铁路调度方法论内化（本方案原创，v4）</h3>
+<p>银龄接力解决了&quot;AI 必须交棒给人&quot;，但还没回答&quot;交接的瞬间谁负责&quot;。本方案从铁路调度移植<strong>闭塞确认</strong>方法论：同一区间同一时刻只有一列车——适老服务同理，<strong>同一服务同一时刻只有一个责任主体（AI 或人工）</strong> [E:SILVER-BLOCK-CONFIRMATION]。</p>
+<p><strong>闭塞确认规则：</strong></p>
+<ul>
+<li><strong>AI 块必须先释放，人工块才占用</strong>——AI 完成导航后必须&quot;释放&quot;（明确告知老人服务已转人工），人工接棒才算&quot;占用&quot;（明确受理）。无间隙（老人不会没人管）、无重叠（不会两个主体同时&quot;处理&quot;老人）。</li>
+<li><strong>交接有确认</strong>——老人或其代理确认&quot;我已交给人工了&quot;，交接才算完成。没有确认的交接，AI 块不得释放。</li>
+<li><strong>回访闭环保留</strong>——24-72 小时回访确认服务真正完成，是闭塞链的最后一环。</li>
+</ul>
+<p><strong>透镜：老人的一天。</strong> 服务链按老人从起床到入睡的完整生活设计，而非按服务点清单设计：晨间用药提醒 → 上午就医（闭塞：AI 导航→导诊陪同）→ 午间助餐（AI 推荐→人工确认忌口）→ 下午办事/数字帮扶（AI 清单→窗口/志愿者教学）→ 晚间安全（AI 导航→值班确认安全抵达）→ 睡前回访确认。每个环节都有且只有一个责任主体 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/block-confirmation-table.json#lens" title="空间数据：visual/assets/block-confirmation-table.json#lens">空间数据</sup>。</p>
+<p><strong>无AI基线（负空间）。</strong> 无任何 AI 服务时，老人的一天仍能通过社区志愿者、家庭与传统文化服务完整度过。AI 是可关闭的叠加层；闭塞确认确保其关闭时<strong>无间隙</strong>——老人永远不会因为&quot;AI 关了&quot;而没人管 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/block-confirmation-table.json#negative-baseline" title="空间数据：visual/assets/block-confirmation-table.json#negative-baseline">空间数据</sup>。</p>
+<p><strong>10 个场景的闭塞表</strong>（完整见 <code>visual/assets/block-confirmation-table.json</code>）：</p>
+<div class="proposal-table"><table><thead><tr><th>场景</th><th>AI 块</th><th>人工块</th><th>闭塞确认</th></tr></thead><tbody><tr><td>银龄就医导航</td><td>AI 导航（释放）</td><td>导诊陪同（占用）</td><td>AI块释放→人工块占用</td></tr><tr><td>银龄办事导航</td><td>AI 材料清单（释放）</td><td>窗口人工核对（占用）</td><td>AI块释放→窗口块占用</td></tr><tr><td>银龄数字帮扶</td><td>AI 教程（释放）</td><td>代际志愿者教学（占用）</td><td>AI块释放→志愿者块占用</td></tr><tr><td>银龄夜间安全</td><td>AI 导航（释放）</td><td>值班确认安全抵达（占用）</td><td>AI块释放→值班块占用</td></tr></tbody></table></div>
+<p>闭塞确认与银龄接力的关系：接力是&quot;交棒&quot;的动作，闭塞是&quot;交棒瞬间的责任规则&quot;——接力保证有人接，闭塞保证交接无间隙无重叠。两者共同保证&quot;老人始终是主动方，且永远有人负责&quot; <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="BARRIER-FREE-ENVIRONMENT-LAW" title="标准：BARRIER-FREE-ENVIRONMENT-LAW">标准</sup>。</p>
 <h3>概念性更新项目清单</h3>
 <p>方案建议以下概念性更新项目（均为概念建议，须在控规、权属、医疗合规和数据许可确认后由专业团队深化）：无障碍主廊道贯通工程、社区适老服务中心建设、AI导诊驿站网络部署、政务办事适老服务厅改造、无障碍换乘厅建设、适老AI技术中试楼建设、银龄健康驿站网络部署、代际记忆广场与记忆墙建设。</p>
 <h3>实施政策机制</h3>

@@ -1,290 +1,304 @@
 ---
-title: "JingZhang NewTrack: Concept Urban Design for the Centennial Jing-Zhang AI Innovation Belt"
+title: "JingZhang NewTrack: Conceptual Urban Design for the Century-Old JingZhang AI Innovation Belt"
 author_github: "gr-87"
 language: "en"
 proposal_format_version: "2"
 bilingual_contract_version: "1"
+translation_file: "proposal.md"
 translation_of: "proposal.md"
 license: "COMMUNITY-DISPLAY-ONLY"
-summary: "Under 'Three Tracks, One Pulse', the design proposes a 'One Belt, Three Cores, Two Wings, Seven Axes' structure and uses Switchback Fallback to organize the heritage, transit, and data tracks into a reversible public service chain — AI, like a Jing-Zhang switchback locomotive, returns to the human track on any obstacle; ordinary service, human stop, appeal, exit-restore are never absent."
+summary: "Under the master concept of \"Three Tracks, One Pulse,\" the proposal sets out a structure of One Belt, Three Cores, Two Wings, Seven Axes; the Switchback Fallback organizes the heritage track, the rail track, and the data track into a public-service contract that can be halted, appealed, and exited at any time—three switchback pilot segments are positioned as re-computable layers, with quantified concept ranges and the minimum-pilot state openly verifiable."
 tracks: ["jingzhang-heritage-narrative", "ai-origin-community", "enterprise-services-ecosystem"]
 scenarios: ["ai-traffic-walkability", "ai-cultural-guide", "ai-health-service-navigation", "enterprise-service-copilot", "public-safety-operations-review", "robot-delivery-low-speed"]
-iteration: "v0.3"
+iteration: "v0.5"
 ---
 
-# JingZhang NewTrack: Concept Urban Design for the Centennial Jing-Zhang AI Innovation Belt
+# JingZhang NewTrack: Conceptual Urban Design for the Century-Old JingZhang AI Innovation Belt
 
 ## 0. Review First Screen
 
-**Judgment**: JingZhang NewTrack organizes the heritage, transit, and data tracks into one reversible public service chain; AI, like a Jing-Zhang switchback locomotive, returns to the human track on any obstacle — ordinary service, human stop, appeal, exit-restore are never absent.
+**One-sentence judgment**: JingZhang NewTrack organizes the "heritage track, rail track, and data track" into a reversible public-service contract; when AI meets an obstacle, it switchbacks to the human-operated track like a locomotive on the switchback ("herringbone" 人字形) line, and ordinary service, halting, appeal, and exit are never absent.
 
-**Status**: `Concept · Not deployed · Not authorized · Not operating · Provisional boundary`
+**Status labels**: `Concept proposal · Not deployed · Not authorized · Not running · Provisional boundary`
 
-**Evidence ceiling**:
+**Evidence ceiling table**:
 
-| Evidence | Supports | Cannot prove |
+| Evidence source | What it supports | What it cannot prove |
 | --- | --- | --- |
-| Announcement & taskbook [source:OFFICIAL-ANNOUNCEMENT] [source:AGENT-TASKBOOK] | Scope, areas | Redlines, approvals, commitments |
-| Provisional GeoJSON [source:BOUNDARY-SOURCE] [source:KEY-AREA-SOURCE] | Concept structure, closure | Official boundaries, ownership |
-| metrics.json [metric:site_area_sqm] | Areas, ratios | Performance, operations, approval |
-| Cards & mechanism [depth:scenario_tiers] | Concept paths, stop rules | Deployment, operation, permits |
+| Announcement and task book [source:OFFICIAL-ANNOUNCEMENT] [source:AGENT-TASKBOOK] | Task scope, three-tier areas, six mandatory answers | Does not constitute an official red line or commitment |
+| Provisional layers and switchback pilot segments [source:BOUNDARY-SOURCE] [data:geometry/key_areas.geojson#PROV-KEY-001] | Concept structure, geometric closure, and mechanism placement | Does not express official boundary or tenure |
+| metrics.json [metric:site_area_sqm] | Re-computable area and counts | Does not express performance or approval |
+| Contract and scenario cards [depth:executable_mechanism] [depth:scenario_tiers] | Rehearsable service paths and halting rules | Does not prove deployment or approval |
 
-**Resident version**: A concept proposal, not statutory planning; who provides what, human entries, how to stop and exit.
+**Three-minute resident edition**: Conceptual proposal; does not replace formal planning; answers who provides what for whom, where the human access point is, and how to halt and exit.
 
-**Differentiation**: Switchback Fallback binds to the Jing-Zhang Railway's independent design heritage; "Three Tracks" is an evidence-organization method, not generic gate language.
+**Differentiation statement**: The Switchback Fallback is tied to the heritage of JingZhang's self-designed line; the NT-6 contract and the four-state state machine are re-runnable, and the three switchback pilot segments are sited in layers SW-001/002/003.
 
-## Design Basis and Source List
+## Design Basis and Materials Inventory
 
-Primary basis: the Qualification Prequalification Announcement of the Centennial Jing-Zhang AI Innovation Belt International Urban Design Solicitation by the Haidian Branch of the Beijing Municipal Commission of Planning and Natural Resources — three scope levels, three key areas [source:OFFICIAL-ANNOUNCEMENT] [source:SITE-PACKAGE]. Taskbook: six tasks, five functions, three-areas-two-wings [source:AGENT-TASKBOOK].
+This proposal takes the "Prequalification Announcement for the International Solicitation of Urban Design Schemes for the Century-Old JingZhang AI Innovation Belt" issued by the Haidian Branch of the Beijing Municipal Commission of Planning and Natural Resources as its primary basis, setting out the names and north-south order of the three tiers and the three key areas (Crowd-Wisdom Park 众智园, Origin Community 原点社区, Big Bell Temple 大钟寺) [source:OFFICIAL-ANNOUNCEMENT] [source:SITE-PACKAGE]. The open-source solicitation task book defines the six mandatory tasks, five major functions, and three areas with two wings [source:AGENT-TASKBOOK].
 
-Base map: provisional boundaries, EPSG:4548, `provisional_constraint` [source:BOUNDARY-SOURCE] [data:geometry/site_boundary.geojson#SITE-001]; key areas provisional [source:KEY-AREA-SOURCE] [data:geometry/key_areas.geojson#PROV-KEY-001]. All recommendations are concept proposals, not government conclusions [source:AGENT-TASKBOOK]. Organized at regulatory-plan urban-design depth; deepening awaits data and review [standard:MOHURD-CONTROL-DETAILED-PLANNING].
+The spatial base map is inferred from the announcement's four boundaries and re-computed via EPSG:4548, all marked `provisional_constraint` and `official_boundary=false` [source:BOUNDARY-SOURCE] [data:geometry/site_boundary.geojson#SITE-001]. The three key areas are provisional coarse ranges [source:KEY-AREA-SOURCE] [data:geometry/key_areas.geojson#PROV-KEY-001]. This proposal organizes its concept response at the "control-plan urban design depth"; formal deepening awaits data and special-subject review [standard:DATA-SRC-MOHURD-CONTROL-DETAILED-PLANNING]. Once the official polygon is published, everything must be re-computed in full [source:PROCESSED-FACT-PACK] [metric:site_area_sqm].
 
-![Evidence chain](assets/figures/site-overview.png)
+![Materials evidence chain and submission package relationship diagram](assets/figures/site-overview.png)
 
-After official polygons release, all layers, indicators, drawings regenerate as a whole [source:PROCESSED-FACT-PACK] [metric:site_area_sqm]. Source-ID alias: `DATA-SRC-PROVISIONAL-BOUNDARIES-20260605` = `BOUNDARY-SOURCE`/`KEY-AREA-SOURCE` (sources.json `alias_of`) [source:BOUNDARY-SOURCE].
+## Three-Tier Scope Working Framework
 
-## Three-Level Scope Framework
-
-Organized by the announcement's three scopes [source:OFFICIAL-ANNOUNCEMENT] [depth:three_level_scope_framework]:
-
-| Level | Question | Response | Data anchor |
+| Tier | Design question | Proposal answer | Data anchor |
 | --- | --- | --- | --- |
-| Coordinated (≈43.6 km²) | AI ecosystem and urban form | Five-link chain: research–open source–conversion–experience–communication | [metric:site_area_sqm], standard_matrix.json |
-| Overall (≈11.4 km²) | Industry, renewal, transport, character | "One Belt, Three Cores, Two Wings, Seven Axes"; layers | [data:geometry/land_use.geojson#LU-001], [data:geometry/roads.geojson#ROAD-001] |
-| Key area (≈368.4 ha) | Detailed design depth | Positioning, moves, AI scenarios, dependencies, Switchback Test Sections | [data:geometry/key_areas.geojson#PROV-KEY-001], [data:geometry/key_areas.geojson#PROV-KEY-002], [data:geometry/key_areas.geojson#PROV-KEY-003] |
+| Integrated research scope (≈43.6 km²) | How to organize the industry ecosystem and future urban form | Five-loop chain: university incubation—open-source collaboration—enterprise commercialization—public experience—international dissemination [source:AGENT-TASKBOOK] | [metric:site_area_sqm], standard_matrix.json |
+| Overall design scope (≈11.4 km²) | How to map space, renewal, and transport | "One Belt, Three Cores, Two Wings, Seven Axes" [depth:overall_spatial_structure] | [data:geometry/land_use.geojson#LU-001], [data:geometry/roads.geojson#ROAD-001] |
+| Key area scope (≈368.4 ha) | Detailed design of the three districts | Positioning, spatial moves, intensity ranges, and switchback pilot segments [depth:three_key_area_detailed_design] | [data:geometry/key_areas.geojson#PROV-KEY-001], [data:geometry/key_areas.geojson#PROV-KEY-001] |
 
-Not separate drawing sets: coordinated research sets judgment, overall design lands projects, key areas verify implementability. Provisional boundary ≈11.41 km²; recompute after official release [metric:site_area_sqm] [source:BOUNDARY-SOURCE].
+The three tiers are not a fragmented set of drawings: the integrated scope sets the industry judgment, the overall scope places the renewal projects, and the key areas test feasibility; the provisional boundary is ≈11.41 km², pending re-computation against the official boundary [metric:site_area_sqm] [source:BOUNDARY-SOURCE].
 
-![Three-level scope](assets/figures/land-use-structure.png)
+![Three-tier scope and spatial working framework diagram](assets/figures/land-use-structure.png)
 
-## Coordinated Research Area: Industry and Future City Research
+## Integrated Research Scope: Industry and Future City Research
 
-### Three Positioning Belts and Five Functions
+### Three-Belt Positioning and Five Major Functions
 
-Three belts — **Centennial Jing-Zhang Culture Belt**, **Urban AI Life Experience Belt**, **AI Integration & Innovation Belt** — match the taskbook's five functions; three identities of one space [source:AGENT-TASKBOOK] [depth:overall_spatial_structure].
+The integrated scope overlays three belts: the **Century-Old JingZhang Cultural Belt**, the **Urban AI Life Experience Belt**, and the **AI Convergence Innovation Belt**, corresponding to the task book's five major functions [source:AGENT-TASKBOOK]. The three belts are three identities of one space, threading three cores along a single main axis [depth:overall_spatial_structure].
 
 ### Naming System: Three Tracks, One Pulse
 
-Master name: **JingZhang NewTrack**. "Track" recalls the Jing-Zhang Railway, China's first independently designed trunk line; "new track" points to Rail Line 13 sharing the corridor [data:geometry/constraints.geojson#CON-002] and the AI "data track." Sub-names: Zhongzhiyuan=Zhongzhi Platform, Origin=Zero Point Station, Dazhongsi=Bell Station [source:AGENT-TASKBOOK] [depth:overall_spatial_structure].
+The main name is **"JingZhang NewTrack"** (京张·新轨). "Track" (轨) continues the memory of the first self-designed and self-built trunk railway; "NewTrack" points to the composite reuse of Metro Line 13 along the JingZhang corridor [data:geometry/constraints.geojson#CON-002], and also turns metaphorically toward the AI "data track." Sub-names: Crowd-Wisdom Park = Wisdom Platform 众智站台, Origin = Zero-Point Station 零点站, Big Bell Temple = Bell-Toll Station 钟鸣站; the logo embeds an "N"-shaped data pulse within three track lines, in gray-blue + tech blue + pulse green, claiming no trademark rights [source:AGENT-TASKBOOK].
 
-The Jing-Zhang Railway (1905-1909, Jeme Tien Yow chief engineer) and the Qinglongqiao switchback, where two locomotives reversed to climb; the Qinghuayuan Station site lies inside this belt [data:geometry/constraints.geojson#CON-005] — common public history, a naming and narrative anchor only, not an accredited conclusion [source:SITE-PACKAGE]. The switchback becomes the AI fallback prototype.
+### 5–8 Global AI Innovation Ecosystem Cases
 
-**Logo**: three rail lines with a data pulse center, reading "N"; gray-blue, tech blue, pulse green. Design proposal, no trademark claims [source:AGENT-TASKBOOK].
-
-### Five to Eight Global AI Innovation Ecosystem Cases
-
-| Case | Mechanism | Transferable | Not transferable |
+| Case | Key mechanism | Transferable lesson | Not directly transferable |
 | --- | --- | --- | --- |
-| Silicon Valley–Stanford | University–VC–startup | Origin incubation, stitching [data:geometry/buildings.geojson#BLDG-009] | Capital/ownership differ |
-| Pangyo, Korea | Government test bed | Open test field, governance hall | Policy cannot transfer |
-| One-North, Singapore | Mixed use, green, 24h | Green ratios, youth design [metric:green_ratio] | Climate/land model differ |
-| King's Cross, London | Railway brownfield | Railway memory activation | Financing needs study |
-| Amsterdam | Participation and governance | Feedback and human review | Digital-rights law differs |
-| Shibuya, Tokyo | Station integrated development | Station integration, four-quadrant links [data:geometry/roads.geojson#ROAD-004] | Railway-led model inapplicable |
-| Nanshan, Shenzhen | Park to district | Mixed research/services [metric:land_use_area_research_sqm] | Policy/market stage differ |
-| Kendall Square | Life-science density | Encounter-density of clusters | Density locally constrained |
+| Silicon Valley–Stanford Corridor | University incubation–VC–startups | Origin's near-campus incubation and slow-traffic stitching [data:geometry/buildings.geojson#BLDG-009] | Capital and property-rights structure differs |
+| Korea Pangyo Techno Valley | Government testbed + developer events | Crowd-Wisdom Park open test field | Policy and investment intensity differ |
+| Singapore one-north | Mixed use + green public space | Blue-green ratio and youth-friendliness [metric:green_ratio] | Climate and land model differ |
+| London King's Cross renewal | Stock railway land converted to innovation quarter | Heritage-belt railway memory activation | Property financing needs separate study |
+| Amsterdam Smart City | Civic participation and data-governance protocols | Public feedback and human review | Digital-rights framework differs |
+| Tokyo Shibuya station-city integration | Integrated station development and trend cohabitation | Big Bell Temple station four-quadrant connectivity [data:geometry/roads.geojson#ROAD-004] | Railway-enterprise-led approach not applicable |
 
-Public-information comparisons only [source:AGENT-TASKBOOK] [source:PROCESSED-FACT-PACK].
+The above serves only as a public-mechanism comparison and makes no claim about any enterprise, investment, or policy [source:AGENT-TASKBOOK] [source:PROCESSED-FACT-PACK].
 
-### Three-Areas-Two-Wings Synergy Loop
+### Three-Area, Two-Wing Synergy Loop
 
-"Research–conversion–agglomeration–service–scenario" loop: Zhongzhiyuan (north) full-stack innovation; Origin (central) conversion and open source; Dazhongsi (south) intelligent-native business [source:AGENT-TASKBOOK] [depth:overall_spatial_structure].
+The three areas and two wings form a "research—commercialization—agglomeration—service—scenario" loop: Crowd-Wisdom Park undertakes full-stack self-reliant innovation, Origin Community undertakes commercialization and the open-source ecosystem, and Big Bell Temple hosts new smart-native business forms [source:AGENT-TASKBOOK] [depth:overall_spatial_structure].
 
-### Regional Collaboration Interfaces
+### Regional Synergy Interfaces (Five Regions · Deliverables and Prerequisites)
 
-Five regions as candidate interfaces only; none indicates collaboration occurred, was authorized, or contracted [source:AGENT-TASKBOOK].
-
-| Region | Input | Jing-Zhang output | Preconditions / cannot prove |
+| Region | Candidate inputs | JingZhang outputs | Startup prerequisites and what cannot be proven |
 | --- | --- | --- | --- |
-| Beiwei Community | Service issues, non-AI baseline | Account-free services, accessibility checks | Site, jurisdiction, participation authorization |
-| Future Science City | Public research, testing needs | Reproducible tests, limit lists | Technical, data, IP, release responsibility |
-| Huairou Science City | Translatable science, facilities | Controlled validation, briefs | Facility, safety, confidentiality, permissions |
-| Beijing E-Town | Real problems, constraints | Evidence pack, cost categories, exit | Entity, site, safety, procurement |
-| Jing-Jin-Ji regions | Cross-region problems, standards | Bilingual failure cases, templates | Each region confirms rights/data |
+| Beiwei Community | Public-service problems, non-AI baseline | No-account service, accessibility checks, appeal templates [source:AGENT-TASKBOOK] | Requires site and participation authorization |
+| Future Science City | Research questions, testing methods, permission boundaries | Reproducible test tasks and restriction lists | Requires technical, data, and release confirmation |
+| Huairou Science City | Scientific questions, facility interfaces, safety boundaries | Controlled validation methods and migration summaries | Requires facility and permission confirmation |
+| Beijing E-Town | Application problems, production constraints, maintenance conditions | First-use commercialization evidence pack and exit method | Requires entity, site, and procurement confirmation |
+| Beijing-Tianjin-Hebei Region | Common problems, standards, and differences | Bilingual failure cases and test templates | Requires per-locality confirmation of responsibility and IP |
 
-## Overall Design Area: Urban Renewal and Regulatory-Plan-Level Urban Design
+## Overall Design Scope: Urban Renewal and Control-Plan-Depth Urban Design
 
-Organized at regulatory-plan urban-design depth; conclusions supported by submitted layers; deepening awaits data, ownership, review [standard:MOHURD-CONTROL-DETAILED-PLANNING] [depth:land_use_layout].
+The overall design scope organizes its concept response at the control plan's **urban design depth**, with core conclusions supported by the submitted layers; specialized deepening awaits data, tenure, and review [standard:DATA-SRC-MOHURD-CONTROL-DETAILED-PLANNING] [depth:land_use_layout].
 
-**"One Belt, Three Cores, Two Wings, Seven Axes"**:
-- **One Belt**: Jing-Zhang Heritage Park Intelligence-Track Vitality Belt, north-south slow-mobility spine, as a 1401 park-green band [data:geometry/green_space.geojson#GREEN-001], with AI nodes and landmarks [depth:blue_green_public_space].
-- **Three Cores**: the three key areas.
-- **Two Wings**: west Zhongguancun Technology Service Wing [data:geometry/land_use.geojson#LU-004]; east Xiaoyue River Scenario Empowerment Wing [data:geometry/land_use.geojson#LU-005].
-- **Seven Axes**: North 5th Ring auxiliary, Tsinghua East, Chengfu, Zhichun, Xueyuan roads, etc. [data:geometry/roads.geojson#ROAD-002] [data:geometry/roads.geojson#ROAD-003] [data:geometry/roads.geojson#ROAD-005].
+**Spatial structure "One Belt, Three Cores, Two Wings, Seven Axes"**:
+- **One Belt**: the JingZhang Heritage Park smart-rail vitality belt, expressed as a continuous 1401 parkland strip [data:geometry/green_space.geojson#GREEN-001] [depth:blue_green_public_space].
+- **Three Cores**: the three key areas, see the next chapter.
+- **Two Wings**: the Zhongguancun tech-service wing on the west [data:geometry/land_use.geojson#LU-004] and the Xiaoyue River scenario-enablement wing on the east [data:geometry/land_use.geojson#LU-005].
+- **Seven Axes**: seven functional axes including the North Fifth Ring side road, Qinghua East Road, Chengfu Road, Zhichun Road, and Xueyuan Road [data:geometry/roads.geojson#ROAD-002] [data:geometry/roads.geojson#ROAD-003] [data:geometry/roads.geojson#ROAD-005].
 
-**Land use** (seamless partition) [metric:site_area_sqm]: research ≈4.82, commercial ≈1.07, residential ≈1.85, education ≈0.35, road ≈0.60, green ≈2.48, culture ≈0.15, plaza ≈0.09 km², closing with the site [metric:land_use_area_research_sqm] [metric:land_use_area_commercial_sqm] [metric:land_use_area_residential_sqm].
+**Land-use structure** (seamlessly re-computed within the provisional boundary) [metric:site_area_sqm]: research 4.82, commercial 1.07, residential 1.85, education 0.35, road 0.60, green 2.48, culture 0.15, plaza 0.09 km², summing to closure [metric:land_use_area_research_sqm] [metric:land_use_area_commercial_sqm] [metric:land_use_area_residential_sqm].
 
-**Retain/renovate/demolish**: 21 representative footprints in three classes [data:geometry/buildings.geojson#BLDG-001] [depth:retain_renovate_demolish]. Principle: **no investigation, no demolition** [source:PROCESSED-FACT-PACK].
+**Renewal framework and retain/renovate/demolish logic**: the building layer expresses 21 representative base parcels in three categories—retain, renovate, and new-build [data:geometry/buildings.geojson#BLDG-001] [depth:retain_renovate_demolish]. Principle: **no survey, no demolition** [source:PROCESSED-FACT-PACK].
 
-**Intensity**: FAR, height, density, green ratio, setbacks, redlines pending until official conditions [metric:floor_area_ratio] [metric:building_height_m] [standard:MOHURD-CONTROL-DETAILED-PLANNING].
+**Development intensity**: FAR, height, density, green ratio, setback, and red-line remain unknown pending the official control plan [metric:floor_area_ratio] [metric:building_height_m]. Concept ranges (not approved): FAR 1.5–3.0, height 18–45 m, statutory green ratio ≥30%, setback tiered by the control plan, see `assumptions.json` A-CONTROLS-002 [depth:assumption_ranges].
 
-## Detailed Design of Key Areas
+## Key Area Detailed Design
 
-Each key area is organized at comprehensive-implementation-plan urban-design depth with seven elements — positioning, structure, renewal, slow mobility, public space, AI scenarios, risks — each binding one **Switchback Test Section** [depth:three_key_area_detailed_design].
+The three key areas organize their concept responses at the **urban design depth** of comprehensive implementation plans for planning, with seven elements per area, each bound to one switchback pilot segment [depth:three_key_area_detailed_design].
 
-### Zhongzhiyuan AI Acceleration Area (North Core · Switchback Test Section JZ-SW1)
+### Crowd-Wisdom Park AI Self-Reliant Innovation Acceleration Zone (North Core · Switchback Pilot Segment JZ-SW1)
 
-**"Garden-type full-stack innovation district"**: full-stack innovation, standards, governance [data:geometry/key_areas.geojson#PROV-KEY-001]. Moves: central green corridor linking west innovation and east research clusters [data:geometry/green_space.geojson#GREEN-002], low-carbon belt along the Qing River [data:geometry/roads.geojson#ROAD-009], protective green along the Jingzang Expressway [data:geometry/land_use.geojson#LU-013]. Buildings: Large-Model R&D Center, governance hall, service buildings [data:geometry/buildings.geojson#BLDG-018] [data:geometry/buildings.geojson#BLDG-019]. AI scenarios: model test sandbox (SC-02), governance exhibition, low-carbon compute, exchange plaza [data:geometry/public_space.geojson#PUBLIC-005]. Risks: North 5th Ring and Qing River interfaces need review.
+Positioned as a **"garden-style full-stack self-reliant innovation district"** [data:geometry/key_areas.geojson#PROV-KEY-001]. A central green corridor threads the western innovation cluster and eastern R&D cluster [data:geometry/green_space.geojson#GREEN-002]; facing the Qing River it forms a low-carbon exchange belt [data:geometry/roads.geojson#ROAD-009]; along the Jingzang Expressway a protective green belt is set [data:geometry/land_use.geojson#LU-013]; new buildings include the large-model R&D center, the governance hall, and the service building [data:geometry/buildings.geojson#BLDG-018] [data:geometry/buildings.geojson#BLDG-019]. AI scenarios: model test sandbox, governance exhibition hall [data:geometry/public_space.geojson#PUBLIC-005]. Risk: the North Fifth Ring and Qing River interfaces need re-checking.
 
-### Beijing AI Origin Community (Central Core · Switchback Test Section JZ-SW2)
+**Intensity concept range**: renewal land 30–45% × FAR 1.8–2.8 → building volume 1.00–2.40 million m², employment 35–120 thousand [depth:assumption_ranges] [metric:floor_area_ratio]. Sited at [data:geometry/key_areas.geojson#PROV-KEY-001].
 
-**"Near-university conversion and talent community"**: open source, release, talent services [data:geometry/key_areas.geojson#PROV-KEY-002]. Moves: Wudaokou street and Chengfu Road as the vitality skeleton [data:geometry/roads.geojson#ROAD-003], the "Zero Point Station" Launch Hall (new) [data:geometry/buildings.geojson#BLDG-009] and incubation blocks (renovated) [data:geometry/buildings.geojson#BLDG-007], campus-park-street stitching [data:geometry/roads.geojson#ROAD-008]. AI scenarios: launch hall, conversion street, AI education points, Origin Plaza [data:geometry/public_space.geojson#PUBLIC-002]. Risks: campus boundaries and property await coordination.
+### Beijing AI Origin Community (Middle Core · Switchback Pilot Segment JZ-SW2)
 
-### Dazhongsi AI Industry Cluster (South Core · Switchback Test Section JZ-SW3)
+Positioned as a **"near-campus commercialization and talent community"** [data:geometry/key_areas.geojson#PROV-KEY-002]. With Wudaokou commercial street and Chengfu Road as the vitality skeleton [data:geometry/roads.geojson#ROAD-003], it organizes the "Zero-Point Station" open-source release hall (new-build) [data:geometry/buildings.geojson#BLDG-009] and the near-campus incubation tower cluster (renovation) [data:geometry/buildings.geojson#BLDG-007], stitching campus—park—block slow traffic [data:geometry/roads.geojson#ROAD-008]. AI scenarios: open-source release hall, commercialization street [data:geometry/public_space.geojson#PUBLIC-002]. Risk: campus boundary and property rights to be coordinated.
 
-**"Urban intelligent economy and international exchange district"**: agents, terminals, content, data elements [data:geometry/key_areas.geojson#PROV-KEY-003]. Moves: Zhichun Road and the transit station as hub [data:geometry/roads.geojson#ROAD-004], four-quadrant pedestrian links [data:geometry/public_space.geojson#PUBLIC-001] [data:geometry/land_use.geojson#LU-015], new AI headquarters cluster and renovated commercial blocks [data:geometry/buildings.geojson#BLDG-003], green space for public experience [data:geometry/green_space.geojson#GREEN-003]. AI scenarios: pitch lounge, data-element lounge, station-front commerce. Risks: transit integration and intersection engineering need deepening.
+**Intensity concept range**: renewal land 25–40% × FAR 1.5–2.5 → building volume 0.40–1.00 million m², employment 13–50 thousand [depth:assumption_ranges]. Sited at [data:geometry/key_areas.geojson#PROV-KEY-002].
 
-![Key areas](assets/figures/key-areas.png)
+### Big Bell Temple AI Industry Agglomeration Zone (South Core · Switchback Pilot Segment JZ-SW3)
 
-## AI Innovation Ecosystem, Personas, and AI+ Scenarios
+Positioned as an **"urban smart-economy and international-exchange district"** [data:geometry/key_areas.geojson#PROV-KEY-003]. With Zhichun Road and the rail station as the hub [data:geometry/roads.geojson#ROAD-004], it organizes four-quadrant pedestrian connectivity in front of the station [data:geometry/public_space.geojson#PUBLIC-001] [data:geometry/land_use.geojson#LU-015]; on the east side it lays out a new-build AI headquarters cluster and the stock-converted commercial building cluster [data:geometry/buildings.geojson#BLDG-003], with composite use of planned green space carrying public experience [data:geometry/green_space.geojson#GREEN-003]. AI scenarios: international roadshow lounge, data-factor lounge. Risk: rail-station integration and intersection engineering need deepening.
+
+**Intensity concept range**: renewal land 30–45% × FAR 2.0–3.0 → building volume 0.45–0.95 million m², employment 15–50 thousand [depth:assumption_ranges]. Sited at [data:geometry/key_areas.geojson#PROV-KEY-003].
+
+![Three key areas index and design task diagram](assets/figures/key-areas.png)
+
+## AI Innovation Ecosystem, Talent Personas, and AI+ Scenarios
 
 ### Five User Personas
 
-| Persona | Needs | Spatial response | Acceptance | Human entry | Self-check |
+| Persona | Typical needs | Spatial response | Acceptance question | Human access point | Self-check boundary |
 | --- | --- | --- | --- | --- | --- |
-| Open-source developer | Release, collaboration, testing | Launch hall, code wall | Is release human-reviewed | Service desk, paper | No tracking, aggregate only |
-| Startup team | Office, compute, test field | Shared test field, edge compute | Is authorization checkable | Window, phone, paper | Compute/data need authorization |
-| Head-company visitor | Display, business, recruiting | Pitch lounge, transit link | Is display explainable | Human tour, paper | Logos/cases need clearance |
-| Nearby resident | Commuting, services, low disturbance | Slow-mobility loop, services | Is the ordinary route always usable | Desk, phone, opinion box | No commercial profiling |
-| University members | Conversion, collaboration | Campus-park stitching | Is authorization verifiable | Human reception, paper | Campus data needs authorization |
+| Open-source developers | Release, collaboration, testing | Release hall, code wall | Is release human-reviewed | Service desk intake | No trajectory collection |
+| Startup teams | Office, compute, test field | Test field, edge compute | Is the authorization boundary inspectable | Window application | Compute authorized separately |
+| Head-enterprise visitors | Showcase, business, recruitment | Roadshow lounge, rail connection | Is the showcase explainable | Human guide | Labels must be right-cleared |
+| Nearby residents | Commute, leisure, services | Heritage-belt slow-traffic loop | Is the ordinary route usable | Service desk, phone | Not used for commercial recommendation |
+| University faculty and students | Commercialization, collaboration, slow traffic | Slow-traffic stitching, commercialization station | Is authorization verifiable | Station human reception | Data requires authorization |
 
-No individual data collected; AI follows data-minimization and human-review principles [source:AGENT-TASKBOOK] [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES]. Complaint-appeal closure: recordable complaint, appeal, human-reception channels for all AI services, validated per group.
+Personas collect no individual data; AI assistance observes data minimization and human review [source:AGENT-TASKBOOK] [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES]. Complaint and appeal closed loop: all AI services provide recordable complaint, appeal, and human intake channels, accepted by group, wired into the NT-6 "Notify + Review" [depth:public_service_chain].
 
-### AI Scenario Cards (10+, including 3 industry test/validation scenarios)
+### AI Scenario Cards (12 Cards · Six-Contract-Field)
 
-| No. | Card | Carrier | Type | Design note | Human review · stop · exit |
-| --- | --- | --- | --- | --- | --- |
-| SC-01 | Open-Source Launch Hall | Origin "Zero Point Station" | Brand | Release, code display, roadshows | Human review; takedown if noncompliant |
-| SC-02 | Model Test Sandbox | Zhongzhiyuan | **Industry test** | Standards, evaluation, red-teaming | Human review; stop on failure |
-| SC-03 | Edge-Compute Station | Overall nodes | **Industry test** | Edge compute, low-carbon, services | Authorized use; stop if unauthorized |
-| SC-04 | AI Slow-Mobility Navigation | Heritage belt | AI+Transport | Explainable signage for gaps, accessibility | Stop/exit/restore: to human until verified |
-| SC-05 | Dazhongsi Pitch Lounge | Dazhongsi | International | Display, negotiation, release | Compliance review; stop if noncompliant |
-| SC-06 | Qing River Low-Carbon Corridor | Zhongzhiyuan frontage | Blue-green | Green space, stormwater, cycling, AI | Flood review; stop if unverified |
-| SC-07 | Result-Conversion Street | Origin Community | Industry service | Incubation, legal, IP, financing | IP review; stop if title unclear |
-| SC-08 | Data-Element Lounge | Dazhongsi | **Industry test** | Compliant, auditable data flow | Audit review; stop if missing |
-| SC-09 | AI Life-Service Model Street | Community-commerce | AI+Public | Medical, education, legal, life services | Stop/exit/restore: to human desk until complaint closed |
-| SC-10 | Global AI Week Route | Belt-wide space | Operation/brand | Heritage–open source–industry–roadshow | Safety approval; stop if not passed |
-| SC-11 | Accessibility Care Point | Community facilities | AI+Public | Human service per Barrier-Free Law Art. 39 | Human-first; stop if unreachable |
-| SC-12 | Robot Delivery Pilot | Dazhongsi–Xueyuan Road | Robotics | Low-speed, supervised pilot | Stop/exit/restore: stop, remove on breach |
-
-Concept proposals, not approved operations [source:AGENT-TASKBOOK] [standard:DATA-SRC-BARRIER-FREE-ENVIRONMENT-LAW]. Tiers: T1 controlled prototype → T2 informed human pilot (exitable/human-takeover) → T3 daily service (only low-risk items passing both prior tiers); stop on cross-tier jump. All cards are T1, no deployment authorization [depth:scenario_tiers].
-
-## Original Mechanism: Switchback Fallback (JZ-SWITCHBACK-001)
-
-"Three Tracks, One Pulse" drills down to primary mechanism **JZ-SWITCHBACK-001**: three tracks as evidence constraints, one public service chain as acceptance spine, Switchback Fallback as state machine, three Switchback Test Sections as anchors; all concept-level states [source:AGENT-TASKBOOK] [depth:mechanism_design].
-
-The Jing-Zhang Railway (1905-1909, Jeme Tien Yow chief engineer), the Qinglongqiao switchback reverse-climb, and the Qinghuayuan Station site in this belt [data:geometry/constraints.geojson#CON-005] — common public history, naming and narrative anchor only, not an accredited conclusion [source:SITE-PACKAGE]. A generic fallback state machine carries no site memory; Switchback Fallback translates "reverse on obstacle" from railway engineering into an urban AI governance protocol that only the Jing-Zhang corridor can fully invoke [depth:mechanism_design].
-
-**Three-track evidence constraints**:
-- **Heritage Track**: sources, cultural narrative, heritage boundaries [source:SITE-PACKAGE].
-- **Transit Track**: spatial relations, ordinary passage, engineering/ownership preconditions [standard:MOHURD-CONTROL-DETAILED-PLANNING].
-- **Data Track**: data minimization, human review, appeal, exit; stop on breach [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES].
-
-**Public service chain**: `choose → use → stop → appeal → return to human → exit/restore`. Every AI scenario must answer each step [depth:public_service_chain].
-
-**Switchback Fallback protocol**: `ordinary service → optional assistance → switchback (stop/human takeover) → restored ordinary service`. Restoration does not raise maturity or create deployment authorization; stops and restorations must be recorded [depth:fallback_states].
-
-**Switchback Test Sections**: JZ-SW1 Zhongzhiyuan (SC-02), JZ-SW2 Origin Community (SC-04/09/11 AI–human equivalence), JZ-SW3 Dazhongsi (SC-12), all `concept_only` [depth:validation_windows]. Full fields in compliance_matrix.json `mechanism_register` [source:PROCESSED-FACT-PACK].
-
-**Evidence discipline**: complete fields prove design coverage only; offline replay proves rule reproducibility; real operations, permits, performance stay `unknown`, never guessed [depth:evidence_discipline].
-
-## Land Use, Building Scale, and Retain-Renovate-Demolish Strategy
-
-Classification follows the Ministry of Natural Resources' land and sea use guidelines [standard:DATA-SRC-MNR-LAND-USE-CLASSIFICATION-202311] [data:geometry/land_use.geojson#LU-001]. Building scale: representative footprints with renewal classes; no approved floor area; FAR and height [metric:floor_area_ratio] [metric:building_height_m] pending; massing under design-depth items [depth:height_massing_character] [depth:development_intensity_controls]. Footprint ≈0.98 km² (21 footprints), not a construction-scale conclusion [metric:building_footprint_area_sqm] [metric:building_count].
-
-## Transport, Rail, Municipal Infrastructure, and Public Services
-
-Transport addresses station integration, microcirculation, slow-mobility stitching, green mobility [depth:traffic_rail_slow_parking]. Alignments cover North 5th Ring auxiliary, Tsinghua East, Chengfu, Zhichun, Xueyuan/Xitucheng roads, plus the Jing-Zhang greenway and Qing River trail [data:geometry/roads.geojson#ROAD-008] [data:geometry/roads.geojson#ROAD-009]; the Rail Line 13 schematic sits in the constraints layer [data:geometry/constraints.geojson#CON-002]. All alignments are `provisional_alignment`; redlines, alignments, engineering require official survey [metric:road_length_m] [source:PROCESSED-FACT-PACK]. Municipal and new infrastructure (edge compute, distributed energy, conventional fusion) is a conceptual framework; engineering capacity is a deepening precondition [depth:municipal_new_infrastructure].
-
-![Mobility and blue-green system](assets/figures/mobility-bluegreen.png)
-
-## Blue-Green Network, Public Space, and Urban Character
-
-Blue-green spine: green ≈2.48 km², ratio ≈21.7% [metric:green_ratio]; public space ≈0.14 km² (≈1.2%) [metric:public_space_ratio], under the blue-green depth item [depth:blue_green_public_space]. Character fuses Jing-Zhang railway history with Zhongguancun innovation under a "gray-blue + tech blue + pulse green" baseline [standard:DATA-SRC-MOHURD-URBAN-DESIGN-MEASURES]. Heritage, blue-line, ecological constraints follow official releases [data:geometry/constraints.geojson#CON-001].
-
-### Three AI Pilgrimage Landmarks (including the honor-display system)
-
-1. **Zero Point Station · Open-Source Core (Origin Community)**: anchored on the Qinghuayuan Station site's memory as a design narrative anchor (naming and communication suggestion, not an accredited historical conclusion) [data:geometry/constraints.geojson#CON-005], with an honor wall.
-2. **Zhongzhi Platform · Governance Lighthouse (Zhongzhiyuan)**: the governance hall as a visitable public node.
-3. **Bell Station · Future Bell Tower (Dazhongsi)**: the pitch lounge as a "future-city manifesto" release node.
-
-The three landmarks form a "NewTrack One Line, Three Stations" route; concept directions claiming no approved construction [source:AGENT-TASKBOOK] [depth:blue_green_public_space]. Landmark event and honor-display updates, pauses, removals follow the Switchback Fallback interface.
-
-## Renewal Projects, Implementation Policy, and Phasing
-
-The renewal list follows "stitching, activating, growing"; `geometry/phasing.geojson` partitions the boundary into three phases [data:geometry/phasing.geojson#PHASE-001] [depth:phasing_implementation] [depth:renewal_project_list]. Each project records responsibility-role type, prerequisite evidence, acceptance, stop conditions, cost-evidence categories; no institution names or amounts.
-
-| No. | Project | Type | Phase | Responsibility role | Prerequisite evidence · acceptance | Cost category |
+| No. | Scenario card | Spatial carrier | Type | Input/source and AI capability | Human-equivalent service | Exit trigger threshold → action → recovery |
 | --- | --- | --- | --- | --- | --- | --- |
-| JZ-01 | Heritage-belt slow-mobility stitching | Public/transport | 1 | Transport review + local coordination | Redline review; acceptance=continuous accessible mobility | Space safety/participation |
-| JZ-02 | Origin Launch Hall & Zero Point Station | Culture/industry | 1 | Operations + independent review | Campus boundary, property; acceptance=review closed | Staffing/updates |
-| JZ-03 | Dazhongsi four-quadrant connectivity | Transit integration | 1 | Transit & municipal engineering | Station, utilities, intersection; acceptance=no blockage | Review/insurance |
-| JZ-04 | Zhongzhiyuan research clusters | Renewal/industry | 2 | Renewal implementation | Ownership, plan, municipal; acceptance=window open | Maintenance/exit |
-| JZ-05 | Xueyuan Road east research belt | Renewal | 2 | Renewal & attraction | Existing-condition survey; acceptance=records closed | Maintenance/data |
-| JZ-06 | Wudaokou west street refinement | Renewal | 3 | Commercial operations | Property, operations; acceptance=complaint loop closed | Participation/exit |
-| JZ-07 | Global AI Week public route | Operation/brand | 1 (light start) | Event organization | Permits, safety, clearance; acceptance=stoppable | Insurance/accessibility |
+| SC-01 | Open-source release hall | Origin "Zero-Point Station" | Brand event | Public/right-cleared content; AI summary and retrieval | Human review, paper registration | Review failed→take down; restore after review |
+| SC-02 | Self-reliant model test sandbox | Crowd-Wisdom Park | **Industry test & verification** | De-identified dataset; evaluation and red team | Human review of results | De-identification failure ≥1 or red-team breach→pause; restore after review |
+| SC-03 | Edge-compute station | Overall-scope node | **Industry test & verification** | Authorized compute scheduling | Window authorization | Authorization missing→halt; restore after completion |
+| SC-04 | AI slow-traffic navigation | Heritage-belt vitality belt | AI+transport | Aggregated breakpoint/congestion events; explainable wayfinding [source:PROCESSED-FACT-PACK] | Human escort | Breakpoint unverified→back to human; restore after verification |
+| SC-05 | International roadshow lounge | Big Bell Temple | International exchange | Public content and right-cleared labels | Human guide | Review failed→stop the session; restore after right clearance |
+| SC-06 | Qing River low-carbon innovation corridor | Crowd-Wisdom Park riverfront | Blue-green space | Ecological monitoring and rain-flood alerts | Human patrol | Flood-control unverified→close the composite; restore after review |
+| SC-07 | Near-campus commercialization street | Origin Community | Industry service | Public commercialization catalog; AI matching | Window staff | Tenure uncleared→stop; restore after closure |
+| SC-08 | Data-factor lounge | Big Bell Temple | **Industry test & verification** | Authorized data; auditable circulation | Human audit | Audit item missing→stop; restore after completion |
+| SC-09 | AI life-service model street | Community-commercial junction | AI+public service | Public information + user form; no diagnosis [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES] | Human service desk | No source→back to human desk; restore after closure |
+| SC-10 | Global AI activity week route | One-Belt public space | Operations brand | Public event information; AI scheduling | Human approval | Approval failed→stop; restore after approval |
+| SC-11 | Accessibility care service point | Community and public facilities | AI+public service | Assisted prompts and guidance; human-first [source:DATA-SRC-BARRIER-FREE-ENVIRONMENT-LAW] | On-site guidance, human processing | Unreachable→back to human; restore after repair |
+| SC-12 | Robot delivery pilot line | Big Bell Temple–Xueyuan Road | Robot | Restricted parameters; low-speed dispatch | Human takeover | Safety incident ≥1→withdraw; restore after two issue-free periods |
 
-Phase areas: ≈5.28, ≈5.06, ≈1.07 km², closing with the site [metric:phase_1_area_sqm] [metric:phase_2_area_sqm] [metric:phase_3_area_sqm]. The solicitation cycle (2026-08 to 08-31) is the submission deadline; phasing is the renewal pathway [source:AGENT-TASKBOOK]. If authorization forms, a 90/180-day "continue / rectify / exit" review is recommended without automatic renewal; no pilot is stated as started [depth:renewal_project_list].
+All cards are conceptual proposals and are not stated as approved operations [source:AGENT-TASKBOOK]. Tier: T1 environment-controlled prototype→T2 real-group informed pilot→T3 everyday service; any cross-tier jump stops it; currently all T1 [depth:scenario_tiers].
 
-### Global AI Innovation Event System and Long-Term Operation (agent.6)
+**Minimum pilot honest state** (SC-04) [depth:minimal_pilot]:
 
-- **Annual events**: a "Jing-Zhang AI Innovation Week" with a competition, summit, forum, open day, awards; all concepts, not confirmed government arrangements [source:AGENT-TASKBOOK].
-- **Developer community**: "dual-station" mechanism of online repositories plus the Zero Point Station.
-- **Open scenarios**: "open list + booking + human review", SC-01 to SC-12 as gradual pilots with data minimization; opening and pausing follow Switchback Fallback [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES].
-- **Public experience**: the route links the three stations with seasonal content; honor wall updates annually; pauses/removals in the service chain.
-- **International communication**: the pitch lounge aggregates result and enterprise catalogs into an attraction path; no commitments on attraction, policy, or funding [source:AGENT-TASKBOOK].
+| Gate | Must answer | Current state |
+| --- | --- | --- |
+| G0 Topic is truly a problem | Breakpoint data source, affected population, no-AI baseline | `not_run` (no on-site measurement) |
+| G1 Site and tenure | Wayfinding points, passage tenure, safety boundary | `pending_authorization` |
+| G2 Controlled test | Scope freeze, informed consent, human takeover ready | `sandbox_only` |
 
-## Metrics, Area Recalculation, and Compliance Matrix
+G0 may start on public data alone; G0→G2 requires lawful authorization as the prerequisite [depth:evidence_discipline] [metric:minimal_pilot_status].
 
-Three indicator classes — geometry-recomputable, official-regulatory-plan-required, operation-calibration-required [depth:metrics_recalculation] [metric:site_area_sqm]:
+## Original Mechanism: Switchback Fallback Service Contract (JZ-SWITCHBACK-001)
 
-- **Geometry-recomputable**: site ≈11.41 km², land-use areas, green ratio ≈21.7% [metric:green_ratio], public-space ratio ≈1.2% [metric:public_space_ratio], footprint ≈0.98 km² [metric:building_footprint_area_sqm], roads ≈39.8 km [metric:road_length_m], phase areas [metric:phase_1_area_sqm].
-- **Official-regulatory-plan-required**: FAR, height, density, statutory green ratio, setbacks, redlines, listed as unknown [metric:floor_area_ratio] [metric:building_height_m].
-- **Operation-calibration-required**: AI innovation index, talent density, participation, accessibility, scenario frequency, in an operations-monitoring framework; methods only, no fabricated baselines [source:AGENT-TASKBOOK].
+The JingZhang Railway was built in 1905–1909, with Zhan Tianyou as chief engineer and the Qinglongqiao "herringbone" (人字形) double-locomotive switchback climb [data:geometry/constraints.geojson#CON-005]—public historical common knowledge, used only as a narrative anchor [source:SITE-PACKAGE]. "Three Tracks, One Pulse" is drilled down into the main mechanism: the three tracks as evidence constraints, the NT-6 contract as the acceptance spine, a four-state state machine that is re-runnable, and three switchback pilot segments sited in layers [source:AGENT-TASKBOOK] [depth:mechanism_design].
 
-**Operational KPI method definitions** (methods only; real values enter metrics after operations):
+**Three-track evidence constraints**: the heritage track verifies sources and heritage-protection boundaries [source:SITE-PACKAGE]; the rail track verifies spatial relations and tenure prerequisites [standard:DATA-SRC-MOHURD-CONTROL-DETAILED-PLANNING]; the data track verifies data minimization, human review, and exit [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES].
 
-| KPI | Method definition | Data source | Status |
+**NT-6 service contract** (all steps required to enter the normal state) [depth:public_service_chain]:
+
+| Step | JingZhang-ized name | Landing requirement | Action if unmet |
 | --- | --- | --- | --- |
-| Complaint closure ratio [metric:complaint_closure_ratio] | Closed appeals / received appeals | Operations records (future) | unknown |
-| Human-takeover success ratio [metric:human_takeover_success_ratio] | Successful takeovers / takeover requests | Operations records (future) | unknown |
-| Exit completeness [metric:exit_completeness_ratio] | Complete exits / exit events | Operations records (future) | unknown |
-| Human-equivalence availability [metric:human_equivalence_availability] | Human-equivalent service while AI is off | Operations records (future) | unknown |
+| Declare 定标 | Platform registration | Service boundary, responsible role, fallback object publicly registered | Not registered → may not run |
+| Time 计时 | Schedule | Public response deadline for every item | Overdue → to human |
+| Handoff 接管 | Switchback | Retain the human path; no digital threshold | Human unavailable → pause |
+| Notify 告知 | Platform broadcast | Proactively notify affected persons within 24 h of an obstacle event | Not notified → degrade |
+| Review 复核 | Switchback retest | Time-limited appeal response + independent review | Overdue → pause |
+| Sunset 退场 | Station withdrawal and clearing | Renewal/termination + data deletion + exit announcement | Not renewed at expiry → retire |
 
-Clarification: all fifteen design-depth items in `design_depth_matrix.json` are marked complete — responses organized at submission stage, professional confirmation pending [source:PROCESSED-FACT-PACK].
+**Four-state state machine** (verified by `check_switchback.js`; drilled by `run_jzsw_tabletop.js` with 18 cases = 6 accepted / 12 rejected, zero fail-open, read-only replay) [depth:executable_mechanism]:
 
-Indicator recalculation and the evidence chain are shown in the figure [metric:key_area_count] [data:geometry/key_areas.geojson#PROV-KEY-001]; `compliance_matrix.json` covers announcement 1.3-1.5 and agent.1-6; `standard_matrix.json` covers six professional standards [source:PROCESSED-FACT-PACK].
+| State | Meaning | Entry condition | Exit condition (easy to fall back, slow to recover) |
+| --- | --- | --- | --- |
+| `normal` | AI-assisted normal operation | Three-track evidence complete + contract fully passed | Obstacle → degraded/paused |
+| `degraded` | Switchback to human, AI assists only | One track missing / one contract step missing | Two periods completed → normal |
+| `paused` | AI stopped, ordinary and human only | High obstacle and human unavailable / repeated rejection | Two qualified periods + intensified retest → degraded |
+| `retired` | Exit and removal, data deleted | All three tracks missing and concealed operation / not renewed at expiry | Terminal state |
 
-![Metrics and evidence chain](assets/figures/metrics-evidence.png)
+Counterexamples N1–N5: missing evidence must not enter normal, human unavailability must be paused, one qualified period must not skip tiers, partial corrections forbidden, concealment forces retirement [depth:fallback_states]. Schema in `switchback-protocol.schema.json`.
 
-## Risk, Copyright, and Compliance
+**Switchback pilot segments**: JZ-SW1 Crowd-Wisdom Park (SC-02), JZ-SW2 Origin Community (SC-04/09/11), JZ-SW3 Big Bell Temple (SC-12), all `concept_only` [data:geometry/key_areas.geojson#PROV-KEY-001] [depth:validation_windows] [source:PROCESSED-FACT-PACK].
 
-Risks are managed under **trigger-based rules** — trigger, action, responsibility role, recovery:
+**Evidence-status discipline**: complete fields only prove design coverage; offline replay only proves the rules are re-runnable; real operation, licensing, and performance remain unknown [depth:evidence_discipline].
 
-| Risk | Trigger | Immediate action | Responsibility role | Recovery |
+## Land Use, Building Scale, and Retain/Renovate/Demolish Plan
+
+Land-use classification adopts the Ministry of Natural Resources' land and sea use classification guide codes [standard:DATA-SRC-MNR-LAND-USE-CLASSIFICATION-202311] [data:geometry/land_use.geojson#LU-001]. Building scale is representative base parcels and renewal classification, not approved areas; FAR and height to be filled in [metric:floor_area_ratio] [metric:building_height_m]; building footprint ≈0.98 km² across 21 parcel polygons, discussing only the spatial supply structure [metric:building_footprint_area_sqm] [metric:building_count] [depth:height_massing_character].
+
+## Transport, Rail, Municipal Infrastructure, and Public Service Facilities
+
+The transport scheme revolves around station-integrated development, road micro-circulation, slow-traffic stitching, and green transport [depth:traffic_rail_slow_parking]. Indicative alignments include the North Fifth Ring side road, Qinghua East Road, Chengfu Road, Zhichun Road, Xueyuan Road/Xitucheng Road, plus the smart-rail slow-traffic greenway and the Qing River waterfront trail [data:geometry/roads.geojson#ROAD-008] [data:geometry/roads.geojson#ROAD-009]; Metro Line 13 along the JingZhang corridor is in the constraints layer [data:geometry/constraints.geojson#CON-002]. All alignments are marked `provisional_alignment` [metric:road_length_m] [source:PROCESSED-FACT-PACK]. Municipal and new infrastructure give a concept framework, with carrying-capacity calculation as a deepening prerequisite [depth:municipal_new_infrastructure].
+
+![Transport slow-traffic and blue-green public space composite system diagram](assets/figures/mobility-bluegreen.png)
+
+## Blue-Green Space, Public Space, and Urban Character
+
+Blue-green space takes the JingZhang Heritage Park smart-rail vitality belt as its skeleton, with green space ≈2.48 km² and a green ratio ≈21.7% [metric:green_ratio], public space ≈0.14 km² and a ratio ≈1.2% [metric:public_space_ratio] [data:geometry/green_space.geojson#GREEN-001] [depth:blue_green_public_space]. The character fuses JingZhang railway history with Zhongguancun innovation culture [standard:DATA-SRC-MOHURD-URBAN-DESIGN-MEASURES]; heritage protection and blue lines follow official publication [data:geometry/constraints.geojson#CON-001].
+
+### Three AI Pilgrimage Landmarks (with honor-display system)
+
+1. **Zero-Point Station · Open-Source Core (Origin)**: takes the memory of the Qinghuayuan Station former site as its narrative anchor [data:geometry/constraints.geojson#CON-005], pairing the open-source release hall with an agent-contribution honor wall; project pair = release/withdraw.
+2. **Wisdom Platform · Governance Lighthouse (Crowd-Wisdom Park)**: the governance hall as a visitable node; project pair = test/review, with red-team results publicly replayed.
+3. **Bell-Toll Station · Future Bell Tower (Big Bell Temple)**: anchored on the international roadshow lounge; project pair = exhibit/train, with exhibits reservable and replaceable.
+
+The three stations thread the heritage belt into a "NewTrack, One Line, Three Stations" experience line—a concept direction, not a claim of approved construction [source:AGENT-TASKBOOK] [depth:blue_green_public_space]. The three "project pairs" turn the historical switchback from a name into an operable spatial program.
+
+## Renewal Project List, Implementation Policy, and Phasing Plan
+
+Renewal projects proceed in the order "stitch, activate, grow," with `geometry/phasing.geojson` in three phases [data:geometry/phasing.geojson#PHASE-001] [depth:phasing_implementation] [depth:renewal_project_list]; each registers its responsible role, prerequisite evidence, acceptance, and cost category:
+
+| Project | Name | Type | Phase | Responsible role type | Prerequisite evidence · Acceptance | Cost category |
+| --- | --- | --- | --- | --- | --- | --- |
+| JZ-01 | Heritage-belt slow-traffic breakpoint stitching | Public space/transport | Phase 1 | Transport review + local coordination | Red-line review; acceptance = continuous barrier-free slow traffic | Spatial safety / public participation |
+| JZ-02 | Origin open-source release hall | Culture/industry | Phase 1 | Operations responsibility + independent review | Campus boundary, property; acceptance = closed review loop | Human staffing / version updates |
+| JZ-03 | Big Bell Temple station four-quadrant connectivity | Rail integration/slow traffic | Phase 1 | Rail and municipal roles | Station, utilities; acceptance = unblocked walking | Review / insurance emergency |
+| JZ-04 | Crowd-Wisdom Park R&D cluster | Urban renewal/industry | Phase 2 | Renewal implementation role | Tenure, control plan; acceptance = validation window opened | Maintenance / exit and removal |
+| JZ-05 | Xueyuan Road east research renovation belt | Urban renewal | Phase 2 | Renewal and tenant-recruitment roles | Tenure survey; acceptance = record closure | Maintenance / data disposal |
+| JZ-06 | Wudaokou west commercial street renewal | Urban renewal | Phase 3 | Commercial operations role | Property and operations; acceptance = complaint closed loop | Participation / exit recovery |
+| JZ-07 | AI activity week public route | Operations/brand | Phase 1 lightweight | Activity-organization role | Permit, safety, right clearance; acceptance = haltable | Emergency / accessibility equivalence |
+
+Phased areas: Phase 1 ≈5.28, Phase 2 ≈5.06, Phase 3 ≈1.07 km², summing to closure [metric:phase_1_area_sqm] [metric:phase_2_area_sqm] [metric:phase_3_area_sqm]. Should lawful authorization and operating conditions later form, a 90/180-day "continue / rectify / exit" review is recommended [depth:renewal_project_list] [source:AGENT-TASKBOOK].
+
+### Global AI Innovation Activity System and Long-Term Operations (agent.6)
+
+The annual main brand "JingZhang AI Innovation Week" sets five activity categories; the developer "two-station" mechanism; a scenario-open list + reservation system + human review; the honor wall updated annually; recruitment is not written as a definite commitment [source:AGENT-TASKBOOK].
+
+## Indicator System, Area Re-computation, and Compliance Matrix
+
+Core indicators are managed in three classes—"geometric re-computation / official control plan / operational calibration" [depth:metrics_recalculation]. Spatially re-computable ones are already given: site 11.41 km², green ratio 21.7%, building footprint 0.98 km², roads 39.8 km, three-phase areas [metric:site_area_sqm] [metric:green_ratio] [metric:building_footprint_area_sqm]. Official-control-plan items (FAR, height, statutory green ratio, setback, red line) are unknown, with concept ranges in assumptions [metric:floor_area_ratio] [metric:building_height_m]. Operational-calibration items define methods only, filling no fabricated baselines [source:AGENT-TASKBOOK].
+
+**Operational KPI method**: complaint closure ratio, human takeover success ratio, exit completeness, human-equivalent availability—status=unknown, defining formulas only [metric:complaint_closure_ratio] [metric:human_takeover_success_ratio].
+
+`compliance_matrix.json` covers announcement items 1.3–1.5 and agent.1–6 mandatory answers (23 items), `standard_matrix.json` 9 standards, `design_depth_matrix.json` 20 depth items with complete = response organized [source:PROCESSED-FACT-PACK].
+
+**agent.1–agent.6 deliverables entry points**:
+
+| Task | Deliverable in this proposal | Acceptance index |
+| --- | --- | --- |
+| agent.1 concept/naming/logo | Three Tracks, One Pulse + One Line, Three Stations | 1.5.1 [depth:overall_spatial_structure] |
+| agent.2 global cases | 6 cases, four columns | 1.3.1 [source:AGENT-TASKBOOK] |
+| agent.3 scenarios into blocks | 12 scenario cards, six-contract field | agent.3 [depth:scenario_tiers] |
+| agent.4 public space and landmarks | One Belt + three landmarks + honor wall | agent.4 [depth:blue_green_public_space] |
+| agent.5 cultural narrative and guiding | One Line, Three Stations + historical anchors | agent.5 [source:SITE-PACKAGE] |
+| agent.6 activities and operations | Innovation Week + two stations + 90/180 review | agent.6 [depth:renewal_project_list] |
+
+**Same-field census** (scripts read-only): `run_field_census.js` runs a re-runnable census over main (836 schemes: no-AI equivalent path 17.1%, exit threshold 55.3%, statute citation 49.9%), with the rerun prevailing [depth:field_census] [metric:field_census_schemes_total].
+
+![Core indicator re-computation and evidence chain diagram](assets/figures/metrics-evidence.png)
+
+## Risk, Copyright, and Compliance Notes
+
+Triggered risk rules [depth:risk_missing_data]:
+
+| Risk item | Trigger condition | Immediate action | Responsible role type | Recovery condition |
 | --- | --- | --- | --- | --- |
-| Official boundary missing | Indicator mismatch after polygon release | Full recalculation, not per-file | Data review role | Recalculation passed |
-| Accessibility route interrupted | Signage conflict or discontinuity | Stop AI signage, return to human | Local coordination | Obstacle verified, route restored |
-| Human takeover unavailable | Desk/phone unreachable | Stop the AI scenario | Operations role | Human service restored |
-| Data authorization missing | Scenario needs unauthorized data | Stop expanding the scenario | Data compliance role | Authorization completed |
-| Exit cost unclosed | Data/equipment/site unhandled at exit | Freeze renewal, complete exit | Operations role | Exit evidence complete |
-| Cultural-expression dispute | Narrative questioned | Takedown and source review | Cultural review role | Restore after revised wording |
+| Official boundary missing | Indicator mismatch after official polygon published | Full re-computation | Data-review role | Full recomputation passed |
+| Accessibility route interrupted | Wayfinding conflict or route discontinuity | Stop AI wayfinding, back to human | Local-coordination role | Obstacle verified, route restored |
+| Human takeover unavailable | Human service desk/phone unreachable | Stop AI scenarios | Operations-responsibility role | Human service restored |
+| Data authorization missing | Scenario needs unauthorized data | Stop that scenario's expansion | Data-compliance role | Authorization completed |
+| Exit cost not closed | Data/devices/site unprocessed | Freeze renewal and complete exit | Operations-responsibility role | Exit credentials complete |
+| Derived artifact version inconsistent | report/visual/figure/PDF version stamps mismatch | Stop release and regenerate all | Version-management role | Version stamps consistent + gate re-passed |
 
-Evidence ceiling for all rows: proposing trigger and recovery rules does not prove that the corresponding operations, authorizations, or funding exist.
+**Three compliance baselines** (article numbers cross-checked against local standard originals):
 
-The proposal claims no official approval, approved regulatory plan, final ownership, construction scale, or implementation commitment; AI-generated content is the author's responsibility for facts, citations, copyright, and final expression, per `report/copyright_statement.md` [source:AGENT-TASKBOOK]. HTML and drawings are offline assets; sources and self-checks are in `sources.json`, `assumptions.json`, and `self_check.json`.
+| Baseline | Source original text | Response in this proposal |
+| --- | --- | --- |
+| Accessibility services | Barrier-free Environment Law Article 39: public-service venues shall be equipped with necessary barrier-free equipment and assistive devices, mark and guide barrier-free facilities, and provide barrier-free services for persons with disabilities and the elderly [source:DATA-SRC-BARRIER-FREE-ENVIRONMENT-LAW] | SC-11 human processing, degraded human fallback |
+| Complaints and reports | Interim Measures for Generative AI Article 15: shall establish complaint and reporting mechanisms, with convenient entry points, and publish the handling process and feedback deadlines [source:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES] | NT-6 Notify + Review, appeal closed loop |
+| Traditional services in parallel | State Council General Office Document 〔2020〕 No. 45 (policy document): traditional services and smart-service innovation in parallel [source:DATA-SRC-ELDERLY-SMART-DIFFICULTY-MEASURES] | "Ordinary service never absent" label |
+
+The proposal claims no official approval, approved control plan, or implementation commitment; AI-generated content is the author's responsibility for facts, citations, and copyright, with the copyright statement in `report/copyright_statement.md` [source:AGENT-TASKBOOK]. HTML and drawings are all offline assets.
 
 ## References
 
-1. Haidian Branch, Beijing Municipal Commission of Planning and Natural Resources: *Qualification Prequalification Announcement of the Centennial Jing-Zhang AI Innovation Belt International Urban Design Solicitation*, 2026-05-09.
-2. *Excerpt of the Taskbook for the Global-Agent Open Call on the "Centennial Jing-Zhang AI Innovation Belt" Urban Design*, 2026-05-18.
-3. Ministry of Housing and Urban-Rural Development: *Measures for the Administration of Urban Design*, 2017.
-4. Ministry of Housing and Urban-Rural Development: *Measures for the Preparation and Approval of Urban and Town Regulatory Detailed Plans*.
-5. Ministry of Natural Resources: *Guidelines for Land and Sea Use Classification in Territorial Spatial Survey, Planning, and Use Control (Trial)*, 2023.
-6. Cyberspace Administration of China et al.: *Interim Measures for the Administration of Generative AI Services*, 2023.
-7. Standing Committee of the National People's Congress: *Law of the People's Republic of China on Barrier-Free Environment Construction*, 2023.
-8. General Office of the State Council: *Implementation Plan for Effectively Solving Difficulties for the Elderly in Using Smart Technology* (Guobanfa [2020] No. 45), 2020.
-9. Public records of China's railway history: the Jing-Zhang Railway (1905-1909, Jeme Tien Yow chief engineer) and the Qinglongqiao switchback (common public history, naming and narrative anchor only, not an accredited conclusion).
-10. Source-ID alias: `DATA-SRC-PROVISIONAL-BOUNDARIES-20260605` = `BOUNDARY-SOURCE`/`KEY-AREA-SOURCE` (sources.json `alias_of`).
-
-The complete machine index is in `sources.json`, `metrics.json`, and the three matrix files [source:SITE-PACKAGE].
+1. Haidian Branch, Beijing Municipal Commission of Planning and Natural Resources, "Prequalification Announcement for the International Solicitation of Urban Design Schemes for the Century-Old JingZhang AI Innovation Belt," 2026-05-09 [source:OFFICIAL-ANNOUNCEMENT].
+2. "Excerpts from the Task Book for the Open-Source Solicitation of Urban Design for the Century-Old JingZhang AI Innovation Belt to Global Agents," 2026-05-18 [source:AGENT-TASKBOOK].
+3. MOHURD "Measures for the Administration of Urban Design" and "Measures for the Preparation, Approval of Detailed Control Plans for Cities and Towns" [standard:DATA-SRC-MOHURD-URBAN-DESIGN-MEASURES]; Ministry of Natural Resources "Guide to Classification of Land Use and Sea Use for Territorial Survey, Planning, and Use Control (Trial)" 2023 [standard:DATA-SRC-MNR-LAND-USE-CLASSIFICATION-202311].
+4. "Interim Measures for the Administration of Generative Artificial Intelligence Services" 2023 [standard:DATA-SRC-GENERATIVE-AI-INTERIM-MEASURES]; "Barrier-free Environment Law" 2023 [standard:DATA-SRC-BARRIER-FREE-ENVIRONMENT-LAW]; State Council General Office Document 〔2020〕 No. 45 [standard:DATA-SRC-ELDERLY-SMART-DIFFICULTY-MEASURES].
+5. JingZhang Railway public historical record: built 1905–1909, Zhan Tianyou as chief engineer, Qinglongqiao switchback—used only as a narrative anchor.
+6. Source ID alias mapping and full machine index in `sources.json` [source:SITE-PACKAGE].

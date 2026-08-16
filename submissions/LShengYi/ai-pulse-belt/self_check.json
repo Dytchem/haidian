@@ -88,7 +88,7 @@
       "ai_package_stages": {
         "submissions/LShengYi/ai-pulse-belt": "formal"
       },
-      "total_bytes": 22142990,
+      "total_bytes": 22262667,
       "maintainer_bypass": false
     },
     "stderr": ""
@@ -166,11 +166,11 @@
         "proposal_format_version": "2",
         "evidence_contract": "section-anchors-plus-structured-audit",
         "proposal_reference_counts": {
-          "source": 12,
+          "source": 16,
           "standard": 15,
           "depth": 16,
-          "data": 28,
-          "metric": 63
+          "data": 32,
+          "metric": 66
         }
       }
     },

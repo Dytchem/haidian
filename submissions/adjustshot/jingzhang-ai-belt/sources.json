@@ -49,6 +49,26 @@
    "source_type": "user_provided_cleared",
    "usage": "Agent-facing open-call principles, six required agent tasks, scenario/branding/operation requirements, and boundary clause. Per registry scope: covers agent task, scenario, branding, and event/operation requirements — does NOT prove statistic or regulatory approval status.",
    "license": "Cleared (competition official)"
+  },
+  {
+   "id": "REGULATORY-PLAN-APPROVED-20260811",
+   "url": "https://bj.people.com.cn/BIG5/n2/2026/0812/c82840-41665678.html",
+   "source_type": "official_public_media_report",
+   "publisher": "北京日报（记者 陈雪柠；转自北京市规划和自然资源委员会信息）",
+   "published_date": "2026-08-11",
+   "retrieved_date": "2026-08-14",
+   "usage": "《北京海淀区京张铁路遗址公园沿线（人工智能创新街区重点地区）HD00—1601等街区控制性详细规划（街区层面）（2024—2035年）》获批复的官方媒体证据：规划范围东至新街口外大街、西至中关村大街、北至成府路、南至西直门外大街，含9个建设主导街区、总用地约1668.2公顷；官方空间结构'一带一轴，两心多点'（大钟寺中心、五道口中心）。支持方案与正式控规结构的呼应表述。",
+   "license": "Public media report (Beijing Daily, via People's Daily Online Beijing Channel)"
+  },
+  {
+   "id": "REGULATORY-PLAN-APPROVED-20260811-ALT",
+   "url": "https://www.toutiao.com/article/7672771954659344932/",
+   "source_type": "official_public_media_report",
+   "publisher": "北京日报（转载：今日头条）",
+   "published_date": "2026-08-11",
+   "retrieved_date": "2026-08-14",
+   "usage": "同 REGULATORY-PLAN-APPROVED-20260811 的转载存档，作为交叉核验来源。",
+   "license": "Public media report (Beijing Daily)"
   }
  ],
  "third_party_assets": [
@@ -77,7 +97,7 @@
    "id": "AI-RENDER-GPT-IMAGE-2",
    "asset_kind": "image_generation_model",
    "description": "OpenAI gpt-image-2 image generation model, accessed via grsai API (OpenAI-compatible endpoint). Used for E1-E6 pedestrian-perspective renderings.",
-   "license": "Output owned by the user (or model owner, per tos). Rendered under community-display-only terms; no third-party logos, trademarks, portraits, or copyrighted artwork embedded in prompts.",
+   "license": "User-authorized generation output for this submission; rendered under community-display-only terms. Prompts contain no third-party logos, trademarks, portraits, or copyrighted artwork (verified per file in copyright_statement.md). No model training on submitted deliverables is authorized by this document.",
    "prompt_consistency_check": "All E1-E6 prompts documented in tools/fig_prompts.md (concept, no logos, no real brands).",
    "verification": "Each rendered PNG listed in copyright_statement.md with file-level generation note."
   },
@@ -85,7 +105,7 @@
    "id": "AI-RENDER-NANO-BANANA-PRO",
    "asset_kind": "image_generation_model",
    "description": "nano-banana-pro image generation model (Gemini 3 Pro Image backend), used for district master plans and base raster overlays.",
-   "license": "Same as gpt-image-2 — community-display-only, concept rendering, no third-party IP embedded.",
+   "license": "User-authorized generation output for this submission; community-display-only concept rendering. Prompts documented per file; no third-party IP embedded. Same terms as gpt-image-2.",
    "verification": "Used for area-zhongzhi-masterplan.png, area-origin-masterplan.png, area-dazhongsi-dazhongsi-masterplan.png, and c*.png concept renderings; each prompt documented."
   },
   {

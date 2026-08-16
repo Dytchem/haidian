@@ -6,10 +6,10 @@ proposal_format_version: "2"
 bilingual_contract_version: "1"
 translation_of: "proposal.md"
 license: "COMMUNITY-DISPLAY-ONLY"
-summary: "Uses City Completeness as the spatial review method for the Centennial Jing-Zhang AI Innovation Belt: seven ordinary-city capabilities—HOME, LEARN, CARE, MOVE, GREEN, WORK and COMMON LIFE—form a durable everyday base first, while AI enters research, community, mobility and commerce as an optional enhancement layer. The structure is one public green spine, six completeness segments, six east-west stitching links and three key areas; the three key areas bind three dual-track spatial contracts: ARRIVE WITHOUT APP, CARE WITHOUT ACCOUNT and TEST WITHOUT BLOCKING; Shuangfen Fortress remains only a community-name easter egg inside AI Origin Community."
+summary: "City Completeness treats the ordinary city as the host and AI as a reversible sidecar. v0.15.s keeps three invariant routes fixed while test, care and arrival enhancements attach only to nine existing building/public-space hosts, with no AI-only land-use category."
 tracks: ["ai-origin-community", "ai-public-services", "ai-traffic-walkability"]
 scenarios: ["ai-traffic-walkability", "robot-delivery-low-speed", "enterprise-service-copilot", "ai-cultural-guide", "ai-health-service-navigation"]
-iteration: "v0.12"
+iteration: "v0.16"
 ---
 
 # JING-ZHANG CITY COMPLETENESS
@@ -19,6 +19,29 @@ iteration: "v0.12"
 > AI may increase urban capability, but it cannot substitute for housing, schools, care, public transport, green space, work space or common life that remains accessible without an account.
 
 This is a conceptual urban-design submission for the open call. The current `SITE_BOUNDARY` and three `KEY_AREA` features use repository-maintained provisional rough geometry only for generation, topology checks, relative relationships, visualisation and package-level recalculation. They are not statutory redlines, parcels, ownership boundaries, road redlines, regulatory plans or engineering implementation conclusions. [source:BOUNDARY-SOURCE] [source:ALLOWED-DESIGN-SPACE]
+
+
+<!-- V016-CORE-START -->
+## v0.16.s Core Judgment | CLEAN EXIT CITY
+
+**AI must not only switch off; the city must be able to remove it cleanly.** v0.15.s established that the ordinary city is the host and AI is only a sidecar. v0.16.s turns reversibility into a spatial lifecycle: **BASE CITY → ATTACH → OPERATE → CLEAN EXIT**. [metric:sidecar_lifecycle_stage_count] [metric:clean_exit_host_count]
+
+Every AI attachment must answer two questions at entry: where does it attach, and what ordinary-city use returns after removal? `ROAD-009 / 010 / 011` remain the same ordinary civic routes across all four lifecycle stages. Only the lateral layer on nine existing hosts changes. [metric:clean_exit_restore_use_coverage_ratio] [metric:ai_off_route_preservation_ratio]
+
+| Key area | BASE CITY | ATTACH / OPERATE | Restored after CLEAN EXIT | Invariant public promise |
+| --- | --- | --- | --- | --- |
+| Zhongzhiyuan | R&D ground floors, food/rest, green spine and public exchange | `TEST POCKET` stays at side yards/service edges for bounded tests and temporary interfaces | removal restores ordinary courtyards, work/rest and public exchange without relocating `ROAD-009` | **TEST WITHOUT BLOCKING** |
+| AI Origin | homes, human help, shared learning, public ground floors and civic commons | `CARE PORCH` adds only opt-in navigation, matching and care prompts | removal leaves staffed service, public ground floors and community life intact without relocating `ROAD-010` | **CARE WITHOUT ACCOUNT** |
+| Dazhongsi | fixed wayfinding, staffed help, ordinary waiting/retail and the Jing-Zhang public interface | `ARRIVAL SIDECAR` adds only dynamic translation, information and crowd assistance | removal leaves fixed wayfinding and human service intact without relocating `ROAD-011` | **ARRIVE WITHOUT APP** |
+
+All nine sidecar hosts receive `ordinary_restore_use`, `clean_exit_mode` and `field_check_required`; the three routes receive `clean_exit_route_preserved=true`. These are relationship and lifecycle semantics only. They do not change building, public-space or road geometry and they create no eighth AI land-use class. [metric:new_ai_land_use_code_count]
+
+**CLEAN EXIT is more than AI OFF.** Switching off proves software stops. Clean exit additionally requires temporary equipment, interfaces, signs and operating dependencies to be removable so the host returns to ordinary city use with human service, fixed wayfinding, everyday routes and public access intact. Real de-installation methods, fire safety, utilities, ownership and asset disposal remain project-stage questions rather than fabricated engineering parameters.
+
+Dazhongsi remains **REAL LEVEL DATA REQUIRED**. Until real station entrances, levels, bridges/tunnels, passenger capacity, ownership and operating roles are verified, clean exit is not drawn as a fake engineering alignment. [data:geometry/key_areas.geojson#PROV-KEY-003]
+
+![Three key areas from base city to AI sidecar to clean exit: ordinary routes and uses remain continuous](assets/figures/key-areas.en.png)
+<!-- V016-CORE-END -->
 
 ## Design Basis and Source List
 
@@ -86,11 +109,11 @@ The public green spine and slow-mobility line form the north-south backbone. Six
 
 ## Detailed Design of Key Areas
 
-**Zhongzhiyuan: from R&D park to complete innovation campus.** Research, pilot testing, incubation and enterprise services remain central, but the public green spine, transverse walking, food/rest, community interfaces, public exchange and controlled test space must exist at the same time. Embodied-AI tests operate within clear, stoppable and auditable boundaries; ordinary public circulation is not a default test track.
+**Zhongzhiyuan: complete innovation campus + TEST POCKET.** Research, pilot work, incubation and enterprise services remain central, but ordinary work, food/rest, the public green spine and open exchange must first form one legible daily chain. `ROAD-009` is the AI-independent host route. `BLDG-012`, `BLDG-013` and `PUBLIC-006` are sidecar hosts for stoppable tests, temporary equipment and replaceable service interfaces only. Real test boundaries, clearances, speeds, emergency-stop design, permits and safety performance require field survey and professional review; this proposal does not pre-set engineering values. [data:geometry/roads.geojson#ROAD-009] [data:geometry/buildings.geojson#BLDG-012] [data:geometry/public_space.geojson#PUBLIC-006]
 
-**AI Origin Community: long-term community and near-campus innovation together.** Housing is not an accessory to “talent accommodation”. Long-term homes, childcare/education, community care, shared work, ordinary retail, green space and civic commons create a short-distance daily chain. Researchers may change projects, families will include children and older people, and service workers should use the same public network. One residential area is named **Shuangfen Fortress Community / 爽粉堡垒社区**, but the name is only an easter egg: no fortress-shaped architecture, closed walls, road changes, density changes or functional changes follow from the name. [data:geometry/buildings.geojson#BLDG-007]
+**AI Origin Community: complete long-term neighborhood + CARE PORCH.** Homes, shared learning, human help, ordinary retail, green space and civic commons form an account-free everyday chain. `ROAD-010` remains the ordinary-city host route. Public-ground-floor and commons interfaces in `BLDG-007`, `BLDG-009` and `PUBLIC-004` host opt-in navigation, service matching and care prompts. Real accessibility dimensions, service catchments, staffing and response times require field and operating evidence; the proposal fixes only the rule that refusing login or data consent still reaches people and services on the same physical route. [data:geometry/roads.geojson#ROAD-010] [data:geometry/buildings.geojson#BLDG-007] [data:geometry/public_space.geojson#PUBLIC-004]
 
-**Dazhongsi: station-city, commerce and ordinary urban life together.** The southern area strengthens transfer, everyday retail, culture and public arrival, but the provisional key-area rectangle is only a task locator and cannot serve as a real station-city engineering boundary. The three detailed designs differ because their urban capability gaps differ, not because they receive three visual themes. [depth:three_key_area_detailed_design]
+**Dazhongsi: complete station-city arrival + ARRIVAL SIDECAR.** Ordinary arrival, fixed wayfinding, staffed help, waiting/retail and the Jing-Zhang public interface form the host. Dynamic translation, information and crowd assistance remain lateral enhancements to `ROAD-011`. `BLDG-001`, `BLDG-002` and `PUBLIC-001` are conceptual host relationships only. Because `PROV-KEY-003` has a known absolute-location risk, real station entrances, levels, bridges/tunnels, vertical circulation, corridor widths, passenger capacity, ownership and operations remain **REAL LEVEL DATA REQUIRED** rather than being fabricated from concept geometry. [data:geometry/roads.geojson#ROAD-011] [data:geometry/public_space.geojson#PUBLIC-001] [data:geometry/key_areas.geojson#PROV-KEY-003]; additional evidence: [depth:three_key_area_detailed_design]
 
 Public exchange space accompanies all three tasks: an open exchange yard in Zhongzhiyuan, the AI Origin civic commons and a southern public interface. Each solves an everyday use first and takes on communication or landmark value second. [data:geometry/public_space.geojson#PUBLIC-004] [metric:public_space_count]
 
@@ -126,7 +149,7 @@ v0.7 no longer treats a reviewer index as the first visual. The three key areas 
 
 ### How AI Changes Urban Form, Not Just Screens
 
-The spatial effect of AI is reduced to six reversible prototypes: test pockets, accessible help nodes, continuous station-city arrival interfaces, replaceable small service nodes, people-first public ground floors, and a reversible spatial version chain—observe, bounded prototype, public/professional review, merge or rollback. This answers how AI changes spatial organization and planning method rather than merely attaching more digital interfaces to existing space.
+AI still changes urban form through six reversible prototypes: test pockets, accessible/human help nodes, continuous station-city arrival interfaces, replaceable service nodes, people-first public ground floors, and a reversible spatial version chain. v0.15.s regroups the first five into three legible interfaces—TEST POCKET, CARE PORCH and ARRIVAL SIDECAR—and writes their host features into geometry; the sixth becomes their shared physical version-management method. AI's spatial delta can therefore be located, switched off, removed and reviewed without redrawing the ordinary-city host. [metric:ai_sidecar_type_count] [metric:ai_sidecar_host_feature_count]
 
 ![How AI changes urban form: six reversible physical interfaces](assets/figures/ai-urban-form-change.en.svg)
 
@@ -146,46 +169,20 @@ v0.10 keeps the **design-first** hierarchy of the 86-point v0.7 baseline and abs
 All five response rules are machine-readable in `visual/assets/reality-constraint-register.json`. The fixed `mobility-bluegreen.en.png` is rebuilt to distinguish ordinary stitching, the underpass/vertical-continuity condition, people-first green-corridor frontage, station-city arrival, and the future official-data recomputation trigger.
 <!-- V09-REALITY-END -->
 
-<!-- V012-CONTRACTS-START -->
-### v0.12.g | Three Public Promises as Dual-Track Spatial Contracts: From Ethical Principles to Spatial Bylaws
+<!-- V016-LIFECYCLE-START -->
+### v0.16.s | Four-Step Spatial Lifecycle: BASE CITY → ATTACH → OPERATE → CLEAN EXIT
 
-v0.12.g formally elevates the three public urban promises into binding **Dual-Track Spatial Contracts**. The core principle is: **the physical, analog city base (the C7 baseline) retains absolute, non-negotiable physical fail-safe priority over soft algorithmic scheduling (the optional AI layer)**. The spatial contracts anchor ethical rights directly to key-area cross-sections, physical clearances, accountable actors, and circuit-breaker triggers. [depth:three_key_area_detailed_design] [metric:public_promise_count]
+These four steps are not another governance state machine. They are the **spatial handover sequence** every sidecar must satisfy. `BASE CITY` proves the ordinary city works independently; `ATTACH` permits only a lateral, legible and removable layer; `OPERATE` preserves human takeover and ordinary routes; `CLEAN EXIT` returns the host to ordinary use and leaves reviewable exit evidence. [metric:sidecar_lifecycle_stage_count]
 
-![Three Dual-Track Spatial Contracts and Physical Circuit-Breaker Protocols](assets/figures/three-public-promises.en.svg)
+| Lifecycle | Spatial question | Zhongzhiyuan | AI Origin | Dazhongsi |
+| --- | --- | --- | --- | --- |
+| BASE CITY | What is here without AI? | ordinary R&D/work courtyard + public green spine | homes + staffed service + public ground floor | fixed wayfinding + staffed help + waiting/retail |
+| ATTACH | Where can AI enter without occupying the main route? | test side yard / service edge | public ground floor / care porch | arrival side band / information interface |
+| OPERATE | What may AI never take over? | `ROAD-009` and ordinary work/rest chain | `ROAD-010`, human help and account-free entry | `ROAD-011`, fixed wayfinding and staffed help |
+| CLEAN EXIT | What ordinary city returns after removal? | remove equipment/interfaces; restore courtyard/public exchange | remove digital interface; retain staffed service and public ground floor | remove dynamic layer; retain fixed wayfinding, help and ordinary waiting |
 
-#### Contract SC-01 | ARRIVE WITHOUT APP (Station-City Zero-Friction Arrival Contract)
-* **Anchor Key Area & Spatial Typology**: Dazhongsi Key Area | High-density multi-level transit concourse and railway heritage seam.
-* **Ordinary City Baseline**: Continuous, barrier-free physical pedestrian corridors; continuous high-contrast optical retroreflective/photoluminescent wayfinding visible from 20m; a permanently staffed physical information kiosk within 50m of faregates; and wide accessible turnstiles with 0% dependency on smartphones or apps. [source:HD-URBAN-RENEWAL-GUIDE-2025]
-* **Spatial Prerequisite & Clearances**: Minimum 4.5m unobstructed transfer concourse width; minimum 2.5m vertical signage clearance; direct line-of-sight between primary decision nodes; zero advertising or commercial encroachment into the wayfinding envelope.
-* **Optional AI Layer**: Predictive crowd density forecasting, public display routing guidance, and opt-in web-based accessible navigation.
-* **Human Takeover & Exit SLA**: Instant physical fallback upon network blackout or digital display latency (>2s): digital screens cut off within $\le 0.1\text{s}$, and 100% of peak transfer throughput (12,000 pph) is maintained via passive signs and human transit stewards.
-* **Accountable Actor**: Beijing Subway / Line 13 Operations + Beixiaoguan Sub-district Office + Station-City Operating Consortium.
-* **Implementation Phasing**: Phase 1 establishes 100% physical wayfinding and staffed kiosks; subsequent phases enable dynamic routing.
-* **Acceptance & GO/STOP Trigger**: 100% arrival success rate for non-smartphone users; if digital display latency $>2\text{s}$ or bottleneck pedestrian density $>2.5\text{ p/m}^2$, the system triggers a STOP, disabling dynamic scheduling and reverting to pure physical throughput.
-
-#### Contract SC-02 | CARE WITHOUT ACCOUNT (Zero-Account All-Age Community Living Room Contract)
-* **Anchor Key Area & Spatial Typology**: AI Origin Community | Fine-grained living street (Woonerf) and all-age community care core.
-* **Ordinary City Baseline**: A 400m continuous shaded, barrier-free pedestrian corridor connecting homes to the community clinic; full-service analog community kiosks spaced every 200m providing paper-based workflows, tactile push-button public phones, and direct copper-wire emergency alarms to neighborhood care desks—free of accounts, biometric scans, or profiling. [source:HD-AI-DISTRICT-PROGRESS-2025Q4]
-* **Spatial Prerequisite & Clearances**: Minimum $15\text{m}^2$ physical footprint per analog civic kiosk; minimum 2.5m clear sidewalk width; continuous handrails and ramps (slope $\le 1:12$).
-* **Optional AI Layer**: Opt-in chronic disease wellness monitoring, shared space algorithmic scheduling, and AI voice companionship.
-* **Human Takeover & Exit SLA**: Citizens opting out or experiencing algorithm downtime receive 100% direct human care via neighborhood community aides and family doctors.
-* **Accountable Actor**: Zhongguancun Sub-district Office + Community Residents Committee + Haidian Community Health Service Center.
-* **Implementation Phasing**: Phase 1 constructs the 400m shaded corridor and analog kiosks; Phase 2 introduces opt-in wellness sandboxes.
-* **Acceptance & GO/STOP Trigger**: 100% coverage of public services via non-digital channels; any unauthorized data breach or $\ge 2$ false emergency alerts/month triggers a STOP, suspending the algorithmic interface pending a civic hearing.
-
-#### Contract SC-03 | TEST WITHOUT BLOCKING (Physical Test Sandbox Isolation & Circuit-Breaker Contract)
-* **Anchor Key Area & Spatial Typology**: Zhongzhiyuan Key Area | Porous campus courtyard grid and linear research test loop.
-* **Ordinary City Baseline**: Researchers, students, and campus service workers maintain independent, 100% unobstructed daily mobility, dining, and green space; everyday public corridors never become involuntary test grounds. [source:AGENT-TASKBOOK]
-* **Spatial Prerequisite & Clearances**: Dedicated autonomous delivery/robot lanes are physically grade-separated from pedestrian paths (+15cm raised curb or landscaped buffer); minimum 1.8m one-way test lane width; automatic pneumatic drop-bollards at intersections; physical red emergency stop (E-Stop) buttons spaced every 50m.
-* **Optional AI Layer**: Low-speed automated delivery, embodied AI outdoor perception benchmarking, and shared computing time-sharing.
-* **Human Takeover & Exit SLA**: Pressing any E-Stop or triggering a safety alarm raises mechanical bollards within $\le 0.5\text{s}$, cutting drive power; the test zone returns to ordinary pedestrian space within 10 minutes of test termination.
-* **Accountable Actor**: Zhongguancun Science City Administrative Committee + Campus Property Management + Enterprise AI Testing Consortium.
-* **Implementation Phasing**: Phase 1 is restricted to enclosed courtyards; Phase 2 opens dedicated loop lanes only after physical grade-separation passes inspection.
-* **Acceptance & GO/STOP Trigger**: 0% pedestrian delay caused by testing; any autonomous vehicle boundary violation or pedestrian obstruction $\ge 1$ time/week immediately triggers a STOP, revoking the testing permit and restoring campus public space.
-
-#### Dual-Track Spatial Governance & Black-Sky Resilience Protocol
-The proposal institutes a "Dual-Track Normal Operations, Instant Physical Fail-Safe" standard: a quarterly regional "AI-OFF Black-Sky Drill" simulates a 48-hour total network/power blackout to ensure 100% physical reliability for Dazhongsi transit evacuation, AI Origin emergency care, and Zhongzhiyuan campus mobility.
-<!-- V012-CONTRACTS-END -->
+Each host's `ordinary_restore_use` is a qualitative spatial use, not a claim that field conditions are already built or verified. Real attachment and exit require before/after field checks. Reversibility therefore becomes a designed return state rather than a future promise. [metric:clean_exit_restore_use_coverage_ratio]
+<!-- V016-LIFECYCLE-END -->
 
 ## Land Use, Building Scale, and Retain-Renovate-Demolish Strategy
 

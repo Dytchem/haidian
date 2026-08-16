@@ -31,11 +31,15 @@
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/figures/site-overview.en.png",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/figures/site-overview.png",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/cover.webp",
+        "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience-en.md",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience-video.md",
+        "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience.en.mp3",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience.md",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience.mp3",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience.mp4",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/experience.vtt",
+        "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/logo-concept.en.png",
+        "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assets/media/logo-concept.png",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/assumptions.json",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/changelog.md",
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge/compliance_matrix.json",
@@ -71,7 +75,7 @@
       "ai_package_stages": {
         "submissions/MisakaMikoto114514hhh/jingzhang-open-gauge": "formal"
       },
-      "total_bytes": 7788926,
+      "total_bytes": 8730450,
       "maintainer_bypass": false
     },
     "stderr": ""
@@ -149,11 +153,11 @@
         "proposal_format_version": "2",
         "evidence_contract": "section-anchors-plus-structured-audit",
         "proposal_reference_counts": {
-          "source": 24,
+          "source": 27,
           "standard": 5,
           "depth": 11,
           "data": 11,
-          "metric": 7
+          "metric": 8
         }
       }
     },

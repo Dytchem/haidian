@@ -197,8 +197,36 @@ code {
 <p>分期范围为概念建议，须以正式实施政策和资金安排为准 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="geometry/phasing.geojson#PHASE-001" title="空间数据：geometry/phasing.geojson#PHASE-001">空间数据</sup> <sup class="evidence evidence-depth" data-evidence-kind="depth" data-evidence-value="phasing_implementation" title="深度：phasing_implementation">深度</sup>。</p>
 <h3>全球AI创新活动体系</h3>
 <p>本方案设计&quot;四季市民共创活动&quot;：春季&quot;开放数据黑客松&quot;（众智园）、夏季&quot;AI服务体验周&quot;（AI原点社区）、秋季&quot;企业数据共创日&quot;（大钟寺）、冬季&quot;数据公共带成果展&quot;（全线）。活动体系须与公共空间许可、活动安全和版权清权协调，不得写成已确定的政府安排 <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="agent-taskbook" title="来源：agent-taskbook">来源</sup>。</p>
+<h3>核心机制：数据回执（Data Receipt，本方案原创）</h3>
+<p>公共数据开放的通病是&quot;宣布开放了，但没人能追踪数据去了哪里、被谁用、用于什么、何时删除&quot;。本方案提出原创的<strong>数据回执机制</strong>：把每一次公共数据使用变成一张可审计的回执 [E:DATA-COMMONS-RECEIPT] <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="data-security-law" title="来源：data-security-law">来源</sup>。</p>
+<p><strong>回执要素（每次使用必填）：</strong></p>
+<ul>
+<li>数据集 ID（DS-xx）与数据提供方</li>
+<li>使用方类型（服务运营/开发者/研究/公众）</li>
+<li>使用目的（必须具体，不得&quot;数据分析&quot;等泛称）</li>
+<li>数据最小化确认（是否仅取所需字段）</li>
+<li>保留期限（天）与是否要求删除</li>
+<li><strong>具名人工复核人</strong>（数据合规官/安全官/无障碍顾问等）</li>
+<li>状态（开放/待定/关闭）与删除记录</li>
+</ul>
+<p><strong>12 个公共数据集的回执台账</strong>（完整见 <code>visual/assets/data-receipt-ledger.json</code>）：</p>
+<div class="proposal-table"><table><thead><tr><th>数据集</th><th>使用目的</th><th>保留期</th><th>人工复核人</th><th>删除要求</th></tr></thead><tbody><tr><td>公共空间开放度数据</td><td>共行网线路规划</td><td>90天</td><td>数据合规官</td><td>是</td></tr><tr><td>慢行流量聚合数据</td><td>驿站选址与调度</td><td>180天</td><td>数据合规官</td><td>是</td></tr><tr><td>文化遗产点位公开信息</td><td>文化导览生成</td><td>365天</td><td>遗产保护顾问</td><td>否</td></tr><tr><td>气象与空气质量公开数据</td><td>运营窗口判断</td><td>30天</td><td>安全官</td><td>是</td></tr><tr><td>无障碍设施普查数据</td><td>无障碍路线规划</td><td>180天</td><td>无障碍顾问</td><td>否</td></tr><tr><td>轨道站点客流聚合数据</td><td>地铁接驳调度</td><td>90天</td><td>数据合规官</td><td>是</td></tr><tr><td>公众反馈聚合统计</td><td>服务质量改进</td><td>180天</td><td>公众监督代表</td><td>是</td></tr></tbody></table></div>
+<p><strong>规则闭合验证。</strong> <code>run_receipt_tabletop.js</code> 对 12 回执 × 6 条规则分支（完整/缺目的/缺人工复核/缺保留期/删除缺失/关闭未删）共 72 个合成案例全部正确分类（48 阻断/12 可审计/12 标记），证明回执规则逻辑闭合——但仅证明分类正确，不构成数据授权、合规或实际使用证据，现场绩效仍为 null、状态 <code>not_authorized_not_run</code> <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/receipt-tabletop-evidence.json#blocked" title="空间数据：visual/assets/receipt-tabletop-evidence.json#blocked">空间数据</sup>。</p>
+<p><strong>与&quot;数据即公共产品&quot;的关系。</strong> 数据回执机制让&quot;公共产品&quot;名副其实：数据被使用就像公共物品被借出，必须有借据、有归还期、有责任人。台账公开（脱敏）接受公众与监管查阅，每个回执都有具名人工复核人——数据去向从&quot;没人知道&quot;变成&quot;每个人都能查&quot; <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="public-data-policy" title="来源：public-data-policy">来源</sup>。</p>
+<h3>数据对账：复式记账内化（本方案原创，v4）</h3>
+<p>数据回执解决了&quot;每次使用有记录&quot;，但单式记录只记使用方一侧。本方案从会计学移植<strong>复式记账与期末对账</strong>方法论：每笔数据使用必须成对记账——<strong>借</strong>（使用方获得数据）、<strong>贷</strong>（公共数据池记录这次使用），期末对账核平 [E:DATA-RECONCILIATION]。</p>
+<p><strong>三条对账规则：</strong></p>
+<ul>
+<li><strong>R1 成对记账</strong>：每笔数据使用必须借贷成对，借贷不平即标记差异。数据不是&quot;被拿走&quot;而是&quot;被借出且有记录&quot;。</li>
+<li><strong>R2 期末对账</strong>：季度末核对全部回执的借贷平衡、保留期与删除记录；差异须在下一对账周期前澄清。<strong>不能核平的回执是差异，不是已结记录。</strong></li>
+<li><strong>R3 结果公开</strong>：对账结果公开（脱敏），差异记录进入公共台账，接受公众与监管查阅。</li>
+</ul>
+<p><strong>无数据基线（负空间）。</strong> 无任何数据服务时，市民仍能通过人工窗口、纸面表格与社区网络办成基本服务。数据服务是可关闭的叠加层；对账确保其关闭时<strong>不留未结记录</strong>——就像关账前的清账，数据关闭前必须账目核平 <sup class="evidence evidence-data" data-evidence-kind="data" data-evidence-value="visual/assets/reconciliation-ledger.json#negative-baseline" title="空间数据：visual/assets/reconciliation-ledger.json#negative-baseline">空间数据</sup>。</p>
+<p><strong>12 个数据集的复式台账</strong>（完整见 <code>visual/assets/reconciliation-ledger.json</code>，借贷成对、季度核平）：</p>
+<div class="proposal-table"><table><thead><tr><th>数据集</th><th>借（使用方获得）</th><th>贷（公共池记录）</th><th>平衡</th></tr></thead><tbody><tr><td>公共空间开放度数据</td><td>服务运营方-线路规划</td><td>公共池-使用记录（90天/删）</td><td>✓</td></tr><tr><td>文化遗产点位公开信息</td><td>开发者-导览生成</td><td>公共池-使用记录（365天/留）</td><td>✓</td></tr><tr><td>公众反馈聚合统计</td><td>研究-质量改进</td><td>公共池-使用记录（180天/删）</td><td>✓</td></tr></tbody></table></div>
+<p>对账与回执的关系：回执是每一笔的记录，对账是全部记录的总账。单笔回执可能&quot;看似完整&quot;但整体借贷不平——对账就是抓出这种&quot;单笔完整、整体失衡&quot;的漏洞 <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="data-security-law" title="来源：data-security-law">来源</sup>。</p>
 <h3>开放数据政策路线图</h3>
-<p>建议建立分级分类的开放数据目录（公开/登记可用/受限可用），配套数据安全评估、AI服务登记公示和市民反馈机制。政策建议须遵循现行法律法规，仅作为概念建议，不构成政府审定结论或实施承诺 <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="GENERATIVE-AI-INTERIM-MEASURES" title="标准：GENERATIVE-AI-INTERIM-MEASURES">标准</sup> <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="data-security-law" title="来源：data-security-law">来源</sup>。</p>
+<p>建议建立分级分类的开放数据目录（公开/登记可用/受限可用），配套数据安全评估、AI服务登记公示和市民反馈机制；每一级开放均配数据回执，作为数据安全评估的落地工具。政策建议须遵循现行法律法规，仅作为概念建议，不构成政府审定结论或实施承诺 <sup class="evidence evidence-standard" data-evidence-kind="standard" data-evidence-value="GENERATIVE-AI-INTERIM-MEASURES" title="标准：GENERATIVE-AI-INTERIM-MEASURES">标准</sup> <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="data-security-law" title="来源：data-security-law">来源</sup>。</p>
 <h3>开发者社区运营机制</h3>
 <p>开发者社区以众智园共创中心为基地，通过开放数据沙箱、共创工具箱和成果发布厅运作。运营须明确开源协议、知识产权归属和数据使用边界 <sup class="evidence evidence-source" data-evidence-kind="source" data-evidence-value="agent-taskbook" title="来源：agent-taskbook">来源</sup>。</p>
 <h3>公共体验路线</h3>

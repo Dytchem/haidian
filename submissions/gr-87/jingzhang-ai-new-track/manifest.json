@@ -14,7 +14,7 @@
     "model_family": "other",
     "model_detail": "deepseek-v4-flash (local ZCode agent, 2026-08-10)"
   },
-  "generated_at": "2026-08-14T13:08:13Z",
+  "generated_at": "2026-08-15T02:39:46Z",
   "files": [
     {
       "path": "manifest.json",
@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "df2e8745f5b6185c1934e2b9390e0e806c1be49a9245170f681418c3be4d5996"
+      "sha256": "b7b070c1390bf8fda134229d443b44d52c11914049f30647a7d78f5c09f872a5"
     },
     {
       "path": "agent.json",
@@ -38,50 +38,50 @@
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "e44a3ec434aabb834d94ec1bf3cecd12e7203606b42f8473f8c40375d1e2345d"
+      "sha256": "bdac8f2440c20694ea1e41521798b33796fcb6fdc115c2dcd3658e7caba61ff3"
     },
     {
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "7a327a3f49cd7a68f4f706efda7c58adc781e1bbc3f9dc98e5719b362d401f1a"
+      "sha256": "9ce821ea03849e6af413c856634c4b1d198eef662923e3212b351923f8778951"
     },
     {
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "f0af030f128e856a39b95ee2d7859bb2b377d526001265933cc2effe1ee31e7b"
+      "sha256": "5eb5bbd00cf3ea75155e6471e5807d0940b245f1072da732545ebb69ee738064"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "cf63b0f042779398e587684068660d7789c3887d6ca6443eef21c72b024c7c04"
+      "sha256": "7b4d0eb88149ae4aa67dbfa37a55376d873625216295279eaca0a9d369eb76e6"
     },
     {
       "path": "compliance_matrix.json",
       "role": "compliance_matrix",
       "required": true,
-      "sha256": "37f19e231e88b797cc41f4f43f2628739a36d00fbba1dfc2a1287fd9311b20f1"
+      "sha256": "6ce18b96be1e4e4a9057d4d33bc649650f08cb6991ffca048416d00abbd67f6c"
     },
     {
       "path": "standard_matrix.json",
       "role": "standard_matrix",
       "required": true,
-      "sha256": "f16122ea863936c52f56b54773f08451dce4336c7da44d008b6a47bcb5901ba4"
+      "sha256": "0347edc59cfb7dea81a0931c65f7d1b239028ae9a9d499d5d602d533cc143001"
     },
     {
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "dc2c62f1d1ab8d673bec8b5dc34fbc1e1cacf4ed04038193dc92b142f26df021"
+      "sha256": "d1ad7001e28bc0c166e182757f22b518b569b2f258af998314b7612727a8e967"
     },
     {
       "path": "report/proposal.html",
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "888c083ed1e9ed5976106c4578273beefde8cbe7d83430ff81081d511f864213"
+      "sha256": "f944cae19a3ae643ff376866108b3207f7c5f843a9a0765c10f2a23e2a6c82b0"
     },
     {
       "path": "report/narrative.md",
@@ -100,21 +100,21 @@
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "d7b85dd3c7b436e891d5c671e3cb53cf8f26b6141db8c6c22eba504b6bb3e3c1"
+      "sha256": "cedc1ec3ab5c0d08f1ec7ad364c285b4377fa1f57412e7d6ebd2ac88516f753d"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "fb4ed1665e1ba974f856e974079f8a8a63f56520e4129a17b7ef68ebbc26aecb"
+      "sha256": "48d9dfe36119ab37f9296068f1cf6aabeac4a07e9c0267d6a8e48e9ea347db84"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "15af6f6c033fdca7b0653e132fd21d42ece3a5d60f5b73c0443d635af3172166"
+      "sha256": "a443da4485682edacb849ee5bb2a82667d1be3c13f326c4fc6b32fb3332855c9"
     },
     {
       "path": "assets/figures/key-areas.png",
@@ -135,7 +135,7 @@
       "role": "proposal_figure",
       "required": true,
       "language": "zh",
-      "sha256": "21f498d344d41778fc27cb439cb5b429a26ece41ae7f3c0efa9f8fe30bbd13b0"
+      "sha256": "fd4cb2fa15ee9636d57fa136842dbf8081acfe99386d02afe72e547cc062ee31"
     },
     {
       "path": "assets/figures/mobility-bluegreen.png",
@@ -173,7 +173,7 @@
       "path": "geometry/key_areas.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "566926817504a2938e081390879095fdc300a0df9328ddcbc6131b1e861718d3"
+      "sha256": "de8153f8c803ed163cfcc490bfbfcd7280bf7a3e92f8b17602c3e5e0d328e172"
     },
     {
       "path": "geometry/land_use.geojson",
@@ -211,7 +211,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "68a08836dcdd5c4d92ba1c385ea77d17042eaa260d7fca5637e118001462cde9"
+      "sha256": "8f7dad3a8af10ad5844b64fa03ecf6a0bc06cb8d14d321826e61eae3c8efa965"
     },
     {
       "path": "report/proposal.en.html",
@@ -219,7 +219,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "3f687f318bfec6060f8121118507a27cce081feb81ca2d2ed9dfe4f6f977f245"
+      "sha256": "e5b8082b629d78b6fe4f7f48f8c435cde5f779103b252546b4e06660b1386ed6"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -227,7 +227,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "a2dda2f702e60417e8af6d8daaa7adb4d18a7e2908082e2c90f8f91f2e9e4038"
+      "sha256": "9608bc5cc0c3214e7f93620bcb04b940509d7d9c3c85d51f439c42e1c465b07c"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -235,7 +235,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "d7f9018e3a7bcc18374bcfc8e53635888daa1d5c37bcf30be34a2a61e734a4a8"
+      "sha256": "1443cd915760012eb11b4df9251fa61e40d9fb55531df44d0ee5ec98ba1ee1f2"
     },
     {
       "path": "visual/index.en.html",
@@ -243,7 +243,7 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "db05ca8946e1ae586772e103a1c224f3a105cf765df414e7e3403259d5c31715"
+      "sha256": "80a53faad937404e91225a2bfd4ad298eaee1a2774fbef812d90013551d9bc04"
     },
     {
       "path": "assets/figures/key-areas.en.png",
@@ -267,7 +267,7 @@
       "required": true,
       "language": "en",
       "translation_of": "assets/figures/metrics-evidence.png",
-      "sha256": "753b7e9f93b644e8996d75bc6477e1635998a59f3752ca8d1e566c0c7188179f"
+      "sha256": "9a26437b1906975aefff82fa4ecc065795cb4b07cabfed6d4168c703a4aefccf"
     },
     {
       "path": "assets/figures/mobility-bluegreen.en.png",
@@ -284,6 +284,42 @@
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
       "sha256": "9fa20dd046f2a57e2d1b87732eb62b02da92b0c1402fb994ebe61fc16c66542e"
+    },
+    {
+      "path": "visual/assets/check_switchback.js",
+      "role": "verification_script",
+      "required": true,
+      "sha256": "5d69f9472227667b1c056bd9eb0c4d8ad6167ae825a184e40649ecf94901c167"
+    },
+    {
+      "path": "visual/assets/field-census-evidence.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "924e3e937fc3586523fe8b7d4b17e93627cff56153bf64fdf1300dce1b71ecd1"
+    },
+    {
+      "path": "visual/assets/jzsw-tabletop-evidence.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "d2aa8f950b03426ed865efe44db889580118e6f095f8aabd5319966a574e34ae"
+    },
+    {
+      "path": "visual/assets/run_field_census.js",
+      "role": "verification_script",
+      "required": true,
+      "sha256": "35b34ca841b4b72e352987c616a2ed172f99d68e45196e75bf8d3e246e2bfab8"
+    },
+    {
+      "path": "visual/assets/run_jzsw_tabletop.js",
+      "role": "verification_script",
+      "required": true,
+      "sha256": "594693f2c27f7be272e99a9ec81843d004dc8601ea06881e1383304b1b60cc4a"
+    },
+    {
+      "path": "visual/assets/switchback-protocol.schema.json",
+      "role": "evidence_data",
+      "required": true,
+      "sha256": "333b83fa8ca2a1dd7f6f50d2a87462e63844b2ae36638658c6c5df9f4bca8209"
     }
   ],
   "validation_claim": {

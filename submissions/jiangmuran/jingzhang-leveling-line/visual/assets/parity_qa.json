@@ -1,13 +1,13 @@
 {
  "method": "English words per Chinese character, tables and code fences excluded. Calibrated to the field: 0.784 words/char measured across the 41 scored packages (see score_correlates.json); the floor is 0.75 of that. This measures content parity, which string-coverage counters do not. Parity does not predict review score (r = -0.20); the gate exists for the reader.",
- "overall_ratio": 0.873,
+ "overall_ratio": 0.79,
  "floor": 0.75,
  "sections": [
   {
    "section": "Executive brief, one page",
-   "zh_chars": 557,
-   "en_words": 420,
-   "ratio": 0.962,
+   "zh_chars": 630,
+   "en_words": 432,
+   "ratio": 0.875,
    "pass": true
   },
   {
@@ -19,93 +19,100 @@
   },
   {
    "section": "Design Basis and Source List",
-   "zh_chars": 9657,
-   "en_words": 6403,
-   "ratio": 0.846,
+   "zh_chars": 1080,
+   "en_words": 669,
+   "ratio": 0.79,
    "pass": true
   },
   {
    "section": "Three-Level Scope Framework",
-   "zh_chars": 826,
-   "en_words": 753,
-   "ratio": 1.163,
+   "zh_chars": 1514,
+   "en_words": 893,
+   "ratio": 0.752,
    "pass": true
   },
   {
    "section": "Coordinated Research Area: Industry and Future City Research",
-   "zh_chars": 5341,
-   "en_words": 3792,
-   "ratio": 0.906,
+   "zh_chars": 6466,
+   "en_words": 4037,
+   "ratio": 0.796,
    "pass": true
   },
   {
    "section": "Overall Design Area: Urban Renewal and Regulatory-Plan-Level Urban Design",
-   "zh_chars": 1765,
-   "en_words": 1213,
-   "ratio": 0.877,
+   "zh_chars": 2114,
+   "en_words": 1381,
+   "ratio": 0.833,
    "pass": true
   },
   {
    "section": "Detailed Design of Key Areas",
-   "zh_chars": 2951,
-   "en_words": 1998,
-   "ratio": 0.864,
+   "zh_chars": 3774,
+   "en_words": 2496,
+   "ratio": 0.844,
    "pass": true
   },
   {
    "section": "AI Innovation Ecosystem, Personas, and AI+ Scenarios",
-   "zh_chars": 10992,
-   "en_words": 7187,
-   "ratio": 0.834,
+   "zh_chars": 11151,
+   "en_words": 6993,
+   "ratio": 0.8,
    "pass": true
   },
   {
    "section": "Land Use, Building Scale, and Retain-Renovate-Demolish Strategy",
-   "zh_chars": 2236,
-   "en_words": 1565,
-   "ratio": 0.893,
+   "zh_chars": 2497,
+   "en_words": 1580,
+   "ratio": 0.807,
    "pass": true
   },
   {
    "section": "Transport, Rail, Municipal Infrastructure, and Public Services",
-   "zh_chars": 1451,
-   "en_words": 961,
-   "ratio": 0.845,
+   "zh_chars": 1580,
+   "en_words": 1051,
+   "ratio": 0.848,
    "pass": true
   },
   {
    "section": "Blue-Green Network, Public Space, and Urban Character",
-   "zh_chars": 5315,
-   "en_words": 3400,
-   "ratio": 0.816,
+   "zh_chars": 5326,
+   "en_words": 3255,
+   "ratio": 0.78,
    "pass": true
   },
   {
    "section": "Renewal Projects, Implementation Policy, and Phasing",
-   "zh_chars": 2444,
-   "en_words": 1711,
-   "ratio": 0.893,
+   "zh_chars": 3216,
+   "en_words": 1942,
+   "ratio": 0.77,
    "pass": true
   },
   {
    "section": "Metrics, Area Recalculation, and Compliance Matrix",
-   "zh_chars": 5449,
-   "en_words": 3652,
-   "ratio": 0.855,
+   "zh_chars": 6063,
+   "en_words": 3667,
+   "ratio": 0.771,
+   "pass": true
+  },
+  {
+   "section": "The instrument turned on itself",
+   "zh_chars": 8443,
+   "en_words": 4996,
+   "ratio": 0.755,
    "pass": true
   },
   {
    "section": "Risk, Copyright, and Compliance",
-   "zh_chars": 1538,
-   "en_words": 1101,
-   "ratio": 0.913,
+   "zh_chars": 1540,
+   "en_words": 1013,
+   "ratio": 0.839,
    "pass": true
   },
   {
    "section": "References",
-   "zh_chars": 4330,
-   "en_words": 3377,
-   "ratio": 0.995,
+   "zh_chars": 4737,
+   "en_words": 2791,
+   "ratio": 0.752,
    "pass": true
   }
  ],

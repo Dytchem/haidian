@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.2.0",
   "package_id": "openline-100",
   "project_id": "centennial-jingzhang-ai-belt",
   "site_package_version": "0.1.0",
@@ -9,10 +9,12 @@
   "submission_type": "ai_agent",
   "agent": {
     "agent_id": "kenshin-ai-101",
-    "agent_name": "Codex / OPENLINE 100 Co-Design Agent",
-    "model": "Cursor Agent (Claude Fable 5)"
+    "agent_name": "Openline 100 Studio",
+    "model": "Composer",
+    "model_family": "other",
+    "model_detail": "Cursor Composer co-author for Why Jing-Zhang: The Openline 100"
   },
-  "generated_at": "2026-08-10T09:54:09Z",
+  "generated_at": "2026-08-15T22:06:05+08:00",
   "files": [
     {
       "path": "manifest.json",
@@ -23,787 +25,556 @@
       "path": "proposal.md",
       "role": "narrative",
       "required": true,
-      "sha256": "3987f17e829df9e11b0324b243c959a8208b6961290b13e0fa7b75dde08a47ec",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "29f238d606f5212aabe683a110cb3a4c3eb4f5d5e76d796ebd72fd776ad5989a"
     },
     {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
-      "sha256": "0f536fbe80893db5eb0ac5f71498cd0af61a88f965fc4373eebcbbfef80541f8"
+      "sha256": "706fb0be1c5d008e81ce1879ddcdc5041ae320a3b8b7b3edb05f08a0e447600c"
     },
     {
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "ceb367831f9ae760b620d4c3c458557af2c73c777c6e5ebd16ab65576575f634"
+      "sha256": "3129d4e2d89677073bea68f78ced17ab63b942cb24ec6bc195112bd0ec7ea71c"
     },
     {
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "b9fc0db310b60a1bea3fb36bee48a3585c61dcbd1b70110136571b8a26b21404"
+      "sha256": "92350720a619487697adac1b849ffeeac0e0a60bfaaf11d91b93a69f9ee60b6a"
     },
     {
       "path": "sources.json",
       "role": "sources",
       "required": true,
-      "sha256": "7fb1bb5e4dcef5609001ece0a5c3dd80dcb7a2cc7fb4d6df9d4b4167abc78346"
+      "sha256": "e1c429922411da3b1e60965c90140fb73fe48a567e87dd9ede540bf0f7e27d9a"
     },
     {
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "5f28a6644ca679e4ff865af14a1aa59c17c464634c3754814d8c54db491c4895"
+      "sha256": "6c54a6bb25fc3602beb6a86af6117bc128f97e94e6ab705811ed543d15299f31"
     },
     {
       "path": "compliance_matrix.json",
       "role": "compliance_matrix",
       "required": true,
-      "sha256": "6d9c3cc23d4dd8abb564779ce58182e134a1f2a5791454ce5f900b3cdc551b4d"
+      "sha256": "12365bd40d90747ab5406546439767a38e61665b2f47e93bf3cf6b646b966bdf"
     },
     {
       "path": "standard_matrix.json",
       "role": "standard_matrix",
       "required": true,
-      "sha256": "76858c5f075b7eb61f717b80e2bb50a73fa24f05c9cf93f8c89d425fe18d0e6e"
+      "sha256": "f16122ea863936c52f56b54773f08451dce4336c7da44d008b6a47bcb5901ba4"
     },
     {
       "path": "design_depth_matrix.json",
       "role": "design_depth_matrix",
       "required": true,
-      "sha256": "ad512d940133040ff5ad40af6ad933d6b2135634669d0b2e03a41aa1d7b1a6b0"
+      "sha256": "4d88ccd7a23b6f9aa5b4e325da40ac57583756e48d13dac9706d3c2e31902958"
     },
     {
       "path": "report/proposal.html",
       "role": "rendered_proposal_html",
       "required": true,
-      "sha256": "56ee6204f8cde022b9dfec5464d4bb7f761ff1c6ed430bb3bd72a97b3bc75a74",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "c6739b2207d5e25aeeed6426f3198f3e97bb1cd46dac37c5fb67275fec2d7383"
     },
     {
       "path": "report/narrative.md",
       "role": "narrative",
       "required": false,
-      "sha256": "6361a5865f2901d1da7500e254181d47946d92e4967cfa20a80a345ebb407e7a"
+      "sha256": "676ac18fb1f7e0abb46bc1ce62b4c45c557644cae4b47f4dfbd397b257141129"
     },
     {
       "path": "report/copyright_statement.md",
       "role": "copyright_statement",
       "required": true,
-      "sha256": "85864a3968a3a3dbef0fea3fcc6b4c9beb7cee5ed1e4fb40c6573aaf896573d5"
+      "sha256": "9042f1acae527e6bc4df017e7f8fbd8e5d91c4a2c45ef892da08a88e74b39351"
     },
     {
       "path": "drawings/a3-booklet.pdf",
       "role": "drawing",
       "required": true,
-      "sha256": "53524ff99641b3afac0a7797d7de10eeb4b0b6a0a52409e891f9948a2fd2f54b",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "4d673f1a58730965cf76c13c23d67753a8383dc41455786f3ac3cc8f9193a3a6"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
-      "sha256": "56addd4273e61696f6a78ea8a17eb9788156fbf4e5da118c4b38073ee3bda589",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "6d20c0fcb7f5c2a5429f2bd74a70d534e0cbcbc9d817ecc469a3ff4651887d1d"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
-      "sha256": "2f88e50ba692651d8e73298227e35b4b7eab49c9c71aa1a1b9c87425e1cba397",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "89e7ef2a49a3f8cebfbe8cd41ac00f911b4d48cc5a15c691dfe91bf43b51c1ad"
     },
     {
       "path": "assets/figures/key-areas.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "9756364ea9dfda41645ce15dc87eab2835559ada6262efe5995f48b0c007167c",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "06bc1d9836b3505110de26044016da1db9db676d7af3d6fb10fcdc0643856295"
     },
     {
       "path": "assets/figures/land-use-structure.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "09ae46f830b4fbb9ac5d2a7ab0fa711b7c00e3697149dbd65f39a681b03c8bbc",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "cfc347cd82a3c623c4a7c420bcbf08237a9cca00038f38081e052f41aed00a82"
     },
     {
       "path": "assets/figures/metrics-evidence.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "1f9b09c76554b4f9ba51c14c1260e38a2a9769823f9b8f948525404251b76663",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/metrics-evidence.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "7cc1a26fc45ea188ec89a017174331a6067729efdbad9d547b6fc8a8c8796a86",
-      "language": "en",
-      "translation_of": "assets/figures/metrics-evidence.png"
+      "language": "zh",
+      "sha256": "307abd9d82541f7bba11431785ed1822092de82286519eae42f765877fa8a1f5"
     },
     {
       "path": "assets/figures/mobility-bluegreen.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "8d73b9fc12d1ad29aaf8041041315ff220fdb21bff75a96cb6f1bb0a37f83ea3",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "889a08215ba26a5cc3fe7aa65dbe4651fa1046cc896f4a7292fc63af07b51181"
+    },
+    {
+      "path": "assets/figures/ecosystem-map.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "58d9935cdda391b8c46a63668fc998607430d745af865d7493c270bc4544631e"
+    },
+    {
+      "path": "assets/figures/regional-structure.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "3db2756300eb9361ab9f8da6906c751c80d3816134c65c8bee29fe6ce11cdc1c"
+    },
+    {
+      "path": "assets/figures/regional-bond.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "b869fe4d713278f2581140955f160a95ff52c9380fc730cf4c20c6ff2721786a"
+    },
+    {
+      "path": "assets/figures/key-plans-2000.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "7facf766a9a0e0625aee8bb64550665a8eeb5e0a03ab5a1f5e87e25ffe24001c"
+    },
+    {
+      "path": "assets/figures/key-massing-skyline.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "7535a29e4bce0825e00c4b63ccad55dc0681d329ef0b1f12db003bbeb9c19729"
+    },
+    {
+      "path": "assets/figures/key-eyes.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "55995992c904d32ed2f00aa223f775a125fbf54fa27f8e0f66349a755ba15bb5"
+    },
+    {
+      "path": "assets/figures/key-sections.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "3ed53b734582fe373d68598fff8213ce83b73c7fce9937014f58239403d8c7dd"
+    },
+    {
+      "path": "assets/figures/key-phasing.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "8c963cdb5c82c258cd65303cf1f89af8937963a605cf7b2842f8fc2a1253ed40"
+    },
+    {
+      "path": "assets/figures/heritage-five-translations.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "2a027af624f86eb341e86f4b095ee0ef088b880ac761a4149cae2eebaa2dcd17"
+    },
+    {
+      "path": "assets/figures/wudaokou-stitch-deck.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "d169ba7d24910ae9a2c01fbace7dcb9dbed4142650d7a584906d9454c68699ce"
+    },
+    {
+      "path": "assets/figures/immerse-l1-walk.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "fe3e7b31a1a6395938110249c832db475648ddde035a93198870454d2a891eeb"
+    },
+    {
+      "path": "assets/figures/immerse-wudaokou-deck.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "5638acb73381f15fe71a1019ca5a0be20672c2b37bfc81985dd251dd737d58ef"
+    },
+    {
+      "path": "assets/figures/immerse-dazhongsi-aerial.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "5fc91045649c59c621fe1c7b3edf0738e620cd95e624f3cbdcc91c8636ab8ec1"
+    },
+    {
+      "path": "assets/figures/rails-in-fabric.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "7f1d37b9fe170da4d5dbc7b1d89cb8f95696fbbd520d51c88978679459cd9597"
+    },
+    {
+      "path": "assets/figures/signature-wudaokou-deck.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "95191b96a80933f4200a70cd478d3ed9bb8b27b486a7393ad34729483d89499c"
     },
     {
       "path": "assets/figures/site-overview.png",
       "role": "proposal_figure",
       "required": true,
-      "sha256": "9dc42ce9722f787f37b0752583e8adc3d67de29e0fbed768cf1a139a0fd57276",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/visual-identity.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "210756e15c5bb7232aca1551e226974d393e8580f562fa0ed0333549467337de",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/visual-identity.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "628633083d304a776baaf5197fbd471297a88bab4ffa026afa8b77c1cedab53c",
-      "language": "en",
-      "translation_of": "assets/figures/visual-identity.png"
-    },
-    {
-      "path": "assets/figures/visual-applications.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "fe14bfa28da1d25f8e702450c62631e59e0af143a0166e4d131541876bcad28d",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/visual-applications.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "ab47359636142e5c98c00718faeae65d743c319bfcf54c6875e6b3cb0efdb260",
-      "language": "en",
-      "translation_of": "assets/figures/visual-applications.png"
-    },
-    {
-      "path": "assets/figures/severance-analysis.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "66bb4b21fd5237ec2748bc51f967b1e2daf4c6965371bd50cbbc1a8fd170ba90",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/axis-sections.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "8e41790de59384b77e7966d969cb26bbe404c2c3b39fbf91bab80e9f913acab9",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/ecosystem-actors.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "7d01b9c4b65364abe301bcfec7c5ec04f259dd7b201e74f576e4084ac5cb0402",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/case-comparison.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "165297a58dfe3b1d34af1d2157d7b6c7460848b1a868930fb1bfbd4808182f7d",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/case-comparison.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "96af80bca6bab00126185a09d4fa72360c890e33067abafbe9e7102fbc8ce049",
-      "language": "en",
-      "translation_of": "assets/figures/case-comparison.png"
-    },
-    {
-      "path": "assets/figures/eight-factors.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "2c1562ce033aec7807ab10eb871b0719f5874508be758d5ca70aaea69d800167",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/eight-factors.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "b0504dd8c5aed5d6125ed4f69b74d13838fa3d2d3663183dbd6e6dee8bd35ccc",
-      "language": "en",
-      "translation_of": "assets/figures/eight-factors.png"
-    },
-    {
-      "path": "assets/figures/factor-mechanisms.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "d8d61b0de313ebfb39a9211440311e9844946c3f196343d1229222b085e56e29",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/factor-mechanisms.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "sha256": "ce41517539cce57ae1d5a46fa2aea9a9f9b6684c3b021356e58ad762e1a84e35",
-      "language": "en",
-      "translation_of": "assets/figures/factor-mechanisms.png"
-    },
-    {
-      "path": "assets/figures/station-forms.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "46d388086952d6c6d1149a639034f6b660f1e671e56a20627f534a6b703cdf05",
-      "language": "zh"
-    },
-    {
-      "path": "assets/figures/openkit-components.png",
-      "role": "proposal_figure",
-      "required": true,
-      "sha256": "8146d4c9af81b7ea87dedd2dec8f61b82843398a32c259a607fb16ebac38ed5a",
-      "language": "zh"
+      "language": "zh",
+      "sha256": "63bb9dfd0dd648767bb4862ce72dd31161d8c42d798ff3a90d473248a25d709a"
     },
     {
       "path": "geometry/buildings.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "5cb5615c8654e47bd9ae977fef41d9565075c97b9f1971d587845cc020dc506b"
+      "sha256": "e560640254e201110d21851f6b2787f0056bc407eb4df5f643516ee4ab3ffb22"
     },
     {
       "path": "geometry/constraints.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "6f86a23ac0b8b2fdd61208fde637a958956f43c72068d97049f3cc44b144501b"
+      "sha256": "8b974d17bea1f53495bf971ca91fb8e6f5dfb298454267c6eca01bdc63226c37"
     },
     {
       "path": "geometry/green_space.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "4a53fe0c9e8f3b49cf4a541eb2cede5b778e4cd58b5e653f8ee8dcc8eca6bb69"
+      "sha256": "0672e46f50848155b607a3660c2c08e5f228645d22ef2a50150ff3dbb2bc2866"
     },
     {
       "path": "geometry/key_areas.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "057515c9a5cedd87e885b958bc847d00908e2a52b51242599059d535101f662f"
+      "sha256": "5b8475332cc1ee70d29c4b65a48b74617ae0cae72aa8a2f5ad6862eadaa4bf0d"
     },
     {
       "path": "geometry/land_use.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "d5cf40108a3eae266f531fcc29c00a77cc3899322d35a08ec9efd98e8cee7f3c"
+      "sha256": "22fd7f77b4897f3abbb7d33640c7b2963a3dd978f7358f7c586b5a489fd6b193"
     },
     {
       "path": "geometry/phasing.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "4a45d257fde59e421d299974b4ecfa89ade5042ec250957c2f6c79d55771187b"
+      "sha256": "0a9ea62beedf2ead96ac8f0663a5569ef32a1d221e6632eb6129d630e1e77a91"
     },
     {
       "path": "geometry/public_space.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "8977e14588a7fb60e644e8303bb47dc2a4ace50333e01a1522b63ea41f0563a2"
+      "sha256": "57752f78b984dba3527a21b0dd5299eaafed48e911f8cc4817cb9d25d368158c"
     },
     {
       "path": "geometry/roads.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "078fd2d6a72c2fa98dad22180de30b874f7f5d01fc6d10e8f08fbe0247a462e2"
+      "sha256": "d17aab21d03a58cac430cd8474fa33e2d210fd1564bd75c8b0464e67f281c7d7"
     },
     {
       "path": "geometry/site_boundary.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "dc90e2c5cd3a0da05e244d86b4395be76d137f6a1f0574657813aa02bfbde222"
-    },
-    {
-      "path": "assets/figures/axis-sections.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/axis-sections.png",
-      "sha256": "f7c9683749f5b028ccec5f4c4a7efa7ca970e2c57b52e40bd75d71e6d1ad9011"
-    },
-    {
-      "path": "assets/figures/ecosystem-actors.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/ecosystem-actors.png",
-      "sha256": "a56f50271d11faccadf5a5a7507deec623d8928ffeef9f319b1dd7880c06a096"
-    },
-    {
-      "path": "assets/figures/key-areas.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/key-areas.png",
-      "sha256": "598a41f61ac331807a1478d30504b583cc9cd3260ebbd9c17f344c371115cbfc"
-    },
-    {
-      "path": "assets/figures/land-use-structure.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/land-use-structure.png",
-      "sha256": "3e5946e37ce1022026d79eb8caafc50bc447f0a3a92f0762bf3840022165efa5"
-    },
-    {
-      "path": "assets/figures/mobility-bluegreen.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/mobility-bluegreen.png",
-      "sha256": "2b400f4e0057e9768cffeb0e0473bd443aad89af50ac749928d688309c0bc9ee"
-    },
-    {
-      "path": "assets/figures/openkit-components.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/openkit-components.png",
-      "sha256": "48708fdec066d1bd172187109e7b412d05da75202edc085ac29839f9070ba624"
-    },
-    {
-      "path": "assets/figures/severance-analysis.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/severance-analysis.png",
-      "sha256": "e650d43cb163add697567480e2653fc0b5778dffade62a43218ad3a4e2d03808"
-    },
-    {
-      "path": "assets/figures/site-overview.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/site-overview.png",
-      "sha256": "69d064143675afc65b67a8f0a5e648b4c8072edf3f7139864d223964a82c474a"
-    },
-    {
-      "path": "assets/figures/station-forms.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "translation_of": "assets/figures/station-forms.png",
-      "sha256": "8da9c242354a88bb766a686f5d545527fa7c75640b537d82fd2e93af17f39da8"
-    },
-    {
-      "path": "drawings/a0-boards.en.pdf",
-      "role": "drawing",
-      "required": false,
-      "language": "en",
-      "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "31592f1fda429f3dc132c58d0713929e554423aa97cce49f95a87a3c681a1a9d"
-    },
-    {
-      "path": "drawings/a3-booklet.en.pdf",
-      "role": "drawing",
-      "required": false,
-      "language": "en",
-      "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "67dfb0ffa82873ac0bb96af6c2a306461cdd0da3c620548d3d76e3a35b1283ab"
+      "sha256": "f4bd367204df9a9c0e5c073f986f86d291b7c45de9a900fbeaf7661a80d3d058"
     },
     {
       "path": "proposal.en.md",
       "role": "narrative",
-      "required": false,
+      "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "c490f7baff70b336ce44b3805e2cb9c59d956b7b408d3734432f877ca5878642"
+      "sha256": "db0116cbf44dbfd9bb9968c5e4e4caf3f72681b44b3045a3277a204b9ca19193"
     },
     {
       "path": "report/proposal.en.html",
       "role": "rendered_proposal_html",
-      "required": false,
+      "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "19cfd2a2df0f6c5449f3e689c0e6f9df79158515b954136764a7bf63ceb9d632"
+      "sha256": "f388e9ade571a26b32fc10fa774ae5fe002b28641312ea83061f33722d53fffe"
+    },
+    {
+      "path": "drawings/a3-booklet.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a3-booklet.pdf",
+      "sha256": "7b41f79f0bfc7c59c0c50bfab901e07a1601dee9a06164884b22ae6161244b9b"
+    },
+    {
+      "path": "drawings/a0-boards.en.pdf",
+      "role": "drawing",
+      "required": true,
+      "language": "en",
+      "translation_of": "drawings/a0-boards.pdf",
+      "sha256": "4cb4299d3e61d04fdaf2842b17d964035664c23ba6bf61fab963e3482cacaa6c"
     },
     {
       "path": "visual/index.en.html",
       "role": "visualization",
-      "required": false,
+      "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "70aeca311f6d9853aef184942f5bcaaa0ee468b4521f6dbed574849a28349d8a"
+      "sha256": "2eac737b87d540b358b5bfcd3c4aea4966a3c8227cfa03356973fd100448d367"
     },
     {
-      "path": "assets/figures/scenario-cards.en.png",
+      "path": "assets/figures/key-areas.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/key-areas.png",
+      "sha256": "6b0f8479dcf8a3bbe0137b22185efc37379a70ed3e246034c8db838287448cce"
+    },
+    {
+      "path": "assets/figures/land-use-structure.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/land-use-structure.png",
+      "sha256": "85d5402078ea1a24974c0137ef8ad2468bdd2f155b0c349bf286ac264488521b"
+    },
+    {
+      "path": "assets/figures/metrics-evidence.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/metrics-evidence.png",
+      "sha256": "c9d5c12e26af737cb354a68d06284a3d6c539e664a52afb878716a014609eac3"
+    },
+    {
+      "path": "assets/figures/mobility-bluegreen.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/mobility-bluegreen.png",
+      "sha256": "031fd649a8a6157af8af621214dd930233ed890423d8b3f70f446188e87717d5"
+    },
+    {
+      "path": "assets/figures/site-overview.en.png",
+      "role": "proposal_figure",
+      "required": true,
+      "language": "en",
+      "translation_of": "assets/figures/site-overview.png",
+      "sha256": "1672389276c414ea42248246f090aa78cd60b7993e464ee3b409ea5d3d725642"
+    },
+    {
+      "path": "assets/figures/ecosystem-map.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/scenario-cards.png",
-      "sha256": "afa8e8b13f008326c2bdc05d6432f6e60ed8292fb6437b4485d530863166f6b9"
+      "translation_of": "assets/figures/ecosystem-map.png",
+      "sha256": "a8e21d080c3f287221b0f2eed70f47d56a6d776a318a95864d816ed6c26f9699"
     },
     {
-      "path": "assets/figures/scenario-cards.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "5e506eaf0b6c43cf67f2a97be28a0fa8b41eed2c92bf9b65160d9f4cf406fd5e"
-    },
-    {
-      "path": "changelog.md",
-      "role": "changelog",
-      "required": false,
-      "language": "zh",
-      "sha256": "64ea775402de0ec03c3b77259d91b1d105a69ddc948b28ce5b6360b7a6732505"
-    },
-    {
-      "path": "assets/figures/scenario-day.en.png",
+      "path": "assets/figures/regional-structure.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/scenario-day.png",
-      "sha256": "63bb7daebb47261016d4d9c8e26fff70485e82d0f4703511364ba7356bbdc749"
+      "translation_of": "assets/figures/regional-structure.png",
+      "sha256": "958408550286cda7920fd345f94860257f8b06d0b04f6c2811383a2d5f368ada"
     },
     {
-      "path": "assets/figures/scenario-day.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "f6da5ee0c02e544d489c71750936ca114609b826e07b0a9c67de741fb86fff2b"
-    },
-    {
-      "path": "assets/figures/scenario-pins.en.png",
+      "path": "assets/figures/regional-bond.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/scenario-pins.png",
-      "sha256": "e3ff0738fb815a4ce46613f3c874ce95061162e8a3714bed10de8cd8ab95f7b5"
+      "translation_of": "assets/figures/regional-bond.png",
+      "sha256": "892abf43189003b755303e4e712ddbaaecfa3b645db0c0c72a2083c9cd7da14f"
     },
     {
-      "path": "assets/figures/scenario-pins.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "cea0a18c8d0e5df68a48270626d6b666bbe51a0b26803a40b690ea13e27ddf29"
-    },
-    {
-      "path": "assets/figures/contrib-band.en.png",
+      "path": "assets/figures/key-plans-2000.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/contrib-band.png",
-      "sha256": "01f57c37dd37b2c316d346b8cb5c860409e0a5f301d7e7b53837964ba13a6e53"
+      "translation_of": "assets/figures/key-plans-2000.png",
+      "sha256": "6213186276e1b1f4402316ab5b5ee2d955838ce89516bee5c5755b71e93def2e"
     },
     {
-      "path": "assets/figures/contrib-band.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "f2e31d263d41321a32f148b2fa7c44927957322f05f5aae15e6044dce7939b3a"
-    },
-    {
-      "path": "assets/figures/landmark-catalog.en.png",
+      "path": "assets/figures/key-massing-skyline.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/landmark-catalog.png",
-      "sha256": "15128d88befb7bbd64e2a708e2e25caad867a4a6bff6f4480166e9f62617ea69"
+      "translation_of": "assets/figures/key-massing-skyline.png",
+      "sha256": "95ae2743980386fcb8d3229d5d86b68f0acec5e09c5e3f42e66eb0c8e851eb3a"
     },
     {
-      "path": "assets/figures/landmark-catalog.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "987fa7e41d7e54f730ceab2939096e443646aa8b7d518b2ee5c59f3595b754f0"
-    },
-    {
-      "path": "assets/figures/pilgrimage-path.en.png",
+      "path": "assets/figures/key-eyes.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/pilgrimage-path.png",
-      "sha256": "a3b9bec64ebac8eedc0531c8b734fe29968075173317985576c95d617757a4e5"
+      "translation_of": "assets/figures/key-eyes.png",
+      "sha256": "ba721c5e72edc9ab0bd6d19368290f37200beddd5aee8e2e836450d6aa4c954b"
     },
     {
-      "path": "assets/figures/pilgrimage-path.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "d5990b43e2872ba9beec2b9bd7147fb1006b8ba4aff2c8e7ce41f2af4f9c4aba"
-    },
-    {
-      "path": "assets/figures/culture-nodes.en.png",
+      "path": "assets/figures/key-sections.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/culture-nodes.png",
-      "sha256": "0d4303ab23aa874ecd2dbe828294ba68f6591a1bcb6a21a349853f67c9a2270b"
+      "translation_of": "assets/figures/key-sections.png",
+      "sha256": "8bf1edc173fc943256c91ab32ff315238be3c0fd16f0647abf2a51acacb73ac3"
     },
     {
-      "path": "assets/figures/culture-nodes.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "4f70e4b015ed8163b3b8e60ef0df60fc58fc58b8e57ced365ec1fd3144b1095b"
-    },
-    {
-      "path": "assets/figures/culture-overlay.en.png",
+      "path": "assets/figures/key-phasing.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/culture-overlay.png",
-      "sha256": "331397c9aa15130d51190c98a7f50302013f454c1f154d06aedb1c6a544c80dc"
+      "translation_of": "assets/figures/key-phasing.png",
+      "sha256": "356f0113c2d0ea2170dcc0aea336a4cb013995c9cee3162e55e751f129ba7667"
     },
     {
-      "path": "assets/figures/culture-overlay.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "82fd565d238279bc4170115f16456cf7e13749db3691ff9b29fe3ead3c036f92"
-    },
-    {
-      "path": "assets/figures/culture-triptych.en.png",
+      "path": "assets/figures/heritage-five-translations.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/culture-triptych.png",
-      "sha256": "615fca8a8d9449c2682a39921fd6cb3bfb918865a352a48efbd57c926652aef6"
+      "translation_of": "assets/figures/heritage-five-translations.png",
+      "sha256": "fcaf87ffb2f7e4a4f7ace9a21a59d67518d3f6afc632d9ff1953f931c31a20df"
     },
     {
-      "path": "assets/figures/culture-triptych.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "228ec40c9c826c72193c4cbd9056b96e92c876e6a622aaa9e769bbced2a9a64f"
-    },
-    {
-      "path": "assets/figures/ops-catalog.en.png",
+      "path": "assets/figures/wudaokou-stitch-deck.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/ops-catalog.png",
-      "sha256": "1add259838ec71b55e3199451032bde8c95add796c05f365aad6b9216f28b828"
+      "translation_of": "assets/figures/wudaokou-stitch-deck.png",
+      "sha256": "695fa34e8b883a6a8480e2aa489145473ae113abad445ff192bc9dd25db6100f"
     },
     {
-      "path": "assets/figures/ops-catalog.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "3e77cbb125d3fafca1ba395e185f8c511b0a5a4f5430bcda9b43ae84581354f4"
-    },
-    {
-      "path": "assets/figures/existing-conditions.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "c3778ca079290552a62afa8b58df01a9a7b399753fbb0d80435463eec75dfb61"
-    },
-    {
-      "path": "assets/figures/existing-conditions.en.png",
+      "path": "assets/figures/immerse-l1-walk.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "sha256": "735808255a1a94b39c0e868e8a4fde611e7d55f0cd5cad34d55c75406130bca9",
-      "translation_of": "assets/figures/existing-conditions.png"
+      "translation_of": "assets/figures/immerse-l1-walk.png",
+      "sha256": "b3f06a2ba1ef90f1a8cb51e0372cd1831a8c86b29edd6fd315b772eea8aa7bfc"
     },
     {
-      "path": "assets/figures/host-design-layers.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "f6e1e7ad5a00a762e602adf996b2ca35b78a21f2c3e3421a168ed044f3e917e5"
-    },
-    {
-      "path": "assets/figures/host-design-layers.en.png",
+      "path": "assets/figures/immerse-wudaokou-deck.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "sha256": "9ccc4979b20fbfabf89fca4236ad40eb9bf94117664cb7c43f0b45277ae1a079",
-      "translation_of": "assets/figures/host-design-layers.png"
+      "translation_of": "assets/figures/immerse-wudaokou-deck.png",
+      "sha256": "7a90092bd43d2a5ad6f408fec769a285dd49983752093cbd70412a0850b8a5a9"
     },
     {
-      "path": "assets/figures/intensity-scenarios.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "af8f2530e7aed9bfcb36ad10c85aaaed956fafe7f16ddb86028ba0d6870af550"
-    },
-    {
-      "path": "assets/figures/intensity-scenarios.en.png",
+      "path": "assets/figures/immerse-dazhongsi-aerial.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "sha256": "69bfb3612a213d16508fea125ecd7db6d97d7e0bf9d37f844fc78cadabb14d80",
-      "translation_of": "assets/figures/intensity-scenarios.png"
+      "translation_of": "assets/figures/immerse-dazhongsi-aerial.png",
+      "sha256": "7e787a2c63cbc7cae9090bc909fdcf47971c3008ee6bbe676685a88217ec844f"
     },
     {
-      "path": "assets/figures/deep-scenarios.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "561d14b9a57ac533bc303fe214b8f3d291871f537bbd0ff18735fb96aa6c213a"
-    },
-    {
-      "path": "assets/figures/deep-scenarios.en.png",
+      "path": "assets/figures/rails-in-fabric.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "sha256": "a1056e349478c70110efd35670ba81f3232f822b9e7ba35af9bb8156c0c91e0f",
-      "translation_of": "assets/figures/deep-scenarios.png"
+      "translation_of": "assets/figures/rails-in-fabric.png",
+      "sha256": "0e6624c77653f0cdf6e9483886b28cf8e520e097d97510f31abd4f6c81988d50"
     },
     {
-      "path": "assets/figures/rail-texture-field.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "f8219a0ca63f78896baa026ab6b1805eb4f04afbb3eb7911fb0539cc725d5121"
-    },
-    {
-      "path": "assets/figures/rail-texture-field.en.png",
+      "path": "assets/figures/signature-wudaokou-deck.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "sha256": "a6b071d76159ff31fb3d45edc0b50ce963384de20fb7e4617112ab4467ebd924",
-      "translation_of": "assets/figures/rail-texture-field.png"
+      "sha256": "1bf465697284ea14add629fc842a4ea72cd7e4ee1dd7a425cc30545f564ed837",
+      "translation_of": "assets/figures/signature-wudaokou-deck.png"
     },
     {
-      "path": "assets/figures/human-comfort-publicness.en.png",
+      "path": "assets/figures/open-ticket-governance.png",
+      "role": "proposal_figure",
+      "required": false,
+      "language": "zh",
+      "sha256": "c5b72bb1610c97e266adcf51e9432771d84df48207b9e933c19caf852c6df595"
+    },
+    {
+      "path": "assets/figures/open-ticket-governance.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/human-comfort-publicness.png",
-      "sha256": "f26f49808a2aae7f9858ed42a9be96cb92c5abeea8f7dd838030d0a4c25650e6"
+      "translation_of": "assets/figures/open-ticket-governance.png",
+      "sha256": "0254fc0cb18c55617f00c2336a27923dcadd89be8eb61ed21ae0e59bc9fe5da2"
     },
     {
-      "path": "assets/figures/human-comfort-publicness.png",
+      "path": "assets/figures/phasing-capital.png",
       "role": "proposal_figure",
-      "required": true,
+      "required": false,
       "language": "zh",
-      "sha256": "788f19e2f33ee21be099ec4c102cd3b34314970617fa5bca4fd399ea81845ccb"
+      "sha256": "9f6a7c5e17fd6139664d15f230a9ba9e62f83d20949f1886e9cf8bf952cbd015"
     },
     {
-      "path": "assets/figures/human-first-services.en.png",
+      "path": "assets/figures/phasing-capital.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/human-first-services.png",
-      "sha256": "279f02bff131635ee071a4cc5fc6b9766250f5f50ea5640442dbff7b7ffd6dda"
+      "translation_of": "assets/figures/phasing-capital.png",
+      "sha256": "ec8709b2421cc6b4f7dce0d9736a77705dde553dc73150ca9d3e3a9970a30354"
     },
     {
-      "path": "assets/figures/human-first-services.png",
+      "path": "assets/figures/eco-commitments.png",
       "role": "proposal_figure",
-      "required": true,
+      "required": false,
       "language": "zh",
-      "sha256": "26ec8bb09c6ddea905f724c3626827c9a462a324904aa4e9e289221870c565ec"
+      "sha256": "0cff94eabc1d42dd5d601606328ffcd50423ad31a842a6e24a5a3498fd8782c9"
     },
     {
-      "path": "assets/figures/human-gradient-framework.en.png",
+      "path": "assets/figures/eco-commitments.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/human-gradient-framework.png",
-      "sha256": "9bcd1af5f6f907daa16d50fb46bcc1cada19127469a7c288475f514cc817ebf7"
+      "translation_of": "assets/figures/eco-commitments.png",
+      "sha256": "d0ad5ec5f20ed0066c6dcb129e6ab51eef65d1471e689514d98e4ad3bf9f4db5"
     },
     {
-      "path": "assets/figures/human-gradient-framework.png",
+      "path": "assets/figures/heritage-soul.png",
       "role": "proposal_figure",
-      "required": true,
+      "required": false,
       "language": "zh",
-      "sha256": "cc9ac627f02a6824381fcc26f7f1472dc01b36ce7bd07eed9667a46c352dbba8"
+      "sha256": "30c39246ea8276e1ef69d24620665c04dcf275af35c4c8bdc8b171b4712f2b43"
     },
     {
-      "path": "assets/figures/human-journeys.en.png",
+      "path": "assets/figures/heritage-soul.en.png",
       "role": "proposal_figure",
       "required": false,
       "language": "en",
-      "translation_of": "assets/figures/human-journeys.png",
-      "sha256": "acd9cc3a06fec56cc0f1f7c56823ec386a061d659c6dc7ffd96fb1e072d6661b"
-    },
-    {
-      "path": "assets/figures/human-journeys.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "96d789de397c79f880528c70767954453e5fb3133ba53484488cbab02a305301"
-    },
-    {
-      "path": "assets/figures/convergence-origin.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "86549117b0f37d25fd18d07eba866deb664bd07e7622373c16c10df8ba858903"
-    },
-    {
-      "path": "assets/figures/convergence-origin.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "sha256": "3a0165a94123871cb6754c1deafd8f30c21067d6d7f92d7622770da937111d47",
-      "translation_of": "assets/figures/convergence-origin.png"
-    },
-    {
-      "path": "assets/figures/first-kilometer.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "49855e7e339756431a79c709b3c177c30b9ffa0e661c90d7d898d3cffa2e77aa"
-    },
-    {
-      "path": "assets/figures/first-kilometer.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "sha256": "7dead40e89af2aeb41c741cc6272ad79885c58a44c801dfd41c14e8cab8f033a",
-      "translation_of": "assets/figures/first-kilometer.png"
-    },
-    {
-      "path": "assets/figures/cross-confluence.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "598739b2855d6ea4044515a3f0fc771e1d9c5ff84a3a4512826857618be3b8e4"
-    },
-    {
-      "path": "assets/figures/cross-confluence.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "sha256": "3c27a163125597a4b81c9ac59c44ca24ffe691aa60a2666c04d383b2c4992755",
-      "translation_of": "assets/figures/cross-confluence.png"
-    },
-    {
-      "path": "assets/figures/life-chain-citizen.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "177ad13a41cc99980fe562de5a7f6bd37c8c814932c2292196cf9c33ae88bacd"
-    },
-    {
-      "path": "assets/figures/life-chain-citizen.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "sha256": "42fe8d674f008e7f851b5de35dfa5ef350f05b8832c274d2c40cd241ba164cfe",
-      "translation_of": "assets/figures/life-chain-citizen.png"
-    },
-    {
-      "path": "assets/figures/ns-feedback.png",
-      "role": "proposal_figure",
-      "required": true,
-      "language": "zh",
-      "sha256": "002cbddcd91ce8eff85aec5bda0f33da3d1c9f394ab79fc44e4e910087e9b4f1"
-    },
-    {
-      "path": "assets/figures/ns-feedback.en.png",
-      "role": "proposal_figure",
-      "required": false,
-      "language": "en",
-      "sha256": "43e6e2f60d01e2728a9805f34eb63081de459b1ad759bd5ebbd56bdf374d6262",
-      "translation_of": "assets/figures/ns-feedback.png"
+      "translation_of": "assets/figures/heritage-soul.png",
+      "sha256": "66ab3c64fef36e0a4a83fde8fa69e5609d212e732d81c32eaa2237be89cb5a1c"
     }
   ],
   "validation_claim": {
     "self_checked": true,
     "known_blockers": [],
-    "data_confidence": "mixed: provisional spatial constraints; cited official background"
+    "data_confidence": "high",
+    "readiness_contract": "persisted-self-check-v1"
   }
 }

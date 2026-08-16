@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "41db836cc01803f20943c8533f166f9f4c896d49413632e1df980a56fac4816a"
+      "sha256": "0b2fe71df923718f38fef1b262f15a8563b4aabee74dfa251affe8760e1b83b2"
     },
     {
       "path": "agent.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "c6fd7bd3ee04ce139a49b2b17f05e578c8755a38e64c77218cb0c5f3e7771666"
+      "sha256": "5e847d0b171a05e6d1cbec17716ad58dca1ab6578f3f6a6dbd6642ad6e7d30a2"
     },
     {
       "path": "compliance_matrix.json",
@@ -81,7 +81,7 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "4b2124e6bbd30cbbcb4a8dbf746619ab763acb3ccbd2db3ee966997b24e576cf"
+      "sha256": "624cd3ef40a2283870a9b87df3c3bc6ebf69cd5de9702ecaf94037add0907cb4"
     },
     {
       "path": "report/narrative.md",
@@ -100,14 +100,14 @@
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "be97c5b7bf689432f1d9b17133c2fad5559b9043b65883a61ce3e6ab546daf1c"
+      "sha256": "ed827edfe90543f3fb15b2c25993245afc69878e70d3b3f1d8902812d20619eb"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "34c46090d6e0f815b02ded8945c75d184107a87b05e49e104e1ff0588ddc6c10"
+      "sha256": "909bc89fb228971b5b0298a78da4a2736f0d6fe2284a528237a76006ee2e0f0d"
     },
     {
       "path": "visual/index.html",
@@ -211,7 +211,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "378bab89ece4b8e3aed1ccb868fd66fcaddfd39619d4ff37d5cdb20b9e3219b5"
+      "sha256": "67f4e1a2bbbfbe77665fea49ac928333504d26ee51dc5135a5b4710888bb6cd4"
     },
     {
       "path": "report/proposal.en.html",
@@ -219,7 +219,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "b1a6202a8d4ca719275bd59b763b1f4eb2a2a44cc75e415fcfbd7557d0165a47"
+      "sha256": "463b52f5d6f182b52e6e57cab56ad3094b63e7f323bf548a8a03d6b615fc7175"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -227,7 +227,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "df8b57ca893698eb099a2121debdad207deffc16af15586b5dba1f02d4646022"
+      "sha256": "b274541329c6736bda4b5310a58f1941842d12b3456022571dea8c78c6ff4d9e"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -235,7 +235,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "65c1eb5438914d78748bab265b24e66403e506583c7bbfd7453d636b9418ceb0"
+      "sha256": "3be50fb99292d758aad09dc69339519762a5e96387d4e447c34a0d9ab78c7a3d"
     },
     {
       "path": "visual/index.en.html",
@@ -377,6 +377,213 @@
       "role": "transcript",
       "required": false,
       "sha256": "f90f7c90687559d3d6a923991cc7518c435e641f1e936334b7867576cfeed37c"
+    },
+    {
+      "path": "drawings/plan-01-location.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "90583fe92d9c4ae852310081a496d189414adde771dde6771c7ed2cc5b803191",
+      "title_zh": "区位与总体范围图",
+      "title_en": "Location & Overall Scope",
+      "description_zh": "矢量规划图则：区位与总体范围图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Location & Overall Scope (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-01-location.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "b57a45eee8e9abc351f5c7a585f796350a977b833417ab396d6c9ef930ce5015",
+      "title_zh": "区位与总体范围图",
+      "title_en": "Location & Overall Scope",
+      "description_zh": "矢量规划图则：区位与总体范围图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Location & Overall Scope (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-01-location.pdf"
+    },
+    {
+      "path": "drawings/plan-02-constraints.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "2a67db0f4ac305b58a5a0b7b9a9f1f786f77ca7d983bf08198ac6d61bb12d896",
+      "title_zh": "现状约束与既有网络图",
+      "title_en": "Existing Constraints & Networks",
+      "description_zh": "矢量规划图则：现状约束与既有网络图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Existing Constraints & Networks (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-02-constraints.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "773e7176940629077ba2efe069d0df5a654f4bde768bee745a61c02c953b003c",
+      "title_zh": "现状约束与既有网络图",
+      "title_en": "Existing Constraints & Networks",
+      "description_zh": "矢量规划图则：现状约束与既有网络图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Existing Constraints & Networks (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-02-constraints.pdf"
+    },
+    {
+      "path": "drawings/plan-03-landuse.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "71a2ae310feda106ad6ac7e822ff6611b0865489e0fa094d691ee48f99b3a6c4",
+      "title_zh": "用地规划图（GB 50137-2011）",
+      "title_en": "Land-Use Plan (GB 50137-2011)",
+      "description_zh": "矢量规划图则：用地规划图（GB 50137-2011）（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Land-Use Plan (GB 50137-2011) (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-03-landuse.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "15fe0afd3ff22be1e0c935d1bc39bc7652d50b0a7f6bb10cf79da71392bbba2d",
+      "title_zh": "用地规划图（GB 50137-2011）",
+      "title_en": "Land-Use Plan (GB 50137-2011)",
+      "description_zh": "矢量规划图则：用地规划图（GB 50137-2011）（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Land-Use Plan (GB 50137-2011) (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-03-landuse.pdf"
+    },
+    {
+      "path": "drawings/plan-04-structure.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "79b82ea3872517e107b4d36d90b138c26cee97ef163a6231c42ab55c2c7b1636",
+      "title_zh": "空间结构图",
+      "title_en": "Spatial Structure",
+      "description_zh": "矢量规划图则：空间结构图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Spatial Structure (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-04-structure.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "ea641e7553fa56a67bc4d6b954693fc16cfbc9ef8ffe315ab2ec403723a2b2c3",
+      "title_zh": "空间结构图",
+      "title_en": "Spatial Structure",
+      "description_zh": "矢量规划图则：空间结构图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Spatial Structure (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-04-structure.pdf"
+    },
+    {
+      "path": "drawings/plan-05-keyareas.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "222322db6616c2b85b7ba3938facf94258a0e666c9d3addad138f7aeb9649cf1",
+      "title_zh": "三处重点区总平面图",
+      "title_en": "Three Key Areas Site Plans",
+      "description_zh": "矢量规划图则：三处重点区总平面图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Three Key Areas Site Plans (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-05-keyareas.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "eaf471d33e151a8349dd6a3a8fee591be66bf5baad4a5a16e9427578b55aca01",
+      "title_zh": "三处重点区总平面图",
+      "title_en": "Three Key Areas Site Plans",
+      "description_zh": "矢量规划图则：三处重点区总平面图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Three Key Areas Site Plans (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-05-keyareas.pdf"
+    },
+    {
+      "path": "drawings/plan-06-green-public.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "3d00d33bbc09ab9853c67a4dfc985064e21197f0d3486e5f0fde0c2b47b7f889",
+      "title_zh": "绿地与公共空间系统图",
+      "title_en": "Green & Public Space System",
+      "description_zh": "矢量规划图则：绿地与公共空间系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Green & Public Space System (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-06-green-public.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "b3e4826c1bc739e732ca30cea1b982b8a666dd9dae37bc3cbefef3de1c18a69e",
+      "title_zh": "绿地与公共空间系统图",
+      "title_en": "Green & Public Space System",
+      "description_zh": "矢量规划图则：绿地与公共空间系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Green & Public Space System (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-06-green-public.pdf"
+    },
+    {
+      "path": "drawings/plan-07-mobility.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "835e8658cc99c4b478e85c9700f0e413546d15dd2e3d747187b93378965282cd",
+      "title_zh": "交通与慢行系统图",
+      "title_en": "Mobility & Slow-Traffic System",
+      "description_zh": "矢量规划图则：交通与慢行系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Mobility & Slow-Traffic System (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-07-mobility.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "f10cf971a532e96926d2f7e547cccff5b07b0af5a635ef769a5115c018ec3c80",
+      "title_zh": "交通与慢行系统图",
+      "title_en": "Mobility & Slow-Traffic System",
+      "description_zh": "矢量规划图则：交通与慢行系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Mobility & Slow-Traffic System (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-07-mobility.pdf"
+    },
+    {
+      "path": "drawings/plan-08-phasing.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "0e2e9b52385dfefca9a861ad4a15da8898fc0445a050d871e76cddb8b7a5c1a0",
+      "title_zh": "分期实施图",
+      "title_en": "Phased Implementation",
+      "description_zh": "矢量规划图则：分期实施图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Phased Implementation (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-08-phasing.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "746c9cc02b9945eaf384b5e24ce8b77c06abdef11d51abd3e165f9125a0b004b",
+      "title_zh": "分期实施图",
+      "title_en": "Phased Implementation",
+      "description_zh": "矢量规划图则：分期实施图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Phased Implementation (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-08-phasing.pdf"
+    },
+    {
+      "path": "drawings/plan-09-blue-green.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "zh",
+      "sha256": "79c54a8013c33535b885c28ed6a9477b3569fd3db3bbfb68c3bd3fdb164cdc94",
+      "title_zh": "蓝绿风貌系统图",
+      "title_en": "Blue-Green Landscape System",
+      "description_zh": "矢量规划图则：蓝绿风貌系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Blue-Green Landscape System (title/legend/north arrow/scale bar/provisional boundary/source notes)"
+    },
+    {
+      "path": "drawings/plan-09-blue-green.en.pdf",
+      "role": "drawing",
+      "required": false,
+      "language": "en",
+      "sha256": "624b3123ee17d293adf340a6380fbe6b7a2d7afd5691d2f8c1beb30769a02863",
+      "title_zh": "蓝绿风貌系统图",
+      "title_en": "Blue-Green Landscape System",
+      "description_zh": "矢量规划图则：蓝绿风貌系统图（含图名/图例/指北针/比例尺/临时边界/来源注记）",
+      "description_en": "Vector planning sheet: Blue-Green Landscape System (title/legend/north arrow/scale bar/provisional boundary/source notes)",
+      "translation_of": "drawings/plan-09-blue-green.pdf"
     }
   ],
   "validation_claim": {

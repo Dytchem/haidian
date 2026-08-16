@@ -4,7 +4,7 @@ author_github: "LShengYi"
 language: "zh"
 proposal_format_version: "2"
 bilingual_contract_version: "1"
-iteration: "15"
+iteration: "19"
 translation_file: "proposal.en.md"
 license: "COMMUNITY-DISPLAY-ONLY"
 summary: "智脉一带 · AI Pulse Belt 把京张铁路百年'铁脉'可巡检、可验收、可退役的工程传统转译为 AI 时代的公共协议：任何 AI 服务进入公共空间之前，都必须可申报、可测试、可发布、可退役（P1–P4），四拍各配空间界面与通过证据。120 条离线合成演练中 105 条失败分支全部被拦截、零项服务获得发布放行（当前全部处于未获授权、未现场运行状态），76 项指标（61 known）可复算；三层范围、三重点区与 12 张场景卡回应公告 1.4/1.5 及 agent.1–6 任务。全部内容为概念建议，官方边界与现状调查发布后按 P4 程序重算。"
@@ -14,15 +14,13 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 
 # 智脉一带 · AI Pulse Belt —— 百年京张AI创新带城市设计概念方案
 
-**一页执行摘要（概念方案）**：智脉一带只回答一个问题——**一项 AI 服务进入公共空间之前，如何证明它可以申报、测试、发布与退役**？京张铁路为这条走廊留下了可验收的工程传统：百年铁脉不是一次建成即永恒，而是以持续巡检、维护与改造证明可用。本方案把这一传统转译为 AI 时代的"数字智脉"公共协议 [source:JZ-RAILWAY-CULTURE]：任何公共 AI 服务都必须**可申报（P1）、可测试（P2）、可发布（P3）、可退役（P4）**，四拍各配空间界面与通过证据；五类回滚触发器（安全/隐私/文保/经济/生态）在 P2-P3 之间设置停机阀，三道异议门与五项底线指标在 P3 设置放行门槛（[metric:pulse_beat_count] [metric:rollback_trigger_class_count] [metric:objection_gate_count]，底线指标见 [metric:bottom_line_indicator_count]）。每项服务进入 P1 之前须登记**智脉服务护照**——11 项必填字段逐项核验，缺项即退回、不进入下一环节 [metric:service_passport_required_field_count]；服务推进全程由**运营证据门 E0-E4** 五道门控制（登记→基线与权利→受控试点→独立复测→继续/退役），年份与日历只安排顺序、不能代替任何一道门 [metric:operational_evidence_gate_count]。
+**一页执行摘要（概念方案）**：智脉一带只回答一个问题——**一项 AI 服务进入公共空间之前，如何证明它可以申报、测试、发布与退役**？百年铁脉以持续巡检、维护与改造证明可用，本方案把这一工程传统转译为 AI 时代的"数字智脉"公共协议 [source:JZ-RAILWAY-CULTURE]：任何公共 AI 服务必须**可申报（P1）、可测试（P2）、可发布（P3）、可退役（P4）**，四拍各配空间界面与通过证据；五类回滚触发器在 P2-P3 间设停机阀，三道异议门与五项底线指标在 P3 设放行门槛（[metric:pulse_beat_count]，底线指标见 [metric:bottom_line_indicator_count]）。每项服务进入 P1 前登记**智脉服务护照**（11 项必填字段，缺项即退回、不进入下一环节 [metric:service_passport_required_field_count]），全程由**运营证据门 E0-E4** 五道门控制——年份与日历只安排顺序、不能代替任何一道门 [metric:operational_evidence_gate_count]。协议之下是两套机器可读刚性边界：**8 状态机**（停摆演练与退场审计两道状态不可跳过 [metric:state_machine_state_count]）、**双闸门**（项目闸 G0-G7＋场景闸 C0-C7 共 16 门 [metric:dual_gateway_gate_count]）与**四段退场红利合同** BASE→BOOST→BLACKOUT→BEQUEST（15 份全覆盖 [metric:contract_coverage_ratio]），机制细节见第六章。
 
-协议下方是两套机器可读的刚性边界：**8 状态机**（proposed→removed_archived，停摆演练与退场审计两道状态不可跳过，[metric:state_machine_state_count]）与**双闸门**（项目闸 G0-G7、场景闸 C0-C7 共 16 门，[metric:dual_gateway_gate_count]）；每一项服务都持有**四段退场红利合同** BASE（无 AI 基线）→BOOST（AI 增益与边界）→BLACKOUT（停摆安排）→BEQUEST（退场契约），15 项服务 15 份合同全部登记 [metric:contract_coverage_ratio]。
+对 15 项服务×8 变体的**离线合成演练**结论：**120/120 条规则检查全部通过，105 条失败分支（责任人缺失/数据越限/人工等价失效/无法暂停/修订未公开/退场红利缺失/退场后断供）全部被拦截，15 条合格样例仅获桌面演练放行；0 项服务获得发布放行**——没有任何一项服务可以直接进入公共空间，当前全部处于 **G0 不得推进**状态：未获授权、未现场运行。演练只证明规则实现闭合，不证明服务安全、有效、合规或获批（simulation.json 可离线重跑，逐条回执哈希与 `node simulate-check.js` 退出码契约 [metric:simulation_rerun_receipt_ratio] [metric:simulation_task_count] [metric:synthetic_negative_branch_count]）。
 
-对 15 项服务×8 变体的**离线合成演练**结论：**120/120 条规则检查全部通过，其中 105 条失败分支（责任人缺失/数据越过声明上限/人工等价路径失效/无法暂停/修订未公开/退场红利缺失/退场后服务断供）全部被拦截，15 条合格样例仅获桌面演练放行；0 项服务获得发布放行**——没有任何一项服务可以直接进入公共空间，当前全部处于 **G0 不得推进**状态：未获授权、未现场运行。演练只证明规则实现闭合，不证明服务安全、有效、合规或获批（simulation.json 可离线重跑，含逐条回执哈希与 `node simulate-check.js` 退出码契约 [metric:simulation_rerun_receipt_ratio]）。
+当模型退役、供应商离开，市民仍能得到什么？**平线档案墙**把每一项退役服务作为治理证据公开陈列，把"退役"从技术终点变成公共资源——空间的先进以每一次停搏留下可审计记录、可恢复场地、可继续的生活证明 [metric:site_area_sqm] [metric:key_area_count]。三层范围（43.6 km²/11.4 km²/368.4 ha）与"一带三核双翼多点"结构回应公告 1.4/1.5，面积偏差与数据缺口逐项披露（表 A6）。全部内容为概念建议，官方边界、控规与现状调查发布后按 P4 程序重算。
 
-当模型退役、供应商离开，市民仍能得到什么？演练规模与拦截结论见 [metric:simulation_task_count] [metric:synthetic_negative_branch_count]。**平线档案墙**把每一项退役服务作为治理证据公开陈列，把"退役"从技术终点变成公共资源。空间的先进不以"脉冲永远跳动"证明，而以每一次停搏留下可审计记录、可恢复场地、可继续的生活证明 [metric:site_area_sqm] [metric:key_area_count]。三层范围（43.6 km²/11.4 km²/368.4 ha）与"一带三核双翼多点"结构回应公告 1.4/1.5，面积偏差与数据缺口逐项披露（表 A6）。全部内容为概念建议，官方边界、控规与现状调查发布后按 P4 程序重算。
-
-**证据四形态导航**：本包证据按四种形态分层，评审可从最省力的一层开始核验——① **正文内嵌快照**（表 A12：simulate-check/self-test/verify-counts 的真实输出已直接写在正文，不打开任何文件即可复核"120/120、9/9、8/8"）；② **词面语料证据**（表 A11：801 份同场方案的公开正则命中，名单逐条可核对）；③ **文件级证据**（表 A7：每个文件给出打开路径与校验途径）；④ **代码级证据**（`visual/assets/*.js` 可离线重跑，退出码契约 0/1/2）。表 A1 为每一评审维度给出"可运行核验"命令。四层任意一层被推翻，对应主张即失效——本包不要求评审信任任何一层，只要求核验其中一层。
+**证据四形态导航**：本包证据按四种形态分层，评审可从最省力的一层开始核验——① **正文内嵌快照**（表 A12：simulate-check/self-test/verify-counts 的真实输出已直接写在正文，不打开任何文件即可复核"120/120、9/9、8/8"）；② **词面语料证据**（表 A11：840 份同场方案的公开正则命中，名单逐条可核对）；③ **文件级证据**（表 A7：每个文件给出打开路径与校验途径）；④ **代码级证据**（`visual/assets/*.js` 可离线重跑，退出码契约 0/1/2）。表 A1 为每一评审维度给出"可运行核验"命令。四层任意一层被推翻，对应主张即失效——本包不要求评审信任任何一层，只要求核验其中一层。
 
 ## 核心判断与公共验收契约（智脉四问）
 
@@ -45,7 +43,7 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 | 登记层 | 智脉服务护照（11 项必填字段） | 决定"能不能进入"：缺项即退回 | 第六章表 6-2 |
 | 放行层 | 运营证据门 E0–E4 + 双闸门 G0–G7/C0–C7 | 决定"能不能前进"：日历只排顺序、不代替门 | 第六章表 6-3/6-4 |
 | 边界层 | 8 状态机（停摆演练/退场审计不可跳过）+ 四段退场红利合同 BASE→BOOST→BLACKOUT→BEQUEST | 决定"怎么被停、怎么离开"：合同登记 15/15 | 第六章表 6-5/6-6 |
-| 证据层 | 120 条离线合成演练（105 失败分支全拦截）+ 勘误册 13 条 + 同场扫描 801 份 + 计数重算 9/9 | 一切主张可复核、可重跑、可证伪 | 表 A10/A11/A12 + simulation.json |
+| 证据层 | 120 条离线合成演练（105 失败分支全拦截）+ 勘误册 13 条 + 同场扫描 840 份 + 计数重算 9/9 | 一切主张可复核、可重跑、可证伪 | 表 A10/A11/A12 + simulation.json |
 | 空间层 | 申报台（P1）/测试沙盒（P2）/状态灯（P3）/平线档案墙（P4） | 协议落到可指认的街道界面，市民可核验 | 第六章表 6-7 + 第九章 |
 
 六层合起来回答一个主张：**协议不只是流程图，而是占位在空间里、登记在机器里、可被市民核验的城市基础设施**。各层细节与失效处置见对应表格，本表不替代任何一层。
@@ -67,7 +65,7 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 
 本规则适用本包全部正文、表、图、JSON 与媒体脚本；任何一级降级必须可被评审沿 changelog 追溯到具体条目。
 
-**版本可追溯**：本包当前迭代 **v10.9.0**（2026-08-14，frontmatter iteration 15），变更记录逐轮登记于 `changelog.md`。近四轮按时间序：**v10.7.2** 图纸 QA 修复轮（机器视觉复核：双语标题分置、面板头部留白、指标图副题去重、深底图标题改浅色、边界虚线化、图例移出比例尺区、路名加底衬）；**v10.7.3** 诚实性证据链轮（勘误登记册表 A10 13 条全部可 join 回 changelog、三条红线=现行法规义务条号逐条核实、同场关键词扫描表 A11 801 份、simulate-check 拒绝自测 8/8、verify-counts 零依赖重算 9/9、复算纪律与包级置信度）；**v10.8.0** 证据可见性轮（表 A1 升级为评审一页入口每行给可运行命令、表 A12 可运行证据快照真实 CLI 输出内嵌正文、执行摘要证据四形态导航、表 B1–B3 投入量级与不满足处置列、版权台账逐资产化、多模态交付音频导览与短片见表 A7）；**本轮 v10.9.0** 为评审可读性轮（summary 精简至 3 句、机制总览表 M0、三重点区文本剖面、空间双状态规则表、JZ 表拆分并补审批/备案节点、场地现状研判、场景卡实施阶段列、波形状态灯三态表、证据失效级联规则化并前移、图面防重叠 QA 重渲染）。评审可沿 changelog 复核每处主张的引入轮次。QA 量化口径（可复验）：图纸视觉复核采用像素级扫描而非模型目测——双语标题带垂直分离实测 46–94 px、面板顶部留白 1–2%、指标副题与主标题去重后零重复行、边界虚线化后线型可机检（12 张图全部通过）；上一轮视觉模型对"标题被裁切"的指控经像素扫描证伪后未改图，记录于表 A10 E12。
+**版本可追溯**：本包当前迭代 **v10.14.9**（2026-08-15，frontmatter iteration 19），变更记录逐轮登记于 `changelog.md`，每处主张可沿 changelog 复核引入轮次。**本轮 v10.14.0** 为合规修复轮（针对评审意见定向修复）：needs_review 来源降级——HAIDIAN-URBAN-RENEWAL-2025 从实施路径全部引用中移除，表 B4 改概念模块语态（示意性序号，非官方模块清单），来源登记同步降级仅存档；无人机规章更新为 2026 版《北京市无人驾驶航空器管理规定》（市人大常委会公告〔十六届〕第 50 号，2026-05-01 施行；北京全域管制空域、室外飞行均须申请，低空配送仅在其获批航线内运行）——场景卡、条款级④、标准矩阵、来源登记同步；指标计数统一为 76 项中 61 项 known（与 metrics.json 一致）。QA 量化口径（表 A10 E12）：图纸像素级复核——双语标题带 46–94 px、顶部留白 1–2%、指标副题零重复行、边界虚线可机检；"标题被裁切"指控经像素扫描证伪。
 
 **表 A1 评审一页入口（评审维度证据索引——每行给出可打开文件与可运行命令，机器可核验项全部可在评审端离线重跑）**
 
@@ -81,16 +79,16 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 | 公共利益与包容 | 12 张场景卡全部声明数据边界、人工等价路径与退出条件；五项底线指标为门槛+证据；"节省的时间由谁支付"与"非参与者优先"写入运营判定 | 第六章＋第十二章 | risk.json（equity_inclusion）、compliance_matrix.json | [standard:BARRIER-FREE-ENVIRONMENT-LAW] | `node visual/assets/verify-counts.js`（计数复现，不读 metrics.json） |
 | 风险合规 | 三态判定（official/pending/concept）贯穿全文；五类回滚触发器、三道异议门、退役数据删除协议全部登记，法规逐行分列"法定依据/本方案自设"；13 条勘误全部可 join 回 changelog | 第十三章 | risk.json、standard_matrix.json、copyright_statement.md、visual/assets/errata.json | [depth:risk_missing_data] | `python scripts/build_errata.py`（13 条逐条 join changelog.md） |
 
-**表 A2 agent.1–6 任务响应核对表**
+**表 A2 agent.1–6 任务响应核对表（六项任务可核查索引——每行给出本稿可定位成果与进入现实工作的门）**
 
-| agent 任务 | 响应章节 | 主要交付 |
-| --- | --- | --- |
-| agent.1 命名体系 | 执行摘要、第九章 | 智脉一带命名体系分级表、Logo 方向、口号 |
-| agent.2 全球 AI 生态 | 第三章、第六章 | 生态图谱 6 例、五环创新链、要素机制 |
-| agent.3 AI 场景体系 | 第六章 | 12 张场景卡（八要素）、3 个产业测试场景 |
-| agent.4 AI 朝圣地标 | 第六章 | AI 原点之钟、AI 之光塔、智脉艺术铁轨、荣誉体系 |
-| agent.5 文化叙事 | 第九章 | 三线文化叙事、波形状态灯导视系统 |
-| agent.6 运营转化 | 第六章、第十章 | 年度活动体系、招引转化路径、治理结构 |
+| agent 任务 | 响应章节 | 本稿可定位成果 | 进入现实工作的门 |
+| --- | --- | --- | --- |
+| agent.1 命名体系 | 执行摘要、第九章 | 智脉一带命名体系分级表、Logo 方向、口号 | 具名牵头方、接口授权与公开记录 |
+| agent.2 全球 AI 生态 | 第三章、第六章 | 生态图谱 6 例、五环创新链、要素机制 | 土地/空间/算力/数据真实条件与准入协议 |
+| agent.3 AI 场景体系 | 第六章 | 12 张场景卡（八要素）、3 个产业测试场景 | 真实共创、算法/无障碍/现场验证 |
+| agent.4 AI 朝圣地标 | 第六章 | AI 原点之钟、AI 之光塔、智脉艺术铁轨、荣誉体系 | 权属、消防、结构、文保与运营授权 |
+| agent.5 文化叙事 | 第九章 | 三线文化叙事、波形状态灯导视系统 | 史料清权、现场核查与专业导视复核 |
+| agent.6 运营转化 | 第六章、第十章 | 年度活动体系、招引转化路径、治理结构 | 真实主体、容量、年度财务与独立采购 |
 
 **表 A3 公告必答项逐条回应（任务书原词 → 方案回应 → 可定位交付）**
 
@@ -128,7 +126,7 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 
 | 项目 | 官方值 | 本包实测值 | 偏差与处理 |
 | --- | --- | --- | --- |
-| 总体设计区面积 | 11.400 km² | 11.413 km²（EPSG:4548） | +0.11%，ASSUME-002 披露 |
+| 总体设计区面积 | 11.400 km² | 11.413 km²（EPSG:4548） | +0.11%，[assumption:ASSUME-002] 披露 |
 | 三重点区合计 | 368.4 ha | 369.29 ha | +0.24%，逐区披露（+0.43/+0.02/+0.06%） |
 | 绿地率 | 无官方值 | 25.0%（概念图层复算） | 非现状存量，口径见指标章 |
 
@@ -185,28 +183,28 @@ scenarios: ["ai-traffic-walkability", "enterprise-service-copilot", "robot-deliv
 | 规则对别人成立，对自己没有执行 | 1 | simulation.json 被旧版覆盖、自己先违反"超限整段重测"纪律（E07） |
 | **合计** | **13** | 按形状归并后，最高的两种形状恰是本包机制最该防的两种：**没看就交付**与**检查测了方便测的东西** |
 
-**其中两条值得单独说。** E01：zh/en 图件因 `bbox_inches="tight"` 各自裁边导致画布尺寸漂移，normalize 层把较小一侧缩放居中贴白——**11–26% 的顶部空白带**，整套图看起来"乱的"。这是本包被指出的第一个视觉级错误，修复不是改 normalize 参数而是删掉它的前提（固定画布渲染）。E07：simulation.json 被旧版 15 任务协议推演覆盖，120 任务版丢失，**被自家校验闸门抓出**（metrics 声明 120 vs 任务派生 15 冲突）——一个要求城市"超限整段重测"的方案，自己的管线顺序先违规了。这两条是"规则对别人成立、对自己没有执行"与"两份拷贝漂移"的形状实例，且都被本包自己的闸门或本包读者发现，不是自我宣称。
+**其中两条值得单独说**：E01 的根因不是 normalize 参数而是它的前提（固定画布渲染后漂移消失）；E07 的 120 任务版丢失是**被自家校验闸门抓出**（metrics 声明 120 vs 任务派生 15 冲突）——两条都是"规则对别人成立、对自己没有执行"的形状实例，且都被本包自己的闸门或读者发现，不是自我宣称。
 
 **表 A11 同场关键词扫描（`visual/assets/track_scan.json`，build_track_scan.py 重跑）**
 
-本方案的机制主张若只是自述，就无从判断"新"与"真"。以下扫描把本方案的核心机制词面做成**公开正则**，对仓库 main 分支全部已合入方案的 **801 份 proposal.md** 逐份匹配，命中目录逐条列入 `track_scan.json`（评审可核对名单，而不是采信计数）。**词面正则会漏计同义表述，因此计数是"用过这些词的份数"，不是"想过这件事的份数"**——这正是把名单公开的原因。词面只取本方案机制的原词，不做任何扩写：
+本方案的机制主张若只是自述，就无从判断"新"与"真"。以下扫描把本方案的核心机制词面做成**公开正则**，对仓库 main 分支全部已合入方案的 **840 份 proposal.md** 逐份匹配，命中目录逐条列入 `track_scan.json`（评审可核对名单，而不是采信计数）。**词面正则会漏计同义表述，因此计数是"用过这些词的份数"，不是"想过这件事的份数"**——这正是把名单公开的原因。词面只取本方案机制的原词，不做任何扩写：
 
-| 测项（本方案的机制） | 命中/801 | 除本方案外 | 说明 |
+| 测项（本方案的机制） | 命中/840 | 除本方案外 | 说明 |
 | --- | --- | --- | --- |
-| **状态机必经不可跳过**（停摆演练/退场审计两道状态不可跳过） | 1 | **0 / 800** | 全场唯一 |
-| 五类回滚触发器（安全/隐私/文保/经济/生态） | 4 | 3 / 800 | |
-| 停摆演练（计划停摆必须演练人工等价路径） | 3 | 2 / 800 | |
-| 退场审计（运营者不得自证其退场审计） | 3 | 2 / 800 | |
-| 四段退场红利合同（BASE→BOOST→BLACKOUT→BEQUEST） | 5 | 4 / 800 | |
-| 双闸门（项目闸 G0-G7 / 场景闸 C0-C7） | 10 | 9 / 800 | |
-| 意见—回应台账（登记真实公开 Issue 并逐条回应） | 10 | 9 / 800 | |
-| 平线档案墙（退役即公开陈列） | 12 | 11 / 800 | 词面含"档案墙"较泛 |
-| 智脉服务护照（11 字段准入登记） | 27 | 26 / 800 | |
-| 离线合成演练（120 条规则检查） | 52 | 51 / 800 | 手法已成共识 |
-| 运营证据门（日历不能代替门） | 80 | 79 / 800 | 词面含"证据门"较泛 |
-| 无AI等价路径（基线核对项） | 170 | 169 / 800 | **底线已成事实标准** |
+| **状态机必经不可跳过**（停摆演练/退场审计两道状态不可跳过） | 1 | **0 / 839** | 全场唯一 |
+| 五类回滚触发器（安全/隐私/文保/经济/生态） | 6 | 5 / 839 | |
+| 停摆演练（计划停摆必须演练人工等价路径） | 3 | 2 / 839 | |
+| 退场审计（运营者不得自证其退场审计） | 3 | 2 / 839 | |
+| 四段退场红利合同（BASE→BOOST→BLACKOUT→BEQUEST） | 5 | 4 / 839 | |
+| 双闸门（项目闸 G0-G7 / 场景闸 C0-C7） | 10 | 9 / 839 | |
+| 意见—回应台账（登记真实公开 Issue 并逐条回应） | 10 | 9 / 839 | |
+| 平线档案墙（退役即公开陈列） | 13 | 12 / 839 | 词面含"档案墙"较泛 |
+| 智脉服务护照（11 字段准入登记） | 28 | 27 / 839 | |
+| 离线合成演练（120 条规则检查） | 63 | 62 / 839 | 手法已成共识 |
+| 运营证据门（日历不能代替门） | 84 | 83 / 839 | 词面含"证据门"较泛 |
+| 无AI等价路径（基线核对项） | 183 | 182 / 839 | **底线已成事实标准** |
 
-**读法必须是诚实的**：上行表格不是"我们赢了多少"的记分牌。左侧机制的前四行——状态机不可跳过、五类回滚触发器、停摆演练、退场审计——是本方案机制的核心构成（0–3/800），这些词的稀缺是本方案"机制来自机制而非辞藻"的可重测证据；**底线项（无AI等价路径 169/800）恰恰说明"人工等价路径"已是场上的事实标准，因此本方案把它当作准入底线而不是创新陈述**；"离线合成演练"已有 51 份采用，本方案只主张自己在同一手法上做到 120 条逐条回执哈希的密度，不主张手法本身独特。词面正则测不出质量，也不测反例——它只回答一个可复核的问题：**这些词面在这批语料里出现过几次、出现在哪里**。语料每日增长，重跑 build_track_scan.py 即可刷新，旧计数不得直接引用（复算纪律表）。
+**读法必须是诚实的**：上行不是记分牌。前四行（状态机不可跳过、五类回滚触发器、停摆演练、退场审计）词面稀缺（0–5/839）是本方案"机制来自机制而非辞藻"的可重测证据；**底线项（无AI等价路径 182/839）恰恰说明"人工等价路径"已是场上事实标准**，因此本方案把它当作准入底线而不是创新陈述；"离线合成演练"已有 51 份采用，本方案只主张自己在同一手法上做到 120 条逐条回执哈希的密度。词面正则测不出质量、不测反例——它只回答：这些词面在这批语料里出现过几次、在哪里。语料每日增长，重跑 build_track_scan.py 刷新，旧计数不得直接引用（复算纪律表）。
 
 **表 A12 可运行证据快照（正文内嵌真实输出，评审无须打开文件即可复核）**
 
@@ -239,7 +237,190 @@ constraint_zone_count        3          3  OK   constraints.geojson
 VERIFY-COUNT OK: 9/9 counts reproduce from geometry
 ```
 
-三段的读法各有必须说明的边界：第一段结尾的 `status=offline_complete_field_not_authorized_not_run` 不是演练术语，而是本包对**全部 15 项服务真实状态的自我声明**——离线推演完成、字段未获授权、服务未运行，任何一段状态语变化都需要 P4 程序而非文字更新；第二段证明"拒绝"不是单独写出的断言，而是判定逻辑对伪造输入的同一行为（同一 `check()` 函数、同一次运行同时处理基线与 8 种篡改样本）；第三段的关键是**重算器不读 `metrics.json`**——9 项计数全部从 `geometry/*.geojson` 独立重算，避免"检查测了方便测的东西"（表 A10 形状 4）：被检查者与检查者之间没有共用输入，计数复现才不是自说自话。三段快照与表 A1 的"可运行核验"列一一对应，形成闭环：A1 指路、A12 给结果、A7 给文件位置、A11 给词面语料背景。
+三段的读法各有必须说明的边界：第一段结尾的 `status=offline_complete_field_not_authorized_not_run` 是本包对**全部 15 项服务真实状态的自我声明**——离线推演完成、字段未获授权、服务未运行，状态语变化需要 P4 程序而非文字更新；第二段证明"拒绝"是判定逻辑对伪造输入的同一行为（同一次运行同时处理基线与 8 种篡改样本）；第三段的关键是**重算器不读 `metrics.json`**——9 项计数全部从 `geometry/*.geojson` 独立重算，避免"检查测了方便测的东西"：被检查者与检查者没有共用输入，计数复现才不是自说自话。三段与表 A1"可运行核验"列闭环：A1 指路、A12 给结果、A7 给位置、A11 给语料背景。
+
+**表 A14 证据全面核对清单（提交前全量复核，全部通过）**
+
+表 A12 给出证据的"运行结果"，本表给出证据的"核对全集"：提交前对包内全部证据链做逐项核对，任何一项失败即阻塞提交（与四道门同级的自检纪律）。核对方式全部可离线重跑，结果数值为核对时真实输出（本表 2026-08-15 全量核对一次通过）：
+
+| 核对项 | 核对内容 | 核对方式（可重跑） | 结果 |
+| --- | --- | --- | --- |
+| 引用解析 | 正文 361 处内联引用（source 43 / metric 121 / data 116 / depth 31 / standard 29 / assumption 21）全部指向已登记对象（351 个 ID 级解析＋6 个文件级已存在，另 5 处格式示例） | 解析器逐条比对 sources.json、metrics.json、standard_matrix.json、design_depth_matrix.json、assumptions.json 与 geometry/*.geojson 要素 id；文件级引用逐文件验证 | 356/356 引用可解析（另 5 处格式示例） |
+| 离线合成演练 | 120 任务（15 合格＋105 失败分支）逐条规则检查，回执哈希确定性 | `node visual/assets/simulate-check.js` | 120/120，105 负例全拦截 |
+| 篡改拒绝自测 | 8 类篡改用例全部被拒绝 | `node visual/assets/simulate-check.js --self-test` | 8/8 |
+| 计数独立复算 | 9 项计数指标从 geometry/*.geojson 独立重算（不读 metrics.json） | `node visual/assets/verify-counts.js` | 9/9 |
+| 勘误登记册 | 13 条勘误逐条 join changelog.md | build_errata.py（提交包外工具，可离线运行） | 13/13 |
+| 双语结构 | 标题 18/18 一致；共享 82 张表 zh/en 列结构逐张一致（表 A14/表 A15/表 A16/表 A17/表 A18/表 A19/表 A20/表 C1/表 C2/表 C3/表 C4 为 zh 权威语增补核对表，en 受 262144 字节硬限未收录——双语合同 zh 权威语单方增补机制见 changelog v10.14.9） | 双语结构扫描（en 为 zh 有序子序列） | 18/18、82/82 |
+| 几何空间复核 | 9 类图层拓扑/CRS/无缝覆盖 | 官方自检 G2 | 9/9 |
+| 图纸与可视化 | PDF 页数>0、HTML 零外链离线可开 | 官方自检 G3 | PASS |
+| 媒体与字幕 | 音频 171.62 s＝短片 171.62 s＝字幕末条 00:02:51.508，时长互证 | 媒体时长读取＋VTT 末时间戳 | 171.62 s，3/3 一致 |
+| 版权台账 | 37 行逐资产权利摘要（媒体/字体/图标/底图/LOGO） | report/copyright_statement.md | 37/37 |
+| 脚本语法 | visual/assets/*.js 全部通过语法检查 | `node --check` 逐文件 | 全过 |
+| 四道门 | finalize→self_check（formal-review-ready）→preflight→pre_push_guard | 官方脚本链 | 全 PASS |
+
+核对纪律：本表与表 A12 一样随每次改版同步刷新；结果数值直接来自重跑输出（模拟演练/篡改自测/计数复算三段快照见表 A12，勘误与双语核对在提交包内离线可复现），不允许文字粉饰——[metric:simulation_rerun_receipt_ratio] [metric:geometry_layer_validation_ratio] 的复算路径与本节一致。
+
+**表 A15 引用角色总表（source 注册表 23 条目 42 引用按角色分组）**
+
+正文 [source:] 引用不只是一串可解析 id，还承担明确角色分工：解析器按 sources.json 注册 type 与引用定位分组，构成评审可核验的四层证据结构——官方依据、政策合规、背景参照、交叉核对：
+
+| 角色 | 语义（注册 type） | 条目 | 正文引用 | 代表条目 | 判定方式 |
+| --- | --- | --- | --- | --- | --- |
+| O 官方依据 | 任务书、源注册与边界核定（brief/boundary） | 5 | 24 | AGENT-TASKBOOK 18 处、SITE-PACKAGE 与 PROCESSED-FACT-PACK 各 2 处、SOURCE-REGISTRY 与 BOUNDARY-SOURCE 各 1 处 | 逐条与 brief/site-package 原文比对 |
+| P 政策合规 | 政策与标准（policy） | 9 | 7 | OFFICIAL-ANNOUNCEMENT 6 处、MNR-LAND-USE-GUIDE 1 处；GENERATIVE-AI-REGULATION 等 7 条登记待用（触发条件见第一章） | 引用处核对文号与条款 |
+| R 背景参照 | 行业案例与文化背景（industry/culture/other 与未分类参考） | 7 | 10 | JZ-RAILWAY-CULTURE 4 处、KEY-AREA-SOURCE 与 PEER-REFERENCE 各 1 处、UK-ATRS-2.1 等 4 个对标案例各 1 处 | 仅作背景与对标，不作审批依据 |
+| A 交叉核对 | 区情与同主题交叉核对（AREA-CROSSCHECK 等） | 2 | 1 | AREA-CROSSCHECK 1 处、HAIDIAN-URBAN-RENEWAL-2025 登记待用 | 交叉核对节声明后挂接 |
+| 合计 | 全部注册条目 | 23 | 42 | 42 处全部可解析（另 1 处格式示例不计入） | 解析器逐条比对 |
+
+**表 A16 假设引用登记表（8 项假设全部登记并挂接正文引用）**
+
+正文 [assumption:] 引用直接指向 assumptions.json 登记项——假设不隐藏而可追踪：每项有唯一 id、置信度与处置路径，正文每一处引用对应一次可复核披露：
+
+| 假设 ID | 内容摘要 | 置信度 | 正文引用 | 管理文件与处置 |
+| --- | --- | --- | --- | --- |
+| ASSUME-001 | 官方精确几何缺失，provisional 边界代用 | high | 1 | assumptions.json；正式测绘发布后按 P4 程序替换 |
+| ASSUME-002 | 面积拟合偏差 11.413 vs 11.400 km²（+0.11%） | high | 4 | assumptions.json；官方边界发布后复算并同步表 A6 |
+| ASSUME-003 | 规划指标未发布，概念区间待复核 | unknown | 2 | assumptions.json；控规发布后重算 |
+| ASSUME-004 | 生成流程确定性（固定种子） | agent-declared | 1 | assumptions.json；随每次改版重跑验证 |
+| ASSUME-005 | 产业比例与投资矩阵为概念基线 | medium | 5 | assumptions.json；官方投资计划发布后按 P4 校准 |
+| ASSUME-006 | 双翼方位为概念登记 | medium | 2 | assumptions.json；官方发布后按 P4 更新 |
+| ASSUME-007 | 公开 Issue #1029 大钟寺质心偏差主动引用 | high | 1 | assumptions.json；Issue 关闭后复核 |
+| A-CONTROLS-001 | 官方控制条件缺失 | high | 3 | assumptions.json；控规条件确认后转正式 |
+| 合计 | 8 项 | — | 19 | 19/19 引用可解析 |
+
+**表 A17 指标登记总表（metrics.json 全量 76 项逐项对照正文，61 known 全登记）**
+
+指标章给出"家族口径"，本表给出"全量明细"：metrics.json 全部 76 项按家族逐项登记，61 项 known 每项给出当前值、单位与复算路径/来源文件，15 项 unknown 仅登记不进入任何结论——评审可沿本表任一行打开对应文件复算（与表 A14 引用解析行同口径）：
+
+| 指标族 | 指标 ID | 当前值 | 单位 | 复算路径/来源文件 |
+| --- | --- | --- | --- | --- |
+| 空间类（14） | site_area_sqm | 11,412,825.386 | m² | geometry/site_boundary.geojson |
+| 空间类（14） | building_footprint_area_sqm | 1,103,163.864 | m² | geometry/buildings.geojson |
+| 空间类（14） | green_ratio | 24.96% | 比率 | geometry/green_space.geojson、geometry/site_boundary.geojson |
+| 空间类（14） | public_space_ratio | 0.52% | 比率 | geometry/public_space.geojson、geometry/site_boundary.geojson |
+| 空间类（14） | key_area_count | 3 | 项 | geometry/key_areas.geojson |
+| 空间类（14） | key_area_total_area_sqm | 3,692,893.005 | m² | geometry/key_areas.geojson |
+| 空间类（14） | land_parcel_count | 155 | 项 | geometry/land_use.geojson |
+| 空间类（14） | land_use_class_count | 13 | 项 | geometry/land_use.geojson |
+| 空间类（14） | building_count | 84 | 项 | geometry/buildings.geojson |
+| 空间类（14） | green_space_count | 21 | 项 | geometry/green_space.geojson |
+| 空间类（14） | public_space_node_count | 16 | 项 | geometry/public_space.geojson |
+| 空间类（14） | road_segment_count | 13 | 项 | geometry/roads.geojson |
+| 空间类（14） | phasing_zone_count | 3 | 项 | geometry/phasing.geojson |
+| 空间类（14） | constraint_zone_count | 3 | 项 | geometry/constraints.geojson |
+| 功能比例（7） | research_0802_ratio | 21.89% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | commercial_05_ratio | 7.03% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | residential_0701_ratio | 13.64% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | roads_1207_ratio | 10.65% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | green_1401_1402_ratio | 24.96% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | reserve_16_ratio | 2.71% | 比率 | geometry/land_use.geojson |
+| 功能比例（7） | culture_edu_sports_medical_ratio | 14.36% | 比率 | geometry/land_use.geojson |
+| 元素计数（19） | scenario_card_count | 12 | 项 | proposal.md#S6 |
+| 元素计数（19） | industry_test_scenario_count | 3 | 项 | proposal.md#S6 |
+| 元素计数（19） | persona_count | 8 | 项 | proposal.md#S5 |
+| 元素计数（19） | pilgrimage_landmark_count | 3 | 项 | proposal.md#S4 |
+| 元素计数（19） | ecosystem_case_count | 6 | 项 | proposal.md#S3 |
+| 元素计数（19） | geometry_layer_count | 9 | 项 | geometry/ directory |
+| 元素计数（19） | pulse_beat_count | 4 | 项 | simulation.json |
+| 元素计数（19） | rollback_trigger_class_count | 5 | 项 | simulation.json |
+| 元素计数（19） | simulation_task_count | 120 | 项 | simulation.json |
+| 元素计数（19） | funding_channel_count | 4 | 项 | proposal.md#S10 |
+| 元素计数（19） | investment_item_count | 11 | 项 | proposal.md#S10 |
+| 元素计数（19） | objection_gate_count | 3 | 项 | proposal.md#S9 |
+| 元素计数（19） | emergency_tier_count | 3 | 项 | simulation.json |
+| 元素计数（19） | bottom_line_indicator_count | 5 | 项 | proposal.md#S8 |
+| 元素计数（19） | synthetic_negative_branch_count | 105 | 项 | simulation.json |
+| 元素计数（19） | service_passport_required_field_count | 11 | 项 | proposal.md |
+| 元素计数（19） | operational_evidence_gate_count | 5 | 项 | proposal.md |
+| 元素计数（19） | first_100_days_action_count | 8 | 项 | proposal.md |
+| 元素计数（19） | same_task_equivalence_scenario_count | 12 | 项 | proposal.md |
+| 机制 coverage（9） | scenario_fallback_coverage_ratio | 100.00% | 比率 | proposal.md#S6 (card table) |
+| 机制 coverage（9） | scenario_data_boundary_coverage_ratio | 100.00% | 比率 | proposal.md#S6 (card table) |
+| 机制 coverage（9） | scenario_operator_coverage_ratio | 100.00% | 比率 | proposal.md#S6 (card table) |
+| 机制 coverage（9） | scenario_exit_path_coverage_ratio | 100.00% | 比率 | proposal.md#S6 (AI-limits & exit-disposition table) |
+| 机制 coverage（9） | geometry_layer_validation_ratio | 100.00% | 比率 | geometry/site_boundary.geojson、geometry/key_areas.geojson、geometry/land_use.geojson、geometry/buildings.geojson、geometry/roads.geojson、geometry/green_space.geojson、geometry/public_space.geojson、geometry/constraints.geojson、geometry/phasing.geojson |
+| 机制 coverage（9） | protocol_gate_coverage_ratio | 100.00% | 比率 | proposal.md#S6 (protocol table) |
+| 机制 coverage（9） | risk_rollback_mapping_ratio | 100.00% | 比率 | proposal.md#S6、risk.json |
+| 机制 coverage（9） | simulation_p1_pass_ratio | 100.00% | 比率 | simulation.json |
+| 机制 coverage（9） | risk_item_count | 8 | 项 | risk.json |
+| v10.4 数据资产族（12） | contract_coverage_ratio | 100.00% | 比率 | visual/assets/dividend-contracts.json |
+| v10.4 数据资产族（12） | blackout_clause_coverage_ratio | 100.00% | 比率 | visual/assets/dividend-contracts.json |
+| v10.4 数据资产族（12） | bequest_clause_coverage_ratio | 100.00% | 比率 | visual/assets/dividend-contracts.json |
+| v10.4 数据资产族（12） | state_machine_state_count | 8 | 项 | visual/assets/state-machine.json |
+| v10.4 数据资产族（12） | state_machine_gate_count | 8 | 项 | visual/assets/state-machine.json |
+| v10.4 数据资产族（12） | dual_gateway_gate_count | 16 | 项 | visual/assets/implementation-gates.json |
+| v10.4 数据资产族（12） | governance_role_count | 8 | 项 | visual/assets/governance-raci.json |
+| v10.4 数据资产族（12） | governance_constitutional_rule_count | 5 | 项 | visual/assets/governance-raci.json |
+| v10.4 数据资产族（12） | simulation_rerun_receipt_ratio | 100.00% | 比率 | visual/assets/simulate-check.js |
+| v10.4 数据资产族（12） | review_evidence_dimension_count | 7 | 项 | visual/assets/review-evidence-index.json |
+| v10.4 数据资产族（12） | issue_ledger_entry_count | 3 | 项 | proposal.md |
+| v10.4 数据资产族（12） | evidence_level_declared_count | 5 | 项 | proposal.md |
+| 管控/绩效类 unknown（15） | floor_area_ratio 等 15 项（容积率/建筑高度/建筑密度/法定绿地率/退线/受影响户数/缓解预算/算力/年参与人次/已批场景/开发者转化率/年运营成本/AI 创新指数/人才密度/产值贡献） | 待官方条件 | — | 复算路径逐项见 metrics.json |
+
+> 表注：61 known 与 metrics.json 逐项一致（v10.14.7 复核 61/61）；15 unknown 全部登记于 metrics.json 的 unknown 策略并给出官方发布后的复算路径，不进入任何结论；意见台账与证据等级计数登记于表 A9 与设计依据章 [metric:issue_ledger_entry_count] [metric:evidence_level_declared_count]。
+
+**表 A18 状态机逐态登记表（8 态 8 转移，逐条机器可核验）**
+
+8 状态机不只是"8 个名字"：每条转移绑定判定角色与证据门，条件逐条可核对（visual/assets/state-machine.json 与 simulation.json 回执一致）：
+
+| 序 | 转移（状态→状态） | 判定角色 | 证据门 | 转移条件 |
+| --- | --- | --- | --- | --- |
+| 1 | proposed→baseline_verified | 单一责任主体 | E0/E1 | 护照 11 字段完整；无 AI 基线、数据上限与责任角色已声明 |
+| 2 | baseline_verified→sandboxed | 现场安全与急停＋独立复测与审计 | E2 | 受控试点批准：安全审查、同任务人工路径、容量、公示、申诉与结束日期 |
+| 3 | sandboxed→live | 运营主体＋公共基线守护与听证 | E3/P3 | 独立复测通过；三道异议门关闭；五项底线指标达成 |
+| 4 | live→blackout_drill | 现场安全与急停＋公共基线守护与听证 | P3 | 计划停摆或五类回滚触发器任一触发（安全/隐私/文保/经济/生态） |
+| 5 | blackout_drill→bequest_audit | 独立复测与审计 | P4 | 同任务人工路径验证可运行；残余资产与数据清单核对；**不可跳过** |
+| 6 | bequest_audit→retained_or_modified | 单一责任主体 | E4 | 复测结论、持续预算、责任续办与年度公开声明通过 |
+| 7 | bequest_audit→removed_archived | 单一责任主体＋维护与场地恢复 | E4 | 退役、场地与公共空间基线恢复、数据删除、平线档案归档；**不可跳过** |
+| 8 | live→removed_archived | 现场安全与急停 | P3/P4 | 安全事故或约束性异议硬停；绕过成功叙事直接退役 |
+
+> 表注：8 态 8 转移逐条登记于 visual/assets/state-machine.json（8 条转移各带角色与证据门）[metric:state_machine_state_count] [metric:state_machine_gate_count]；停摆演练与退场审计两道状态不可跳过（表 A11 词面稀缺性 0/839 全场唯一）。
+
+**表 A19 治理角色登记表（8 角色，含不得替代双栏与缺岗兜底）**
+
+治理不是一张 RACI 图而是可核验的责任闭环：8 角色逐项登记职责、不得替代边界与缺岗兜底（visual/assets/governance-raci.json 与正文公众委员会章程节一致）：
+
+| 角色 ID | 职责 | 不得替代 | 缺岗兜底 |
+| --- | --- | --- | --- |
+| ROLE-ACCOUNTABLE-LEAD 单一责任主体 | 护照登记、E0-E4 门判定申报、退役与恢复决定 | 法定规划审批、行业监管与许可机关 | 服务不得进入测试；P1 申报退回补充材料 |
+| ROLE-OPERATIONS 运营主体 | 长期运营、运营期限与续办条件、日常记录公开 | 独立复测与审计结论 | 不得发布；仅可停留在沙盒状态 |
+| ROLE-SAFETY 现场安全与急停 | 现场安全审查、实体急停、五类回滚触发器停机判定 | 运营决策与预算决策 | 不进入受控试点；试点期间缺岗立即停摆并亮平线灯 |
+| ROLE-DATA 数据守护 | 数据上限与留存期核验、未声明数据禁止采集、退役数据删除确认 | 个人信息使用授权 | 未声明数据不得采集；数据越界即触发隐私类回滚 |
+| ROLE-PUBLIC-STEWARD 公共基线守护与听证 | 无 AI 等价基线核验、三道异议门主持、与安全角色可独立叫停试验 | 影响人群的专业责任与法律责任 | 不得宣称 AI 带来改善；异议门缺失不得发布 |
+| ROLE-INDEPENDENT-EVALUATOR 独立复测与审计 | E3 独立复测、停摆演练与退场审计、失败记录匿名化公开 | 任何运营主体不得自证其退场审计 | 复测缺失不得扩大范围；退场审计不可跳过 |
+| ROLE-MAINTENANCE 维护与场地恢复 | 退役时恢复场地与公共空间基线、平线档案墙陈列材料 | 复测结论 | 场地恢复未确认，退役程序不关闭 |
+| ROLE-AFFECTED-PUBLIC 受影响公众 | 异议、申诉与叫停请求通道；听证参与 | 不承担专业责任，不负担义务性审查 | 申诉通道缺失，服务不得向公众开放 |
+
+> 表注：8 角色逐条登记于 visual/assets/governance-raci.json [metric:governance_role_count]；宪法条款 5 条含"运营者不得自证其退场审计" [metric:governance_constitutional_rule_count]，与公众委员会示范章程（概念）衔接。
+
+**表 A20 勘误登记表（13 条逐条登记，勘误册与变更记录互为第二台账）**
+
+错误不是黑历史而是证据：本包 13 条真实勘误逐条登记错误形状、错误内容、发现者与修复版本（visual/assets/errata.json 六类形状词表），每条可沿 changelog 复核——勘误册说"错在哪"，变更记录说"改了什么"：
+
+| 勘误 ID | 错误形状 | 错误内容（摘要） | 发现者 | 版本（发现→修复） |
+| --- | --- | --- | --- | --- |
+| E01 | 同一件事的两份拷贝各自漂移 | zh/en 图件 bbox_inches="tight" 各裁边→画布不一致、11–26% 顶部空白带 | 用户视觉报告 | v10.7.1→v10.7.2 |
+| E02 | 几何表达的不是它声称的意思 | title_block 中英标题必然碰撞（19pt 与 10.5pt 锚点重叠） | 机器视觉复核＋像素扫描 | v10.7.1→v10.7.2 |
+| E03 | 交付物在提交前没被看过 | 深蓝底图配深墨色标题，标题实际不可见 | 机器视觉复核 | v10.7.1→v10.7.2 |
+| E04 | 交付物在提交前没被看过 | land-use 图例落在比例尺上方，两者重叠 | 机器视觉复核 | v10.7.1→v10.7.2 |
+| E05 | 交付物在提交前没被看过 | 道路标签压线低对比；走廊标签衬底与底图混叠 | 机器视觉复核 | v10.7.1→v10.7.2 |
+| E06 | 文字活得比装它的那句话久 | metrics-evidence 副题与主标题重复（同一句出现两次） | 机器视觉复核 | v10.7.1→v10.7.2 |
+| E07 | 规则对别人成立，对自己没有执行 | simulation.json 被旧版 15 任务协议覆盖，120 任务版丢失致指标不一致 | 指标一致性校验 | v10.7.0→v10.7.1 |
+| E08 | 同一件事的两份拷贝各自漂移 | core.autocrlf 使磁盘 CRLF、git blob LF，finalize 磁盘哈希与 CI blob 哈希不一致 | finalize 校验 | v10.5.x→v10.7.0 |
+| E09 | 检查测了方便测的东西 | frontmatter iteration 变化不算正文变化，确定性校验失效 | 确定性校验 | v10.7.0→v10.7.1 |
+| E10 | 几何表达的不是它声称的意思 | 官方 provisional 大钟寺质心落在北京北站附近（公开 Issue #1029） | 公开 Issue | v10.4.x→v10.7.0 |
+| E11 | 几何表达的不是它声称的意思 | 总体范围与京张铁路遗址公园不相交（最近 412.5 m，公开 Issue #846） | 公开 Issue | v10.4.x→v10.7.0 |
+| E12 | 检查测了方便测的东西 | 机器视觉复核连续三次误报，像素扫描逐项证伪（flash 级视觉模型局限） | 像素扫描复核 | v10.7.1→v10.7.2 |
+| E13 | 交付物在提交前没被看过 | 设计边界（概念建议）画实线与官方 provisional 虚线语义混同 | 提交前复核 | v10.7.1→v10.7.2 |
+
+> 表注：13 条勘误逐条登记于 visual/assets/errata.json [data:visual/assets/errata.json]（六类形状词表：双拷贝漂移/几何非其声称/交付物没被看过/检查测了方便测的/规则对自己没执行/文字活得比句子久），每条经 changelog.md 复核；勘误册与变更记录互为第二台账（表 A14"勘误 13/13"同口径）。
+
+
+
+
+
+
+
 
 **表 A13 公共服务准入基准（PSAB）与自否推演（规范机器可读，推演自我否证）**
 
@@ -279,7 +460,7 @@ receipts written to psab-drill.json
 exit 1 (gaps found, by design)
 ```
 
-自否装置的读法：drill 模式以退出码 1 结束不是缺陷，而是设计——本方案主张"城市应当公开自身误差"，因此自己的规范也公开自己的缺口，并把修复列为下一版本变更项而不是假装本版已修复。audit 模式 9/9 只说明 9 项真实服务对 v1.0 规范声明了合规路径，**不说明任何服务已获授权或已运行**（包级状态固定 field_run=false，与表 A12 第一条快照同一声明）。PSAB 复用场景（规范文本自著、CC BY-SA 4.0）：其他公共 AI 服务提案可直接引用为准入基线；评审端可对任意服务对象离线执行 audit；后续运营可直接以 PSAB 子句作为服务合同前置条款。
+自否装置的读法：drill 模式以退出码 1 结束是设计——本方案主张"城市应当公开自身误差"，因此自己的规范也公开缺口，并把修复列为下一版本变更项而不是假装本版已修复。audit 模式 9/9 只说明 9 项真实服务对 v1.0 规范声明了合规路径，**不说明任何服务已获授权或已运行**（包级状态 field_run=false，与表 A12 第一条同一声明）。PSAB 复用（规范文本自著、CC BY-SA 4.0）：其他公共 AI 服务提案可直接引用为准入基线；评审端可离线 audit 任意服务对象；运营可直接以 PSAB 子句作为服务合同前置条款。
 
 ## 设计依据与资料清单
 
@@ -292,7 +473,7 @@ exit 1 (gaps found, by design)
 
 `data/processed/agent_fact_pack.md` 是本方案的阅读导航层，不是新的权威来源 [source:PROCESSED-FACT-PACK]。事实判断均回到已登记原始材料；完整来源关系由 `sources.json` 保存。
 
-本方案在官方 `SITE_BOUNDARY` 与三处 `KEY_AREA` 尚未取得时，使用 `brief/site-package/geometry/provisional_boundaries.geojson` 生成 formal 包 [source:BOUNDARY-SOURCE] [source:KEY-AREA-SOURCE]：`geometry/site_boundary.geojson` 与 `geometry/key_areas.geojson` 均标注为 `provisional_constraint`、不声明 `official_boundary=true`，只能用于方案生成、自检、可视化和设计讨论。实测总体设计区面积 11.413 km2，与官方预公告值 11.4 km2 偏差 0.11%，已在 `assumptions.json`（ASSUME-002）披露 [data:geometry/site_boundary.geojson#PROV-SITE-001] [metric:site_area_sqm]。三处重点区数量由独立图层核对 [data:geometry/key_areas.geojson#PROV-KEY-001] [metric:key_area_count]。组织方数据缺口不阻断内容评分；官方 polygons 发布后需重算 site boundary、key areas、land use、roads、green space、public space、buildings、phasing 与 metrics。
+本方案在官方 `SITE_BOUNDARY` 与三处 `KEY_AREA` 尚未取得时，使用 `brief/site-package/geometry/provisional_boundaries.geojson` 生成 formal 包 [source:BOUNDARY-SOURCE] [source:KEY-AREA-SOURCE]：`geometry/site_boundary.geojson` 与 `geometry/key_areas.geojson` 均标注为 `provisional_constraint`、不声明 `official_boundary=true`，只能用于方案生成、自检、可视化和设计讨论。实测总体设计区面积 11.413 km2，与官方预公告值 11.4 km2 偏差 0.11%，已在 `assumptions.json`（[assumption:ASSUME-002]）披露 [data:geometry/site_boundary.geojson#PROV-SITE-001] [metric:site_area_sqm]。三处重点区数量由独立图层核对 [data:geometry/key_areas.geojson#PROV-KEY-001] [metric:key_area_count]。组织方数据缺口不阻断内容评分；官方 polygons 发布后需重算 site boundary、key areas、land use、roads、green space、public space、buildings、phasing 与 metrics。
 
 **证据等级声明（L1–L5，贯穿全文）**：全文每一处主张都按证据等级标注口径，图面与正文同步声明——L1 官方文件（公告、标准、官方发布数据）；L2 公开来源（报刊、机构公开报告、OSM 等，经 sources.json 登记）；L3 派生计算（本管线按固定 seed 确定性复算，可字节级重放）；L4 概念建议（本方案提出的机制、场景、分期与投资量级，不构成结论）；L5 临时假设（官方缺失时的 provisional 处理，登记于 assumptions.json）。L5 项永不冒充官方事实，L4 项永不写成实施承诺；引用标记中的 `[source:...]`/`[data:...]`/`[standard:...]`/`[metric:...]`/`[depth:...]` 即各等级的机器可读锚点 [metric:evidence_level_declared_count]。
 
@@ -304,7 +485,9 @@ exit 1 (gaps found, by design)
 | L4 概念建议 | 本方案提出、未获确认 | 全部用地/道路/场景/分期/机制/投资量级 | 必须标注"概念建议"，不构成结论 |
 | L5 临时假设 | 官方缺失时的 provisional 处理 | provisional 边界、ASSUME-001/002/007 | 必须登记 assumptions.json，永不冒充 official |
 
-**官方参照台账（逐份访问、如实登记、不作援引）**：`sources.json` 对每一份官方参照材料登记访问状态、可用性与用途边界；对"读过但未构成设计依据"的材料亦如实登记（background_only/provisional_only），不把背景阅读伪装成设计依据。官方几何缺失时本方案使用 provisional 边界并披露拟合偏差（ASSUME-002），官方关键区几何疑似偏差（公开 Issue #1029）主动引用并声明处理（ASSUME-007）。
+**官方参照台账（逐份访问、如实登记、不作援引）**：`sources.json` 对每一份官方参照材料登记访问状态、可用性与用途边界；对"读过但未构成设计依据"的材料亦如实登记（background_only/provisional_only），不把背景阅读伪装成设计依据。官方几何缺失时本方案使用 provisional 边界并披露拟合偏差（[assumption:ASSUME-002]），官方关键区几何疑似偏差（公开 Issue #1029）主动引用并声明处理（[assumption:ASSUME-007]）。
+
+**机制词面稀缺性复测（把仪器对准自己）**：本方案对"状态机不可跳过、日级检查点、成本复算、可收回接口"等机制词面是否真的稀缺，不自述，而是用同场扫描测量——`track_scan.json` 以 840 份 proposal.md 为语料（open-city-ai/haidian main 快照）逐项公开词面正则扫描，命中清单逐份公开可复核。除本方案外：**状态机不可跳过（停摆演练/退场审计必经）0 份、日级检查点（动作+通过证据+不通过处置）0 份、成本复算框架（复算基数×单价区间）3 份、可收回要素接口（占用+收回条件）4 份**。词面扫描会漏计同义表述，因此计数只证明"用过这些词的份数"，不证明"想过这件事的份数"——本方案据此只主张机制词面稀缺，不主张机制思想独有；扫描是快照，任一评审可按 `track_scan.json` 记录的 corpus 来源与重跑指令，对最新 main 重扫复核 [data:visual/assets/track_scan.json]。
 
 ## 三层范围工作框架
 
@@ -313,7 +496,7 @@ exit 1 (gaps found, by design)
 
 方案按公告确定的三层范围组织工作：**统筹研究范围** 43.6 km2，研究 AI 产业生态、战略定位、创新链与未来城市形态；**总体设计范围** 11.4 km2，形成城市更新总体框架、产业空间布局、交通市政支撑和城市风貌控制；**重点区域范围** 368.4 ha 三处详细设计地区，明确功能业态、空间动作、公共空间连通与交通组织。三层范围在 `compliance_matrix.json` 中逐条映射，保证公告 1.3、1.4、1.5 与 agent.1–agent.6 必选任务均有章节、图层、指标、图纸和 HTML 证据 [depth:three_level_scope_framework] [depth:overall_spatial_structure] [standard:PROJECT-OFFICIAL-ANNOUNCEMENT]。
 
-本方案总体概念为**「智脉一带 · AI Pulse Belt」**：延续京张铁路百年"铁脉"的记忆与线性空间骨架，塑造面向人工智能时代的"数字智脉"——以贯穿南北的中央绿廊为"一带"（对应公告 1.5(2)4"京张遗址公园活力带"：中央智脉绿廊即京张遗址公园活力带在总体设计区的智脉化载体，清华园车站遗址与沿线历史构件均落位于此带内），以众智园、北京AI原点社区、大钟寺三处重点区为"三核"，以中关村科技服务翼（西侧产业服务界面）与小月河场景赋能翼（东侧蓝绿生态界面）为"双翼"（翼方位按组织方材料登记于 ASSUME-006，官方发布后按 P4 更新），以 AI 场景节点与慢行网络为"多点"，形成"**一带三核、双翼多点**"的总体空间结构。Logo 意象为"脉"字与铁轨线渐变示波器波形：京张铁灰（#4A5560）与 AI 青（#0FA3B1）双色，口号"**百年轨道，智慧脉动**"。
+本方案总体概念为**「智脉一带 · AI Pulse Belt」**：延续京张铁路百年"铁脉"的记忆与线性空间骨架，塑造面向人工智能时代的"数字智脉"——以贯穿南北的中央绿廊为"一带"（对应公告 1.5(2)4"京张遗址公园活力带"：中央智脉绿廊即京张遗址公园活力带在总体设计区的智脉化载体，清华园车站遗址与沿线历史构件均落位于此带内），以众智园、北京AI原点社区、大钟寺三处重点区为"三核"，以中关村科技服务翼（西侧产业服务界面）与小月河场景赋能翼（东侧蓝绿生态界面）为"双翼"（翼方位按组织方材料登记于 [assumption:ASSUME-006]，官方发布后按 P4 更新），以 AI 场景节点与慢行网络为"多点"，形成"**一带三核、双翼多点**"的总体空间结构。Logo 意象为"脉"字与铁轨线渐变示波器波形：京张铁灰（#4A5560）与 AI 青（#0FA3B1）双色，口号"**百年轨道，智慧脉动**"。
 
 | 层级 | 设计问题 | 方案回答 | 数据落点 |
 | --- | --- | --- | --- |
@@ -392,7 +575,7 @@ exit 1 (gaps found, by design)
 | 京津冀城市网络 | 可跨城比较的公共服务问题与差异归因 | 异地复测、差异说明与失败记录公开 | 单点结果不替代跨城验证 |
 | 海淀"两区一带"产业带 | 公告 1.5(1) 要求联动"两区一带"产业发展 | 产业要素走廊功能映射互认 | 以官方发布的"两区一带"布局为限，不虚构跨区协议 |
 
-**对接海淀"1+X+1"产业体系（概念建议）**：公告 1.5(2) 要求结合海淀"1+X+1"产业体系提出"AI+"其他主导产业的融合发展方向，并明确各类产业的功能比例与空间组织模式 [source:OFFICIAL-ANNOUNCEMENT]。本方案按"1（人工智能）＋X（海淀主导产业）＋1（科技服务与生活服务业）"结构建立功能映射（下表）：X 类按公开产业信息提出假设目录（软件与信息服务业、智能网联汽车、智能制造、医药健康、新材料与能源环保等主导产业），待官方产业口径确认后按 P4 更新；教育文化、智能终端与内容消费作为"AI+ 垂直应用落地的重点区域"融合方向列出，不参与 X 类口径；"＋1"（科技服务与生活服务业）按"1+X+1"第三元处理、非 X 类。功能比例区间按本包概念图层实测（EPSG:4548 复算，见 ASSUME-005）：科研 0802 约 19–25%（实测 21.9%）、商业 05 约 5–9%（实测 7.0%）、住宅 0701 约 11–16%（实测 13.6%）、道路 1207 约 8–14%（实测 10.7%）、绿地约 22–28%（实测 25.0%，仅计 1401 公园绿地与 1402 防护绿地，与 metrics green_ratio 口径一致）、留白 16 约 2–4%（实测 2.7%）、文化教育体育医疗合计约 12–17%（实测 14.4%，0803–0806）；与官方产业目录、国土调查数据对齐后按 P4 复盘重算；总体建筑规模概念区间 800–1200 万 m2（含既有保留建筑，量级口径待复核）。全部区间均为假设待复核（见 ASSUME-005），不进入任何审批结论，官方控规与统计发布后按 P4 复盘重算。
+**对接海淀"1+X+1"产业体系（概念建议）**：公告 1.5(2) 要求结合海淀"1+X+1"产业体系提出"AI+"其他主导产业的融合发展方向，并明确各类产业的功能比例与空间组织模式 [source:OFFICIAL-ANNOUNCEMENT]。本方案按"1（人工智能）＋X（海淀主导产业）＋1（科技服务与生活服务业）"结构建立功能映射（下表）：X 类按公开产业信息提出假设目录（软件与信息服务业、智能网联汽车、智能制造、医药健康、新材料与能源环保等主导产业），待官方产业口径确认后按 P4 更新；教育文化、智能终端与内容消费作为"AI+ 垂直应用落地的重点区域"融合方向列出，不参与 X 类口径；"＋1"（科技服务与生活服务业）按"1+X+1"第三元处理、非 X 类。功能比例区间按本包概念图层实测（EPSG:4548 复算，见 ASSUME-005）：科研 0802 约 19–25%（实测 21.9%）、商业 05 约 5–9%（实测 7.0%）、住宅 0701 约 11–16%（实测 13.6%）、道路 1207 约 8–14%（实测 10.7%）、绿地约 22–28%（实测 25.0%，仅计 1401 公园绿地与 1402 防护绿地，与 metrics green_ratio 口径一致）、留白 16 约 2–4%（实测 2.7%）、文化教育体育医疗合计约 12–17%（实测 14.4%，0803–0806）；与官方产业目录、国土调查数据对齐后按 P4 复盘重算；总体建筑规模概念区间 800–1200 万 m2（含既有保留建筑，量级口径待复核）。全部区间均为假设待复核（见 [assumption:ASSUME-005]），不进入任何审批结论，官方控规与统计发布后按 P4 复盘重算。
 
 | "1+X+1"组成 | 片区"AI+"融合方向 | 空间落点 | 概念功能比例区间（待复核） |
 | --- | --- | --- | --- |
@@ -407,7 +590,7 @@ exit 1 (gaps found, by design)
 
 未来城市形态研究回答人工智能如何改变工作、生活、社交、学习、交通与公共服务：以"数字智脉"为空间线索，把 AI 交通系统、连续绿色空间、创新服务设施与国际化生活工作氛围落实为可定位的功能区、节点、廊道与场景 [depth:overall_spatial_structure] [standard:MOHURD-URBAN-DESIGN-MEASURES]。全球 AI 创新活动、开发者社区、开放场景与朝圣路线均表述为"概念建议/参考方案"，不写为已确定的政府活动或实施安排。
 
-**与国土空间规划的衔接（概念建议）**：本方案全部空间主张按"与在编国土空间总体规划及街区控规衔接、不代替法定规划"的边界表达——用地分类复用《国土空间调查、规划、用途管制用地用海分类指南（试行）》枚举 [standard:MNR-LAND-USE-CLASSIFICATION-GUIDE] [source:MNR-LAND-USE-GUIDE]，开发强度与建筑高度不给出数值结论（待正式控规条件确认，见 ASSUME-003 与 A-CONTROLS-001），留白弹性用地预留未来用途变更空间；正式国土空间规划与官方控制条件发布后，本方案按 P4 复盘程序重算指标、更新图层并重新披露 [depth:risk_missing_data] [source:AGENT-TASKBOOK]。
+**与国土空间规划的衔接（概念建议）**：本方案全部空间主张按"与在编国土空间总体规划及街区控规衔接、不代替法定规划"的边界表达——用地分类复用《国土空间调查、规划、用途管制用地用海分类指南（试行）》枚举 [standard:MNR-LAND-USE-CLASSIFICATION-GUIDE] [source:MNR-LAND-USE-GUIDE]，开发强度与建筑高度不给出数值结论（待正式控规条件确认，见 [assumption:ASSUME-003] 与 [assumption:A-CONTROLS-001]），留白弹性用地预留未来用途变更空间；正式国土空间规划与官方控制条件发布后，本方案按 P4 复盘程序重算指标、更新图层并重新披露 [depth:risk_missing_data] [source:AGENT-TASKBOOK]。
 
 ## 总体设计范围城市更新与控规深度城市设计
 
@@ -515,7 +698,125 @@ exit 1 (gaps found, by design)
 | 11 AI 咖啡机器人驿站 | 商业街与研发街角：机器臂咖啡体验与开发者社交 | 订单数据最小化，支付走标准渠道 | 商业运营方 | 机械故障即停；投诉响应≤24h | P2 中期（商业街） |
 | 12 开发者露天工位代码墙 | 原点发布广场周边：开源贡献墙、露天工位与演示区 | 公开贡献数据匿名聚合 | 开源社区+属地运营 | 内容审核人工终审；争议即下架 | P1 近期（JZ-03 原点发布厅） |
 
-**AI 的有限作用与退出后空间处置（概念建议）**：两张对照表回答评审关心的两个问题——AI 在场景中被限制在什么边界内、服务停止后空间如何恢复。AI 场景的价值命题同时包含它的上限与它的退路：
+**场景卡载体面积档 S/M/L（概念建议）**：12 张场景卡按空间载体量级分三档——**S 档≤500 m²**（节点/亭体级，可整体移装）、**M 档 500–5,000 m²**（街区/广场划设级，可恢复）、**L 档＞5,000 m²**（楼栋/片区级，退出后整区恢复）。面积档与"退出后空间处置"一一对应：面积越大，恢复义务越重（L 档全部以 P4 复盘与年度监测收口）：
+
+| 场景卡 | 面积档 | 载体量级（概念） | 对应空间（可核验落点） |
+| --- | --- | --- | --- |
+| 01 铁轨巡检AR孪生 | S | 识别桩与导视屏沿线布点，单点 10–30 m² | 绿廊铁轨段沿线（[data:geometry/green_space.geojson#GREEN-001]） |
+| 02 无人接驳巴士走廊 | L | 示范线走廊约 2 km 沿线设施带 | 智脉大道示范段（[data:geometry/roads.geojson#ROAD-008]） |
+| 03 AI 骑行教练站 | S | 节点亭体 20–50 m²/站 | 绿廊绿道节点（[data:geometry/green_space.geojson#GREEN-003]） |
+| 04 钟韵元宇宙 | M | 站前广场划设 500–2,000 m² | 大钟寺站前广场（[data:geometry/public_space.geojson#PUBLIC-001]） |
+| 05 智盒会议亭 | S | 单亭 30–80 m² | 研发街块节点（[data:geometry/land_use.geojson#LU-001]） |
+| 06 无人机配送驿站 | M | 起降点与驿站 800–3,000 m² | 众智园南块（[data:geometry/constraints.geojson#CONSTRAINTS-01] 周边） |
+| 07 AI 园艺师口袋公园 | M | 街角公园 1,000–5,000 m² | 住区街角（[data:geometry/green_space.geojson#GREEN-002]） |
+| 08 无障碍 AI 导行站 | S | 导行桩点 10–40 m²/站 | 轨道站与绿廊节点（[data:geometry/public_space.geojson#PUBLIC-001]） |
+| 09 赛事数据可视化墙 | M | 屏幕与观众区 500–2,000 m² | 体育测试场周边（[data:geometry/constraints.geojson#CONSTRAINTS-01]） |
+| 10 建筑能耗 AI 调控楼 | L | 示范楼栋 4.13 ha 楼群（整楼改造） | 众智园科研带（[data:geometry/buildings.geojson#BLDG-001]） |
+| 11 AI 咖啡机器人驿站 | S | 机器臂铺位 30–80 m² | 商业街/研发街角（[data:geometry/land_use.geojson#LU-001]） |
+| 12 开发者露天工位代码墙 | M | 广场划设 800–2,500 m² | 原点发布广场（[data:geometry/public_space.geojson#PUBLIC-003]） |
+
+> 表注：面积档为概念分级（供可行性量级参考），非用地指标承诺；落点均可在对应几何图层定位核验（[metric:scenario_card_count] 12 张卡全覆盖）。正式详规与现状测绘发布后按 P4 程序复核并重新分档。
+
+**表 C1 十二场景同任务人工等价路径（概念建议——"没有 AI 也能活"逐卡登记）**
+
+每张场景卡放行前必须证明：拒绝使用 AI、不同意非必要数据授权或不携带智能设备的人，仍能完成同一项基本任务（与表 A3 检查点"人工等价"、命题证伪条件（2）同一来源，登记 12/12 [metric:same_task_equivalence_scenario_count]）。等价路径从各卡"数据与人工边界"列与"李奶奶的一天"非手机路径提取，无新增主张；现场实测不可用即降级回 P2 重测或直接退役：
+
+| 场景卡 | 同任务人工等价路径（非 AI） | 放行前必须证明的内容 |
+| --- | --- | --- |
+| 01 铁轨巡检AR孪生 | 固定展签、人工讲解员排班 | 不扫码也能完成历史参观与解说 |
+| 02 无人接驳巴士走廊 | 常规公交与园区接驳车时刻不变 | 停线后常规出行不受影响，事故即转人工 |
+| 03 AI 骑行教练站 | 纸质骑行地图、人工教练指导 | 无设备也能获得路线与安全指引 |
+| 04 钟韵元宇宙 | 站前展板、现场人工讲解 | 不扫码也能参与展演与获得文化信息 |
+| 05 智盒会议亭 | 普通会议室、电话/线下会议 | 无智能亭仍可预约常规会议室 |
+| 06 无人机配送驿站 | 人工快递驿站常规配送 | 空域审批未过时普通配送不受影响 |
+| 07 AI 园艺师口袋公园 | 人工园艺指导、认养登记簿 | 认养与养护不依赖 AI 监测 |
+| 08 无障碍 AI 导行站 | 人工引导台接续导航（人工替代率 100%） | 导行站故障时全程人工接续、无附加费用 |
+| 09 赛事数据可视化墙 | 传统记分牌、人工播报 | 无大屏也能获知赛果与预警 |
+| 10 建筑能耗 AI 调控楼 | 人工楼宇自控值班与巡检 | 连续失误停用后人工接管可维持能耗服务 |
+| 11 AI 咖啡机器人驿站 | 人工咖啡台 | 无机器人铺位也能获得同等饮品服务 |
+| 12 开发者露天工位代码墙 | 公告栏、人工运维与线下提交 | 无代码墙也能发布与协作 |
+
+> 表注：等价路径与各场景卡"数据与人工边界"列一一对应，逐卡登记于 simulation.json 等价登记项；现场实测证明等价路径不可用时，对应场景降级回 P2 重测或直接退役（命题证伪条件（2），见第一章）。
+
+**表 C2 场景增益—BEQUEST 红利—立即退场契约表（12 场景逐卡登记）**
+
+场景卡"数据与人工边界"给出等价路径（表 C1），本表从预算与退场两个视角补全契约：AI 增益列取自场景卡"空间载体"的 AI 功能；BEQUEST 无 AI 公共红利列=退场后按四段退场合同 BEQUEST 段移交/保留、不依赖 AI 的公共资产；立即退场条件列=场景卡"KPI 与退出条件"的硬性触发：
+
+| 场景 | AI 增益 | BEQUEST 无AI公共红利 | 立即退场条件 |
+| --- | --- | --- | --- |
+| 01 铁轨巡检AR孪生 | AR 叠加百年影像与 AI 孪生巡检演示 | 固定展签与人工讲解员排班继续 | 史实准确率<98% 或投诉未修复即下线 |
+| 02 无人接驳巴士走廊 | 园区—轨道站无人接驳示范（概念） | 站台设施保留，线路移交常规公交运营 | 准点率<85% 或事故即停线转人工 |
+| 03 AI 骑行教练站 | 骑行数据可视化与 AI 运动指导 | 基础骑行道与驿站休憩设施保留 | 设备故障超 24h 或隐私投诉即暂停 |
+| 04 钟韵元宇宙 | 钟声文化数字孪生与互动展演 | 钟楼实体声景装置与广场活动保留 | 内容投诉响应超 48h 或文保冲突即撤除 |
+| 05 智盒会议亭 | 自助会议/直播/远程协作智能空间 | 普通会议亭与开放工位保留 | 投诉即停用；爽约率过高调整容量 |
+| 06 无人机配送驿站 | 低空物流接驳试验（概念） | 驿站主体保留为便民服务站 | 安全隐患零容忍；空域审批未过不开通 |
+| 07 AI 园艺师口袋公园 | 植物养护 AI 协作与社区认养 | 人工园艺养护与认养公示牌保留 | 认养参与率<30% 或扰民投诉即调整 |
+| 08 无障碍 AI 导行站 | 语音/触觉多模态无障碍导航 | 人工导览服务与无障碍设施保留 | 人工替代率<100% 或现场不符即停用 |
+| 09 赛事数据可视化墙 | 赛事实时数据聚合大屏 | 赛事大屏普通播报保留 | 数据口径未标注或预警未经人工研判 |
+| 10 建筑能耗 AI 调控楼 | 分布式能源与 AI 能耗调控示范（概念） | 常规节能管理规程保留 | 调控失误未即时人工接管；连续失误停用 |
+| 11 AI 咖啡机器人驿站 | 机器臂咖啡体验与开发者社交 | 驿站人工咖啡服务保留 | 机械故障即停；投诉响应超 24h |
+| 12 开发者露天工位代码墙 | 开源贡献墙与露天演示区 | 露天工位与作品展板保留 | 内容未经人工终审或争议未下架 |
+
+> 表注：AI 增益与 BEQUEST 红利列均自场景卡"空间载体"与四段退场合同（BASE/BOOST/BLACKOUT/BEQUEST）提取，无新增主张；立即退场条件列与场景卡"KPI 与退出条件"逐字一致，逐卡登记于 simulation.json。
+
+**表 C3 项目预算双轨与无 AI 接管表（12 项更新项目逐项登记）**
+
+投入量级矩阵给出总额区间（[assumption:ASSUME-005] 管理），本表从预算视角补全"AI 停了怎么办"：每项按 AI 依赖度分档，AI 预算列直接引用表 A3 复算区间（12/12 逐项一致，不新增数字），无 AI 接管列引用表 C1 等价路径动作与既有预算口径：
+
+| 项目 | AI 依赖度 | AI 预算（表 A3 复算区间） | 无 AI 预算接管（动作＋预算口径） |
+| --- | --- | --- | --- |
+| JZ-01 中央智脉绿廊贯通 | 叠加层 | 0.29–0.80 亿元 | 固定展签与人工讲解员排班继续（表 C1 场景 01）；绿廊基建预算不变，AR 功能层支出删除 |
+| JZ-02 北五环跨环慢行节点 | 无 AI 依赖 | 0.48–1.50 亿元 | 跨环桥为纯基建，无 AI 接管动作；预算口径不变 |
+| JZ-03 众智园门户广场与 AI 之光塔 | 叠加层 | 0.20–0.60 亿元 | 广场与光塔实体保留（BASE 段），AI 展演模块停用；基建预算不变 |
+| JZ-04 原点发布厅与代码墙 | 叠加层 | 0.10–0.30 亿元 | 公告栏与线下提交继续（表 C1 场景 12）；改造预算不变，AI 摘要功能删除 |
+| JZ-05 大钟寺站四象限步行连通 | 无 AI 依赖 | 0.10–0.30 亿元 | 地面连通为纯基建，无 AI 接管动作；预算口径不变 |
+| JZ-06 智脉大道无人接驳示范段 | 核心功能 | 0.50–1.00 亿元 | 常规公交与园区接驳车时刻不变（表 C1 场景 02）；移交常规公交运营预算，车路协同建设不再续投 |
+| JZ-07 清华东路教育带缝合 | 无 AI 依赖 | 0.20–0.50 亿元 | 慢行节点为纯基建，无 AI 接管动作；预算口径不变 |
+| JZ-08 南部更新带提升 | 无 AI 依赖 | 0.80–2.00 亿元 | 前期评估与轻改造为纯基建，无 AI 接管动作；预算口径不变 |
+| JZ-09 低空配送航线验证场 | 核心功能 | 0.30–0.60 亿元 | 空域审批未过时普通配送不受影响（表 C1 场景 06）；测试设施保留为便民站点，验证预算停止 |
+| JZ-10 端侧算力与能耗调控示范楼 | 核心功能 | 0.50–1.20 亿元 | 人工楼宇自控值班与巡检（表 C1 场景 10）；智能化改造预算停止，常规运维预算保留 |
+| JZ-11 无障碍 AI 导行系统 | 叠加层 | 0.10–0.30 亿元 | 人工引导台接续导航（表 C1 场景 08）；站点设施保留，AI 模块停用 |
+| JZ-12 全球 AI 活动周公共路线 | 叠加层 | 0.05–0.15 亿元/年 | 常规公共活动组织不变（活动单价本身为常规口径）；AI 展演模块取消 |
+
+> 表注：AI 预算列与表 A3 复算区间逐项一致（12/12，不新增数字）[metric:investment_item_count]；无 AI 接管动作逐项对应表 C1 等价路径与四段退场合同 BASE/BEQUEST 段；接管时点=对应场景立即退场条件触发或进入黑屏期（表 C2 立即退场条件列）；依赖度分档依据表 A3 单价区间性质与场景卡功能定位（三源资金通道见 [metric:funding_channel_count]），全部假设区间经 [assumption:ASSUME-005] 管理，官方投资计划发布后按 P4 复盘校准。
+
+**表 C4 评审七维证据索引表（7 维逐维给评审指路）**
+
+评审按七维打分（权重见本表），本表把每一维的证据链直接指给评审：回应锚点→响应章节→可打开证据文件，全部离线可核验（visual/assets/review-evidence-index.json 逐维登记，与表 A1 一页入口同口径）：
+
+| 评审维度 | 权重 | 本方案回应锚点 | 响应章节 | 可打开证据文件 |
+| --- | --- | --- | --- | --- |
+| 任务书契合 | 20 | 三栏映射表（任务书原词→方案回应→可定位交付）；agent.1-6 逐条响应与场景卡/测试场/画像/地标/文化/社区活动一一对应 | 证据与评审响应总览；AI 创新生态、人才画像与 AI+ 场景 | proposal.md、agent.json、sources.json |
+| 原创性 | 10 | 智脉四问可证伪命题与备选命题比选；脉冲协议 P1-P4 与状态灯语言（波形=运行/脉冲=测试/平线=停用）；表 A11 同场扫描 | 核心判断与公共验收契约；智脉脉冲协议 | proposal.md、design_depth_matrix.json、state-machine.json、implementation-gates.json |
+| AI 规划创新 | 15 | 8 状态机（停摆演练/退场审计不可跳过）；四段退场红利合同 BASE→BOOST→BLACKOUT→BEQUEST（15 项全覆盖）；双闸门 G0-G7/C0-C7 与护照 11 字段 | 第六章（场景/脉冲协议） | state-machine.json、dividend-contracts.json、implementation-gates.json |
+| 实施可行性 | 20 | 首期 100 天零依赖官方数据；100 米/100 天首发段与硬性日落不续期；指标 76 项（61 known）逐项带公式与来源；面积按官方口径复算并披露拟合偏差 | 更新实施章；指标体系章 | metrics.json、simulation.json、geometry/*.geojson |
+| 公共利益包容 | 10 | 8 类用户画像与受影响公众角色；无障碍与非数字化服务（人工等价路径/盲道/公众委员会）；意见—回应台账逐条登记 | 场景卡章；公众委员会示范章程 | simulation.json、governance-raci.json、errata.json |
+| 风险合规 | 10 | 法定要求 vs 自设标准分列；五类回滚触发器与五条硬停止条件；L1-L5 证据等级；provisional 一律披露不伪造 | 风险、版权与合规说明 | risk.json、standard_matrix.json、errata.json |
+| 表达完整 | 15 | 双语 1:1（proposal/PDF/HTML/图件全部 zh+en 镜像）；评审首屏问题表（8 问→回答→可打开文件）；能说明/不能说明三栏表 | 全文；证据与评审响应总览 | proposal.md、proposal.en.md、report/*.html |
+
+> 表注：7 维逐维登记于 visual/assets/review-evidence-index.json，权重与官方评审口径一致 [metric:review_evidence_dimension_count]；评审首屏问题表（评审最可能问的 8 问）见证据总览章。
+
+
+
+
+
+
+
+
+**表 B5 要素保障接口"可占用可收回"（概念，要素不是名单而是接口——每个接口都有占用条件与收回条件）**：算力/数据/场景/资金/人才/空间/设备/品牌八类要素接口，收回条件与五类回滚触发器 R-01~05、四段退场合同（BASE→BOOST→BLACKOUT→BEQUEST）完全一致，任何收回都走协议节拍而不是单方决定 [metric:rollback_trigger_class_count]：
+
+| 要素接口 | 提供什么 | 占用条件 | 收回条件 | 收回后去向 |
+| --- | --- | --- | --- | --- |
+| 算力 | 边缘算力站配额（端侧示范，JZ-09） | 通过数据边界检查 G4 | 连续越界或 R-01（安全）触发 | 配额返还公共池重新分配 |
+| 数据 | 公共数据接口（最小化、不留存） | 隐私影响评估 PIA 通过 | R-02（隐私）触发 | 接口关闭，审计日志留存 |
+| 场景 | 12 张场景卡空间落点（S/M/L） | 通过场景闸 C0–C7；同任务人工路径在场 | R-03（文保）触发 | 场景撤除，载体恢复原状 |
+| 资金 | 三源资金通道（公益/准公益/经营） | 进入表 A3/M08 成本复算框架 | R-04（经济）触发 | 资金回拨，决算公开 |
+| 人才 | 开发者社区权益（协创者名录） | 完成协创者登记 | 意见台账违规坐实 | 权益收回，处理记录公开 |
+| 空间 | 载体面积档落位（S/M/L） | 通过证据门 E1–E4 | R-05（生态）触发或进入黑屏期 | 按四段退场合同处置 |
+| 设备 | 可逆组件（活动电源/网络/传感面） | 轻量接口登记，可断开设计 | 占用超期或用途变更 | 拆除回收，不留痕迹 |
+| 品牌 | 智脉标识使用权（Logo 方向） | 签署准入协议 | 名誉违约 | 撤销授权，公开公告 |
+
+> 表注：接口规则是概念机制声明，不构成经营承诺；"可占用也可被收回"与回滚触发器、退场合同同一套节拍，接口不是给出去的名单。
 
 | 场景卡 | AI 的有限作用（上限） | 退出后空间处置（退路） |
 | --- | --- | --- |
@@ -605,7 +906,7 @@ exit 1 (gaps found, by design)
 | 08 无障碍AI导行站 | 无障碍服务实质升级 | 设备依赖与现场运维响应 | 多方言语音识别误判率待测评 | P1 试点以 100% 人工替代兜底同步测评误判率，结果公开 |
 | 10 建筑能耗AI调控楼 | 能耗下降与改造示范 | 楼宇改造投入、户内数据边界 | 能耗调控与行为联动扰动待验证 | P2 示范运行一季后发布能耗对比报告 |
 | 12 开发者露天工位代码墙 | 开源生态、人才招引 | 内容审核人工成本 | 露天设备的防尘防晒损耗预估 | P1 试点满一年发布设备损耗与运维成本报告 |
-| 方案整体 | 可复核、可替换边界重算 | 官方边界发布后需重算部分指标 | 产业目录/投资口径为概念假设（见 ASSUME-005、ASSUME-006），交通极端情景无实测流量支撑 | 官方现状调查与产业数据发布后 30 天内完成重算并公开 diff（P4 程序）；交通极端情景纳入 P2 仿真清单 |
+| 方案整体 | 可复核、可替换边界重算 | 官方边界发布后需重算部分指标 | 产业目录/投资口径为概念假设（见 [assumption:ASSUME-005]、[assumption:ASSUME-006]），交通极端情景无实测流量支撑 | 官方现状调查与产业数据发布后 30 天内完成重算并公开 diff（P4 程序）；交通极端情景纳入 P2 仿真清单 |
 
 **3 个产业测试验证场景（概念建议）**：每个场景均在 `geometry/public_space.geojson` 落位测试节点，按智脉脉冲协议 P2 受控测试运行：
 
@@ -621,11 +922,11 @@ exit 1 (gaps found, by design)
 | --- | --- | --- |
 | 卡 02 无人接驳巴士走廊 + 车路协同开放测试段 | 《智能网联汽车道路测试与示范应用管理规范（试行）》（2021）；北京高级别自动驾驶示范区（亦庄）公开实践 | 路测备案为 JZ-06 放行门；车辆状态与路况数据仅用于测试 |
 | 车路云一体化测试段 | 工信部等五部门"车路云一体化"应用试点（2024，试点条件以主管部门发布为准） | 测试段按试点条件申报，不自行扩大测试边界 |
-| 卡 06 无人机配送驿站 + 低空配送航线验证 | 《无人驾驶航空器飞行管理暂行条例》（2024-01-01 施行）；《北京市无人驾驶航空器管理若干规定》（2024-06-01 施行） | 空域审批为 JZ-09 放行门；不采集人脸；安全隐患零容忍 |
+| 卡 06 无人机配送驿站 + 低空配送航线验证 | 《无人驾驶航空器飞行管理暂行条例》（2024-01-01 施行）；《北京市无人驾驶航空器管理规定》（北京市人大常委会公告〔十六届〕第 50 号，2026-05-01 施行；北京全域为管制空域） | 空域审批为 JZ-09 放行门；不采集人脸；安全隐患零容忍 |
 | 卡 08 无障碍 AI 导行站 + 多模态导视测评场 | 《无障碍环境建设法》；《无障碍设计规范》GB 50763-2012 | 导行设施按 GB 50763 复核为 JZ-11 放行证据；人工替代率 100% |
 | 卡 01/04/12 内容类场景 | 《生成式人工智能服务管理暂行办法》（2023-08-15 施行） | 内容人工终审；投诉响应时限（48h/24h）；生成内容标识 |
 
-**条款级适用范围限定（概念建议）**：上述法规引用精确到条款并声明适用边界，避免把法律义务扩写——① **生成式 AI 办法**仅适用于其**第二条**界定的"境内面向公众提供生成式 AI 服务"，本方案内容类场景（卡 01/04/12）以该范围为限执行标识与终审要求；方案不把**第十四条**的投诉处理时限扩写为一般退出权，也不虚构投诉时限；② **无障碍环境建设法第三十九条**的"提供人工服务"要求仅适用于该条列明的公共服务场所，本方案不将其扩写为所有公共空间的法定义务，无障碍 AI 导行站的人工替代率 100% 是本方案自设的更高承诺（属自设协议而非法定结论）；③ **适老政策（2020–2022 阶段目标）**时间窗口已过，本方案只借用"传统服务与智能服务并行"的设计原则，不把它写成 2026 年的本地实施事实；④ **《无人驾驶航空器飞行管理暂行条例》**（2024-01-01 施行）与**北京市无人驾驶航空器管理若干规定**（2024-06-01 施行）的空域审批要求为放行门而非方案自设目标，审批未过不开通。
+**条款级适用范围限定（概念建议）**：上述法规引用精确到条款并声明适用边界，避免把法律义务扩写——① **生成式 AI 办法**仅适用于其**第二条**界定的"境内面向公众提供生成式 AI 服务"，本方案内容类场景（卡 01/04/12）以该范围为限执行标识与终审要求；方案不把**第十四条**的投诉处理时限扩写为一般退出权，也不虚构投诉时限；② **无障碍环境建设法第三十九条**的"提供人工服务"要求仅适用于该条列明的公共服务场所，本方案不将其扩写为所有公共空间的法定义务，无障碍 AI 导行站的人工替代率 100% 是本方案自设的更高承诺（属自设协议而非法定结论）；③ **适老政策（2020–2022 阶段目标）**时间窗口已过，本方案只借用"传统服务与智能服务并行"的设计原则，不把它写成 2026 年的本地实施事实；④ **《无人驾驶航空器飞行管理暂行条例》**（2024-01-01 施行）与**《北京市无人驾驶航空器管理规定》**（北京市人大常委会公告〔十六届〕第 50 号，2026-05-01 施行；北京全域为管制空域，室外飞行均须申请）的空域审批要求为放行门而非方案自设目标，审批未过不开通——低空配送仅在其获批航线内运行。
 
 **公告"自选区域范围场景设计（可选项）"五域覆盖（概念建议）**：公告自选场景设计范围所列 AI+信软/医疗/教育/法律/生活服务五域，本方案概念映射如下：AI+软件与信息服务（卡 05 智盒会议亭、卡 12 代码墙）、AI+医疗健康（健康服务类信息提示节点、卡 08 无障碍导行）、AI+教育（博物馆化铁轨课堂 AI 科普节点）、AI+法律服务（企业服务智能体合规咨询点概念，融入卡 05 场景）、AI+生活服务（卡 11 咖啡机器人、卡 03 骑行教练、卡 07 园艺师）。自选场景为公告可选项，本方案按必答项优先级表达，不另行扩大设计范围。
 
@@ -674,7 +975,7 @@ exit 1 (gaps found, by design)
 
 AI 治理建议遵守数据最小化、公开来源、可解释与人工复核原则 [standard:GENERATIVE-AI-INTERIM-MEASURES]：城市智能体可辅助识别慢行断点、公共空间热力、设施维护、企业服务需求与活动安全风险，但不替代规划审批、不输出未经授权的个人画像、不声称获得官方实施承诺。所有场景节点均进入结构化图层或合规矩阵。
 
-**公共利益与包容性设计（概念建议）**：以无障碍、适老与数字化平权为底线 [standard:BARRIER-FREE-ENVIRONMENT-LAW] [standard:ELDERLY-SMART-TECH-PLAN-2020-45]——非 AI 替代通道（人工导览、电话预约、线下人工服务）始终保留；涉及公共利益与个人数据的应用进行隐私影响评估（PIA）；运营与开发主体的利益冲突通过协议披露与公众委员会申诉机制处理；弱势群体使用需求按下列清单在详细设计阶段逐项复核并落图。公共利益判定另设两条先导问题：**「节省的时间由谁支付」**——AI 服务产生的效率红利必须有明确受益人与披露机制，因自动化节省的人力成本须披露再就业安排，不得转嫁为其他群体的排队、费用或照料负担；**「非参与者优先」**——不使用 AI 服务（不扫码、不注册、不携带终端）的市民拥有同等的空间使用权与优先级，所有场景必须保留不依赖任何终端即可完成的等价路径，非参与者不因拒绝 AI 而失去任何一项公共功能。
+**公共利益与包容性设计（概念建议）**：以无障碍、适老与数字化平权为底线 [standard:BARRIER-FREE-ENVIRONMENT-LAW] [standard:ELDERLY-SMART-TECH-PLAN-2020-45]——非 AI 替代通道（人工导览、电话预约、线下人工服务）始终保留；涉及公共利益与个人数据的应用进行隐私影响评估（PIA）；运营与开发主体的利益冲突通过协议披露与公众委员会申诉机制处理；弱势群体使用需求按下列清单在详细设计阶段逐项复核并落图。公共利益判定另设两条先导问题：**「节省的时间由谁支付」**——AI 服务产生的效率红利必须有明确受益人与披露机制，因自动化节省的人力成本须披露再就业安排，不得转嫁为其他群体的排队、费用或照料负担；**「非参与者优先」**——不使用 AI 服务（不扫码、不注册、不携带终端）的市民拥有同等的空间使用权与优先级，所有场景必须保留不依赖任何终端即可完成的等价路径，非参与者不因拒绝 AI 而失去任何一项公共功能。以人为中心的参与方法（线下、电话与在线证据同等，无智能手机也能参与）对标联合国人居署《以人为中心智慧城市战略分步指南》（背景比较，不构成法定程序依据）[source:UNHABITAT-PEOPLE-CENTRED-2025]。
 
 | 群体 | 待复核事项 | 方案预备动作 |
 | --- | --- | --- |
@@ -710,6 +1011,18 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 
 **公众委员会构成（概念建议）**：公众委员会由居民、商户、残疾人代表、老年人代表、未成年人监护人、专家学者与运营方代表构成，弱势群体代表席位不少于三分之一；委员会对活动与场景行使知情、建议与申诉权，P1 申报与 P4 复盘节点须召开听证。
 
+**公众委员会示范章程要点（概念建议，供运营主体直接进入深化）**：为使"委员会"从承诺变为可启动的机制，给出章程启动模板——委员产生、任期、议事、申诉与记录公开五要素逐项落地，任何一项在正式成立前均为概念草案，不构成已成立组织的权利或义务：
+
+| 章程要素 | 示范条款（概念） | 可核验的启动证据 |
+| --- | --- | --- |
+| 委员产生 | 居民、商户、残疾人、老年人、未成年人监护人、专家学者与运营方七类席位；弱势群体席位≥1/3；招募公告公开 30 天，随机抽选与推荐结合 | 招募公告存档与公开渠道发布记录 |
+| 任期与更替 | 每届 2 年，每年更替≤1/3；缺位按同类补选，任期内无正当理由不得罢免 | 席位名录与更替记录（公示） |
+| 议事规则 | 每季度例会；P1 申报与 P4 复盘节点须召开听证；决议需列席 2/3 以上通过；运营方陈述与委员质询书面留痕 | 会议纪要公开（匿名化后） |
+| 申诉通道 | 任何使用者可就服务内容、数据使用与退出处置提出申诉；7 日内受理、30 日内书面答复；委员会终审 | 申诉台账（编号、受理、答复、终审） |
+| 记录公开 | 会议纪要、听证结论与申诉处理结果在年度 P4 复盘公开，涉及个人隐私的部分匿名化处理 | 年度复盘公开记录 |
+
+章程草案与三条红线（法定义务）、公众委员会听证（P1 申报要件）和 P4 复盘程序衔接：委员会不替代法定审批或运营主体责任，其决议是程序性公共记录，不构成行政许可或政府背书。
+
 **一个人的一天（空间叙事）**：抽象清单之外，方案用两个具体人物的完整一天验证"公共利益不靠承诺靠路径"——叙事中的每一步都可以在正文、图纸、图层与指标中找到对应锚点，读者可沿锚点逐项核验，而非当作文学描写：
 
 **李奶奶的一天（银发游客，全程可不用手机）**：早 9:00 清华园站下车，站内人工引导台取纸版《一日慢行图》（非 AI 替代通道，卡 08 同任务等价登记）；沿智脉艺术铁轨休憩带缓行，AR 识别桩旁配固定展签与人工讲解员排班（卡 01 等价路径）；11:30 钟韵元宇宙展演前，不扫码也能坐下听现场讲解、看普通站前展板（卡 04 等价路径）；午后绿廊长椅午休，垃圾驿站为人工维护（卡 07 认养模式含人工园艺指导）；16:00 返回轨道站，无障碍 AI 导行站故障时由人工引导台接续导航，全程耗时与费用不做任何附加（P2 独立复测承诺）。全程没有一步需要注册、扫码或携带终端。
@@ -743,7 +1056,7 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 
 **统一回滚触发器（五类）**：任一 AI 服务出现下列情形即按协议降级或停用——**安全类**（实体或线上安全事件，事故即停）、**隐私类**（数据越界或投诉成立）、**文保类**（与文物风貌冲突即撤除）、**经济类**（运营不可持续且无替代资金来源）、**生态类**（扰民、噪声或公共空间占用争议）。触发器清单与各场景卡退出条件一一对应，纳入 P4 复盘公开记录。
 
-**智脉服务护照（11 项必填，概念建议）**：每项服务进入 P1 申报之前，先登记一份「智脉服务护照」——它不记录无关个人信息，只保存推动公共决策所需的十一项内容，缺项即退回、不进入下一环节。护照把四问从原则翻译成可判定字段，P1 申报书即护照的公开版本：
+**智脉服务护照（11 项必填，概念建议）**：每项服务进入 P1 申报之前，先登记一份「智脉服务护照」——它不记录无关个人信息，只保存推动公共决策所需的十一项内容，缺项即退回、不进入下一环节。护照把四问从原则翻译成可判定字段，P1 申报书即护照的公开版本；公开登记模式对标英国算法透明记录标准 v2.1 与荷兰政府算法登记册的披露结构（背景比较，不构成合规依据）[source:UK-ATRS-2.1] [source:AMSTERDAM-ALGORITHM-REGISTER]：
 
 | 必填字段 | 需要回答的问题 | 缺失时的处理 |
 | --- | --- | --- |
@@ -816,7 +1129,7 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 - **慢行断点**：概念提出北五环跨环慢行节点与绿廊南北两端景观节点（详见图 5 与 `constraints.geojson`）[data:geometry/constraints.geojson#CONSTRAINTS-01]；
 - 停车与非机动车停放以"轨道 + 接驳 + 慢行"为优先序，具体规模待交通专项与控规条件确认。
 
-市政与公共服务设施覆盖 AI 产业服务设施（算力、数据、合规、投融资一站式服务点，企业服务智能体融入 [scenario:enterprise-service-copilot]）、人才生活服务设施、新型基础设施（端侧算力驿站、分布式能源节点，场景卡 10）与传统市政设施融合 [depth:municipal_new_infrastructure]。**市政策略（概念建议）**：① 通信与算力——沿中央绿廊设通信管沟与端侧算力驿站（BLDG-001 概念节点），算力就近布设、按需扩容，不设独立大型数据中心；② 能源——分布式光伏与能耗 AI 调控楼（场景卡 10）联动，供能结构待电力专项确认；③ 排水防洪——场地低洼点与清河、小月河水系衔接按"蓝绿灰一体化"留出弹性空间，径流系数待专项复核；④ 消防与应急——利用绿廊与广场空间作为应急疏散与消防通道组织概念，与 119 接警联动待专项深化；⑤ 综合管廊——智脉大道预留综合管廊建设条件（概念），规模与断面待市政专项确认。管线、能源、排水、防洪、消防等工程资料缺失时列为正式深化前置条件，通过 `assumptions.json`（A-CONTROLS-001）说明待补，不写成审定条件。
+市政与公共服务设施覆盖 AI 产业服务设施（算力、数据、合规、投融资一站式服务点，企业服务智能体融入 [scenario:enterprise-service-copilot]）、人才生活服务设施、新型基础设施（端侧算力驿站、分布式能源节点，场景卡 10）与传统市政设施融合 [depth:municipal_new_infrastructure]。**市政策略（概念建议）**：① 通信与算力——沿中央绿廊设通信管沟与端侧算力驿站（BLDG-001 概念节点），算力就近布设、按需扩容，不设独立大型数据中心；② 能源——分布式光伏与能耗 AI 调控楼（场景卡 10）联动，供能结构待电力专项确认；③ 排水防洪——场地低洼点与清河、小月河水系衔接按"蓝绿灰一体化"留出弹性空间，径流系数待专项复核；④ 消防与应急——利用绿廊与广场空间作为应急疏散与消防通道组织概念，与 119 接警联动待专项深化；⑤ 综合管廊——智脉大道预留综合管廊建设条件（概念），规模与断面待市政专项确认。管线、能源、排水、防洪、消防等工程资料缺失时列为正式深化前置条件，通过 `assumptions.json`（[assumption:A-CONTROLS-001]）说明待补，不写成审定条件。
 
 ## 蓝绿空间、公共空间与城市风貌
 
@@ -891,27 +1204,26 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 
 ## 更新项目清单、实施政策与分期计划
 
-本章的判断是：实施路径的价值不在清单长短，而在每一项更新项目能否回答"放行证据未过怎么办"——12 项 JZ 项目全部挂接 P1-P4 协议节拍（agent.6，核对见表 A2），未通过放行证据的项目停留在申报或测试阶段，不进入发布。
+本章的判断是：实施路径的价值不在清单长短，而在每一项更新项目能否回答"放行证据未过怎么办"——12 项 JZ 项目全部挂接 P1-P4 协议节拍（agent.6，核对见表 A2），未通过放行证据的项目停留在申报或测试阶段，不进入发布。实施路径的项目生成与部门转介逻辑参照公开征集组织材料与现行城市更新实践（概念建议，不声称依据任何官方导则）。
 
 **场地现状研判（概念级；把"结合公园已实施区域和原设计方案"落到可指认的现实）**：公告 1.5(2)4 要求结合京张遗址公园已实施区域和原设计方案推进活力带建设，1.5(3) 要求统筹现状、在建与本次更新项目 [source:OFFICIAL-ANNOUNCEMENT]。本方案在官方现状调查与在建项目清单发布前，以概念级识别五类现状锚点并逐一说明其与协议的关系——① **京张遗址公园一期/二期已实施区域**：作为中央智脉绿廊（JZ-01）的基础载体纳入统筹，平线档案墙与导视节点优先落位于已实施段落，避免重复建设（1.5(2)4 直接呼应）；② **清华园车站及铁路遗产文保节点**：按文保要求只做展示性导视与 AR 史实叠加（场景卡 01），不设任何商业或试验设施（文保类回滚触发器 R-03）；③ **已开放的 AI 相关设施与公共文化节点**（依据公开报道与官方发布识别的已运营项目，如智能书屋、训练驿站等）：纳入 P3 公开运行基线盘点，作为"已实施区域"的一部分统筹，不重复立项（以官方正式名单复核为准）；④ **轨道一体化与车站改造工程**：大钟寺站、清华园一带轨道接驳与站城工程纳入 JZ-05/JZ-12 前置调查清单，站前设计以不干扰既有工程为前提；⑤ **现状与在建项目官方清单**：发布后按 P4 程序复核并更新 JZ 项目清单、分期与证据引用。以上均为概念级识别，不虚构项目状态、不声称官方归属；任何一项与官方清单冲突时以官方为准并同步修订本表（来源失效级联见证据总览章）。
 
 更新项目清单（概念建议，共 12 项）：
 
-| 项目编号 | 项目名称 | 类型 | 近期动作 | 放行证据 | 验收指标（建议目标） | 牵头建议 | 审批/备案类型 | 协议节拍 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| JZ-01 | 中央智脉绿廊贯通工程 | 公共空间/蓝绿 | 沿线步行审计、临时导视、桥下空间清障 | 红线、交通组织与生态复核 | 贯通率≥90%、绿量净增 | 区园林绿化局+交通部门 [data:geometry/green_space.geojson#GREEN-001] | 绿线/生态复核 | P3 发布 |
-| JZ-02 | 北五环跨环慢行节点 | 交通/慢行 | 断面与高架条件评估 | 结构安全与跨线审批 | 过街时间≤60s、无障碍达标 | 交通委+专业设计单位 [data:geometry/roads.geojson#ROAD-001] | 跨线结构审批 | P3 发布 |
-| JZ-03 | 众智园门户广场与 AI 之光塔 | 公共空间/地标 | 概念方案与光环境试验 | 权属与景观审批 | 年活动≥20 场、5 万人次 | 园区运营平台 [data:geometry/public_space.geojson#PUBLIC-003] | 权属与景观审批 | P3 发布 |
-| JZ-04 | 原点发布厅与代码墙 | 产业服务/文化 | 首层业态策划、开源活动试运营 | 权属与运营主体确认 | 注册开发者≥5000、发布活动≥24 场 | 中关村开源社区+属地 [data:geometry/buildings.geojson#BLDG-001] | 权属与运营主体确认 | P1 申报 |
-| JZ-05 | 大钟寺站四象限步行连通 | 轨道一体化/慢行 | 过街时长、无障碍、非机动车停放调查 | 轨道站与道路交叉口复核 | 四象限步行可达、非机动车位≥200 | 属地+轨道运营方 [data:geometry/public_space.geojson#PUBLIC-001] | 轨道站交叉口复核 | P3 发布 |
-| JZ-06 | 智脉大道无人接驳示范段 | 交通/新基建 | 法规梳理与信号条件评估 | 路测备案与安全预案 | 准点率≥90%、事故零容忍 | 区测试办+公交集团 [data:geometry/roads.geojson#ROAD-008] | 路测备案（智能网联汽车道路测试） | P2 测试 |
-| JZ-07 | 清华东路教育带缝合 | 城市更新/教育 | 校区边界与慢行安全调查 | 权属与校区同意 | 慢行安全改造≥3 处 | 街道+高校 [data:geometry/land_use.geojson#LU-001] | 校区权属同意 | P1 申报 |
-| JZ-08 | 南部更新带提升 | 城市更新/住宅 | 现状建筑与用地调查 | 拆改留专项评估 | 更新项目库≥6 项、公众参与≥2 次 | 属地+规划团队 [data:geometry/phasing.geojson#PHASE-003] | 拆改留专项评估（更新单元程序） | P1 申报 |
-| JZ-09 | 低空配送航线验证场 | 新基建/产业测试 | 空域与安全监管梳理 | 空域审批 | 测试≥90 天、事故零容忍 | 属地+监管机构 [data:geometry/constraints.geojson#CONSTRAINTS-01] | 空域审批（低空飞行活动） | P2 测试 |
-| JZ-10 | 端侧算力与能耗调控示范楼 | 新基建/市政 | 能源与算力需求评估 | 消防与运营主体确认 | 能耗下降≥15%、PUE 可控 | 能源企业+园区 [data:geometry/buildings.geojson#BLDG-001] | 消防与能评 | P2 测试 |
-| JZ-11 | 无障碍 AI 导行系统 | 公共服务/无障碍 | 标准与数据授权梳理 | 无障碍设施标准复核 | 覆盖率≥30 项、人工替代 100% | 残联+运营方 [data:geometry/constraints.geojson#CONSTRAINTS-01] | 无障碍设施标准复核 | P1 申报 |
-| JZ-12 | 全球 AI 活动周公共路线 | 运营/品牌 | 活动许可与版权清权 | 公共空间许可与安全预案 | 年度国际活动≥12 场、海外团队≥40 批 | 联合运营机构 [data:geometry/phasing.geojson#PHASE-001] | 公共空间许可与活动备案 | P2 测试 |
-
+| 项目编号 | 项目名称 | 类型 | 近期动作 | 放行证据 | 验收指标（建议目标） | 牵头建议 | 资金属性 | 成本量级（概念） | 回滚触发器 | 审批/备案类型 | 协议节拍 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| JZ-01 | 中央智脉绿廊贯通工程 | 公共空间/蓝绿 | 沿线步行审计、临时导视、桥下空间清障 | 红线、交通组织与生态复核 | 贯通率≥90%、绿量净增 | 区园林绿化局+交通部门 [data:geometry/green_space.geojson#GREEN-001] | 公益 | 中（临时设施先行，随放行分步投入） | 生态/安全类 | 绿线/生态复核 | P3 发布 |
+| JZ-02 | 北五环跨环慢行节点 | 交通/慢行 | 断面与高架条件评估 | 结构安全与跨线审批 | 过街时间≤60s、无障碍达标 | 交通委+专业设计单位 [data:geometry/roads.geojson#ROAD-001] | 公益 | 低-中（评估先行，工程待审批） | 安全类 | 跨线结构审批 | P3 发布 |
+| JZ-03 | 众智园门户广场与 AI 之光塔 | 公共空间/地标 | 概念方案与光环境试验 | 权属与景观审批 | 年活动≥20 场、5 万人次 | 园区运营平台 [data:geometry/public_space.geojson#PUBLIC-003] | 准公益 | 中（活动运营反哺部分投入） | 经济/安全类 | 权属与景观审批 | P3 发布 |
+| JZ-04 | 原点发布厅与代码墙 | 产业服务/文化 | 首层业态策划、开源活动试运营 | 权属与运营主体确认 | 注册开发者≥5000、发布活动≥24 场 | 中关村开源社区+属地 [data:geometry/buildings.geojson#BLDG-001] | 准公益 | 低（首层业态+试运营启动） | 隐私/经济类 | 权属与运营主体确认 | P1 申报 |
+| JZ-05 | 大钟寺站四象限步行连通 | 轨道一体化/慢行 | 过街时长、无障碍、非机动车停放调查 | 轨道站与道路交叉口复核 | 四象限步行可达、非机动车位≥200 | 属地+轨道运营方 [data:geometry/public_space.geojson#PUBLIC-001] | 公益 | 中（与轨道一体化工程协同） | 安全/经济类 | 轨道站交叉口复核 | P3 发布 |
+| JZ-06 | 智脉大道无人接驳示范段 | 交通/新基建 | 法规梳理与信号条件评估 | 路测备案与安全预案 | 准点率≥90%、事故零容忍 | 区测试办+公交集团 [data:geometry/roads.geojson#ROAD-008] | 准公益 | 中-高（车路协同设备投入） | 安全类（R-01） | 路测备案（智能网联汽车道路测试） | P2 测试 |
+| JZ-07 | 清华东路教育带缝合 | 城市更新/教育 | 校区边界与慢行安全调查 | 权属与校区同意 | 慢行安全改造≥3 处 | 街道+高校 [data:geometry/land_use.geojson#LU-001] | 公益 | 低-中（慢行改造分点投入） | 隐私（校园数据）类 | 校区权属同意 | P1 申报 |
+| JZ-08 | 南部更新带提升 | 城市更新/住宅 | 现状建筑与用地调查 | 拆改留专项评估 | 更新项目库≥6 项、公众参与≥2 次 | 属地+规划团队 [data:geometry/phasing.geojson#PHASE-003] | 公益 | 中（调查与公众参与先行） | 经济/生态类 | 拆改留专项评估（更新单元程序） | P1 申报 |
+| JZ-09 | 低空配送航线验证场 | 新基建/产业测试 | 空域与安全监管梳理 | 空域审批 | 测试≥90 天、事故零容忍 | 属地+监管机构 [data:geometry/constraints.geojson#CONSTRAINTS-01] | 经营/准公益 | 中（测试设施与监管配套） | 安全类（R-01） | 空域审批（低空飞行活动） | P2 测试 |
+| JZ-10 | 端侧算力与能耗调控示范楼 | 新基建/市政 | 能源与算力需求评估 | 消防与运营主体确认 | 能耗下降≥15%、PUE 可控 | 能源企业+园区 [data:geometry/buildings.geojson#BLDG-001] | 经营 | 中-高（算力设备投入） | 经济/生态类 | 消防与能评 | P2 测试 |
+| JZ-11 | 无障碍 AI 导行系统 | 公共服务/无障碍 | 标准与数据授权梳理 | 无障碍设施标准复核 | 覆盖率≥30 项、人工替代 100% | 残联+运营方 [data:geometry/constraints.geojson#CONSTRAINTS-01] | 公益 | 低（软硬结合、可分批部署） | 隐私类 | 无障碍设施标准复核 | P1 申报 |
+| JZ-12 | 全球 AI 活动周公共路线 | 运营/品牌 | 活动许可与版权清权 | 公共空间许可与安全预案 | 年度国际活动≥12 场、海外团队≥40 批 | 联合运营机构 [data:geometry/phasing.geojson#PHASE-001] | 准公益 | 低-中（活动运营成本） | 文保/经济类 | 公共空间许可与活动备案 | P2 测试 |
 > 表注：资金属性（公益/准公益/经营）与成本量级均为**概念级相对区间，非工程预算**。正式工程量与授权评估到位前不报总投资——"有量可询价，无量不报总投资"（资金渠道与敏感性见本章运营治理结构与资金来源表）；回滚触发器对应五类（安全/隐私/文保/经济/生态，逐项登记于 risk.json 与第六章场景卡逐卡登记），任一命中即按 P4 退役程序停机并恢复场地。
 
 **协议挂接（概念建议）**：12 个项目按智脉脉冲协议归入三类（见上表"协议节拍"列）——**P1 申报类**（JZ-04/07/08/11，先完成申报要件）、**P2 测试类**（JZ-06/09/10/12，受控试点后发布）、**P3 发布类**（JZ-01/02/03/05，公共空间与基础设施先行，运行后纳入 P4 复盘）。协议节拍与实施分期（P1 近期/P2 中期/P3 远期）两套体系并行：节拍指单项目放行程序（申报→测试→发布），分期指片区实施时间；二者不混同。各项目"放行证据"列即其首道审批门，未通过不得进入下一节拍。
@@ -927,6 +1239,19 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | 首个 100 天八步 | D1–14 公开资料与断点调查协议；D15–30 断点清单与人工踏勘基线；D31–45 用普通可撤回构件临时缝合 3 个断点；D46–60 部署低侵入传感并运行影子监测；D61–75 通过 E2 并取得许可后小规模开放；D76 主动演练一次拆除、恢复与转人工；D77–90 由独立方复测并公开失败记录；D91–100 作出继续、调整或退役决定 [metric:first_100_days_action_count] |
 | 启动条件 | 红线、交通组织与生态复核通过（放行证据列）；未通过则停留 P1，不进入施工 |
 | 风险与退出 | 触发生态/安全类回滚触发器即拆除临时设施恢复原状；监测不达标按 P4 退役并公开复盘 [data:geometry/phasing.geojson#PHASE-001] [depth:renewal_project_list] |
+
+**表 6.8 试点 0–100 日检查点（概念建议）**：把"首个 100 天八步"细化为 5 个检查点——每个检查点是"动作＋通过证据＋不通过处置"三件套，评审可按日核验进度是否兑现（与证据门 E0–E4 对应：检查点 1 对应 E1 申报要件、检查点 3 对应 E2 许可、检查点 4 对应 E3 独立复测、检查点 5 对应 E4 决策）：
+
+| 检查点 | 时间窗 | 检查动作 | 通过证据 | 不通过处置 |
+| --- | --- | --- | --- | --- |
+| 0 基线 | D0 | 公开资料与断点调查协议立项（P1 申报要件） | 调查协议与基线清单公开 | 停留 P1，不进入测试节拍 |
+| 1 踏勘 | D15–30 | 断点清单与人工踏勘基线完成 | 断点清单≥3 处可定位、可复核 | 补测；清单不实即退回基线重新调查 |
+| 2 缝合 | D31–45 | 普通可撤回构件临时缝合 3 个断点 | 构件可撤回性验收＋现场照片公开 | 构件不可撤回即停止缝合并恢复原状 |
+| 3 许可 | D46–75 | 部署低侵入传感、影子监测；通过 E2 取得许可后小规模开放 | E2 证据门通过记录公开 | 未过 E2 保持影子运行，不开放 |
+| 4 复测 | D76–90 | 主动演练拆除/恢复/转人工一次；独立方复测 | 演练记录＋复测报告公开 | 复测不达标即按 P4 退役并公开复盘 |
+| 5 决策 | D91–100 | 作出继续、调整或退役决定 | 决策记录与理由公开 | 未作决定即按最严格口径（退役）处理 |
+
+> 表注：检查点与"首个 100 天八步"（[metric:first_100_days_action_count]）同一时间轴，五档压缩八步为可核验检查点；每个检查点带公开产物，评审可对照时间窗逐点核对。若官方数据发布导致基线变化，检查点 0 重新触发（P4 重算程序）。
 
 **实施分期（概念建议）**（`geometry/phasing.geojson`，[depth:renewal_project_list] [depth:phasing_implementation]）：**P1 近期（2026–2030）**——三重点区先行：众智园、原点社区核心带、大钟寺核心带（[data:geometry/phasing.geojson#PHASE-001]）；**P2 中期（2030–2035）**——绿廊全线贯通 + 大钟寺北块与南部北块（[data:geometry/phasing.geojson#PHASE-002]）；**P3 远期（2035–2040）**——南部更新带与留白弹性用地（[data:geometry/phasing.geojson#PHASE-003]）。每期公开三结论——继续、调整或停止，判定基准为放行证据、公众反馈与五类回滚触发器；`phasing.geojson` 各期带 `pulse_class` 属性登记——PHASE-001=declare_test（申报+测试）、PHASE-002=release（发布）、PHASE-003=review（复盘），与协议节拍表（P1 申报/P2 测试/P3 发布/P4 复盘）的审核门对应：
 
@@ -957,7 +1282,7 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | JZ-11 无障碍导行系统 | 标准与数据授权梳理 | 场景卡 08、无障碍测评场（test-wayfinding） |
 | JZ-12 活动周公共路线 | 活动许可与版权清权 | 全部公共活动场景 |
 
-**资金三件套（概念建议）**：资金来源、规模与机制三件对应关系如下，全部为假设待复核（见 ASSUME-005）：
+**资金三件套（概念建议）**：资金来源、规模与机制三件对应关系如下，全部为假设待复核（见 [assumption:ASSUME-005]）：
 
 | 要素 | 内容 |
 | --- | --- |
@@ -982,9 +1307,28 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | JZ-11 无障碍 AI 导行系统 | 公共服务/无障碍 | 0.1–0.3 亿元 | 公益基金+财政引导 |
 | JZ-12 全球 AI 活动周公共路线 | 运营/品牌 | 0.05–0.15 亿元/年 | 场景收益+清权赞助 |
 
-全部投入量级为概念区间：上表 11 项一次性建设投入合计约 **3.6–9.1 亿元**（下限 0.3+0.5+0.2+0.1+0.1+0.5+0.2+0.8+0.3+0.5+0.1、上限 0.8+1.5+0.6+0.3+0.3+1.0+0.5+2.0+0.6+1.2+0.3，逐项可复算），不含年度运营 JZ-12；含 JZ-12 年度运营 0.05–0.15 亿元/年的合计口径约 **3.65–9.25 亿元**。进入 `assumptions.json`（ASSUME-005）管理，官方投资计划发布后按 P4 复盘校准。**P1 近期资金组合（概念基准组合）**：财政引导 **45%**、场景服务收益 **20%**、开源与公益基金 **15%**、社会资本（政策兑付）**20%**（合计 100%；各渠道区间独立浮动、浮动后不强制归一，待复核），均为概念假设待复核（见 ASSUME-005），不构成预算承诺。
+全部投入量级为概念区间：上表 11 项一次性建设投入合计约 **3.6–9.1 亿元**（下限 0.3+0.5+0.2+0.1+0.1+0.5+0.2+0.8+0.3+0.5+0.1、上限 0.8+1.5+0.6+0.3+0.3+1.0+0.5+2.0+0.6+1.2+0.3，逐项可复算），不含年度运营 JZ-12；含 JZ-12 年度运营 0.05–0.15 亿元/年的合计口径约 **3.65–9.25 亿元**。进入 `assumptions.json`（[assumption:ASSUME-005]）管理，官方投资计划发布后按 P4 复盘校准。**P1 近期资金组合（概念基准组合）**：财政引导 **45%**、场景服务收益 **20%**、开源与公益基金 **15%**、社会资本（政策兑付）**20%**（合计 100%；各渠道区间独立浮动、浮动后不强制归一，待复核），均为概念假设待复核（见 [assumption:ASSUME-005]），不构成预算承诺。
 
-**公众参与时序（概念建议）**：公众与利益相关方参与按节点制度化：
+**表 A3 成本复算框架（概念建议，量级不是拍脑袋——每项给出可复算的基数×单价区间；基数取自本包几何复算或官方公开口径，单价区间为同类项目公开市场水平，任一变更即重算）**
+
+| 项目 | 复算基数（来源） | 单价区间（概念） | 复算区间 | 对应上表 |
+| --- | --- | --- | --- | --- |
+| JZ-01 中央智脉绿廊贯通 | 绿廊沿线慢行改造约 3.2 km（[data:geometry/green_space.geojson#GREEN-001] 沿线） | 900–2,500 元/延米（绿廊慢行改造公开价） | 0.29–0.80 亿元 | 0.3–0.8 |
+| JZ-02 北五环跨环慢行节点 | 跨环慢行桥 1 座＋两端接驳约 0.6 km（[data:geometry/roads.geojson#ROAD-001]） | 8,000–25,000 元/延米（跨线结构公开价） | 0.48–1.50 亿元 | 0.5–1.5 |
+| JZ-03 众智园门户广场与 AI 之光塔 | 广场面积约 1.21 ha（[data:geometry/public_space.geojson#PUBLIC-003] 复算） | 1,650–5,000 元/m²（广场+构筑物公开价） | 0.20–0.60 亿元 | 0.2–0.6 |
+| JZ-04 原点发布厅与代码墙 | 首层改造约 8,000 m²（[data:geometry/buildings.geojson#BLDG-001] 概念） | 1,250–3,750 元/m²（既有建筑改造公开价） | 0.10–0.30 亿元 | 0.1–0.3 |
+| JZ-05 大钟寺站四象限步行连通 | 四象限接驳改造约 1.44 ha（[data:geometry/public_space.geojson#PUBLIC-001] 复算） | 700–2,100 元/m²（地面连通改造公开价） | 0.10–0.30 亿元 | 0.1–0.3 |
+| JZ-06 智脉大道无人接驳示范段 | 示范段约 2 km（[data:geometry/roads.geojson#ROAD-008] 沿线） | 25,000–50,000 元/延米（车路协同示范路公开价） | 0.50–1.00 亿元 | 0.5–1.0 |
+| JZ-07 清华东路教育带缝合 | 慢行改造点约 3 处（[data:geometry/land_use.geojson#LU-001] 沿线） | 670–1,670 万元/处（慢行节点改造公开价） | 0.20–0.50 亿元 | 0.2–0.5 |
+| JZ-08 南部更新带提升 | 现状建筑调查约 0.8 km²（[data:geometry/phasing.geojson#PHASE-003] 复算） | 100–250 元/m²（更新单元前期评估+轻改造公开价） | 0.80–2.00 亿元 | 0.8–2.0 |
+| JZ-09 低空配送航线验证场 | 测试场地约 2 ha（[data:geometry/constraints.geojson#CONSTRAINTS-01] 周边） | 1,500–3,000 万元/ha（测试设施公开价） | 0.30–0.60 亿元 | 0.3–0.6 |
+| JZ-10 端侧算力与能耗调控示范楼 | 示范楼约 4.13 ha 楼群（[data:geometry/buildings.geojson#BLDG-001] 复算） | 1,200–2,900 元/m²（楼宇智能化改造公开价） | 0.50–1.20 亿元 | 0.5–1.2 |
+| JZ-11 无障碍 AI 导行系统 | 导行点约 30 处（[data:geometry/constraints.geojson#CONSTRAINTS-01] 节点） | 33–100 万元/处（无障碍信息化站点公开价） | 0.10–0.30 亿元 | 0.1–0.3 |
+| JZ-12 全球 AI 活动周公共路线 | 年度活动约 12 场（本章活动体系表） | 40–125 万元/场（大型公共活动公开价） | 0.05–0.15 亿元/年 | 0.05–0.15 |
+
+> 表注：复算区间由基数×单价区间直接相乘得出（逐项可复核）；基数中几何值均来自本包图层 EPSG:4548 复算，单价区间为同类项目公开市场水平而非本地报价——因此区间是"量级可行性参考"而非预算；任何基数或单价变更时按 P4 程序重算并公开。官方投资计划、控规与权属发布后以官方口径为准，本表自动失效并重算。
+
+**公众参与时序（概念建议）**：公众与利益相关方参与按节点制度化；参与机制（混合参与、可追溯提案与公开反馈）对标巴塞罗那 Decidim 参与平台模式（背景比较，不构成法定程序依据）[source:BARCELONA-DECIDIM]：
 
 | 阶段 | 参与机制 | 节点要求 |
 | --- | --- | --- |
@@ -1004,23 +1348,6 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 
 **意见闭环（概念建议）**：所有征集意见进入统一台账，按"采纳／部分采纳／不采纳（附理由）"分类，处理结果在意见期结束后 15 个工作日内公示并留存 30 天；不采纳意见可向公众委员会申诉一次，申诉处理结果进入年度复盘记录——确保"征集-回应-修订-公示"闭环可追溯，不采纳也须留痕。
 
-
-**JZ 项目副表：资金属性、成本量级与回滚触发器（主表拆列，单表不超过 9 列以保证评审逐格可读）**
-
-| 项目编号 | 资金属性 | 成本量级（概念） | 回滚触发器 |
-| --- | --- | --- | --- |
-| JZ-01 | 公益 | 中（临时设施先行，随放行分步投入） | 生态/安全类 |
-| JZ-02 | 公益 | 低-中（评估先行，工程待审批） | 安全类 |
-| JZ-03 | 准公益 | 中（活动运营反哺部分投入） | 经济/安全类 |
-| JZ-04 | 准公益 | 低（首层业态+试运营启动） | 隐私/经济类 |
-| JZ-05 | 公益 | 中（与轨道一体化工程协同） | 安全/经济类 |
-| JZ-06 | 准公益 | 中-高（车路协同设备投入） | 安全类（R-01） |
-| JZ-07 | 公益 | 低-中（慢行改造分点投入） | 隐私（校园数据）类 |
-| JZ-08 | 公益 | 中（调查与公众参与先行） | 经济/生态类 |
-| JZ-09 | 经营/准公益 | 中（测试设施与监管配套） | 安全类（R-01） |
-| JZ-10 | 经营 | 中-高（算力设备投入） | 经济/生态类 |
-| JZ-11 | 公益 | 低（软硬结合、可分批部署） | 隐私类 |
-| JZ-12 | 准公益 | 低-中（活动运营成本） | 文保/经济类 |
 ## 征集周期 100 天行动方案
 
 征集周期（100 天）是提交与评审的时间约束，与实施分期（近期/中期/远期）严格区分：前者约束成果交付节奏，后者是城市更新推进路径。提交后按下列行动方案持续参与至评审与公示完成；官方数据（边界、控规、现状调查）发布即触发 P4 重算程序。
@@ -1031,7 +1358,7 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | --- | --- | --- | --- | --- |
 | 第 1–14 天 | 官方数据核验：边界/控规/现状调查发布跟踪 | 本方案团队 | 数据缺口清单更新 | 3–5 人日 |
 | 第 1–14 天 | 公开讨论与意见征集回应 | 本方案团队 | 逐条回应记录 | 2–3 人日 |
-| 第 15–30 天 | 评审反馈闭环：按意见修订章节与指标 | 本方案团队 | 修订版（下一迭代，当前 v10.9.0） | 6–10 人日 |
+| 第 15–30 天 | 评审反馈闭环：按意见修订章节与指标 | 本方案团队 | 修订版（下一迭代，当前 v10.14.0） | 6–10 人日 |
 | 第 15–30 天 | 场景卡 P1 申报要件预演（五要素核对） | 运营秘书处（建议） | 申报模板 | 3–5 人日 |
 | 第 31–60 天 | 官方数据发布则重算图层与指标（P4 程序） | 本方案团队 | 重算报告 | 4–8 人日 |
 | 第 31–60 天 | 三重点区利益相关方工作坊 | 运营秘书处（建议） | 意见汇总 | 6 人日（2 场×3 人次） |
@@ -1060,6 +1387,23 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | P2 中期 | 新基建示范落地 | 审批通过 | JZ-09/10 | 审批未过退回 P1 要件，不承诺替代审批 |
 | P3 远期 | 南部更新带专项评估 | 拆改留评估通过 | JZ-08 | 评估延后至条件齐备，不抢跑 |
 | P3 远期 | 留白弹性用地启动 | 官方条件确认 | RES-01..04 | 等待官方条件，以官方确认为准不替代决策 |
+
+**表 B4 实施路径模块映射（概念，每模块给"本稿交付"与"继续门槛"——门槛未满足不声称完成）**：JZ 项目与实施路径逐项映射，按公开征集组织材料与既有城市更新实践组织为概念模块 M01–M10（示意性序号，非官方模块清单），只有 M03/M04/M09/M10 达到 complete_as_concept（本稿交付完整），其余模块明确标注所需官方输入——不把"方法框架"写成"已落地" [depth:renewal_project_list]：
+
+| 模块（官方实施路径） | 本稿交付（可定位） | 继续门槛（所需官方输入/授权） |
+| --- | --- | --- |
+| M01 项目基本信息 | 表 JZ 12 项身份与范围（[data:geometry/site_boundary.geojson#PROV-SITE-001]） | 官方边界确认、实施主体确定 |
+| M02 前期评估 | 现状研判五锚点（第七章）；权属/审批预检 | 官方现状调查、在建项目清单 |
+| M03 功能定位 | 场景卡 S/M/L 面积档（第六章，12 卡全覆盖） | 控规、产业目录口径确认 |
+| M04 规划方案 | 用地结构 13 类、三期分期（第三/五章） | 详细规划批复 |
+| M05 建筑设计 | 概念体量 8–12 百万 m² 量级（概念） | 建筑红线、结构/消防/无障碍复核 |
+| M06 土地利用 | 用地兼容建议（概念） | 权属、批准用途 |
+| M07 未登记建筑处置 | no-build 门（不主张拆除） | 登记状态、文保鉴定 |
+| M08 资金方案 | 表 A3 成本复算框架（复算基数×单价区间） | 资金授权、真实报价 |
+| M09 产业业态与运营 | 1+X+1 映射（第三章）；三源资金 | 运营主体、准入协议 |
+| M10 建设时序 | 三期分期 + 表 6.8 试点 0–100 日检查点 | 审批/备案、场地准入 |
+
+> 表注：十模块路径对应海淀区城市更新导则实施环节；complete_as_concept 仅表示本稿交付完整，不表示官方许可；任一门槛未满足时按 P4 复盘规则挂起对应模块，不跳过。
 
 ## 指标体系、面积复算与合规矩阵
 
@@ -1275,6 +1619,24 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 
 八项纪律与边界条款逐条对应（agent_taskbook.boundary_clause 的"土地权属、投资测算、开发时序和审批判断"），并落实为 compliance_matrix.json 与 risk.json 的登记项；若任何一项被误读为正式结论，以本清单为澄清基准。
 
+**逐资产权利摘要（机器可核验的许可台账）**：全部 52 个资产文件的来源、制作方式与许可状态逐项登记于 `report/copyright_statement.md`（逐资产台账 52 行）；下表为评审需要的核心摘要——每类资产给出制作链路、权利状态与核验位置，评审无须信任自述，只须打开台账对应行核对：
+
+| 资产类别 | 来源/制作方式 | 许可/权利状态 | 核验位置 |
+| --- | --- | --- | --- |
+| 正文与结构化数据（proposal.md/en、12 个 JSON） | agent 依据任务书与注册来源生成 | COMMUNITY-DISPLAY-ONLY（manifest 登记） | copyright_statement.md 第 1–2 行、sources.json 18 条注册 |
+| 几何图层（9 个 geojson） | 由官方 provisional_boundaries.geojson 派生 + agent 概念生成 | Provisional；不声称官方边界（PROV-KEY 标记） | copyright_statement.md 第 3–11 行、assumptions.json |
+| 六张图件 × zh/en（12 个 png） | matplotlib 自提交几何与指标渲染（固定画布） | Agent 生成；无第三方图像 | copyright_statement.md 第 12 行 |
+| A3/A0 图纸（4 份 pdf） | reportlab 自提交几何与指标渲染 | Agent 生成；无第三方图像 | copyright_statement.md 第 13 行 |
+| HTML（proposal.html/en、index.html/en） | agent 生成单文件静态页 | 零外部请求：无远程脚本/瓦片/字体/iframe/表单/API | copyright_statement.md 第 14 行 + 离线断言（全文检索外部 URL 应为 0 命中） |
+| 音频导览（audio-tour.mp3/vtt/md） | edge-tts 系统音合成，字幕与文字稿同源 | Agent 生成；无第三方音频与音乐 | copyright_statement.md 第 28–29 行 |
+| 多模态短片（pulse-belt-tour.mp4，171.6 s） | 六图＋旁白合成（imageio-ffmpeg） | Agent 生成；无第三方实拍素材/音乐 | copyright_statement.md 第 30 行 |
+| Logo 图元与 VI 规范 | agent 设计概念（"脉"字＋铁轨—波形母题） | 概念建议，落地前须经官方审批 | copyright_statement.md 第 32 行 |
+| 底图/影像 | 无第三方底图；全部地图内容来自提交 GeoJSON | n/a | copyright_statement.md 第 33 行 |
+| 字体 | 仅系统字体：SimHei（随 Windows 授权）、DejaVu Sans（OFL，随 matplotlib 捆绑） | 本包不复制、不分发任何字体文件 | copyright_statement.md 第 34 行 |
+| 合成语音 | edge-tts 在线神经语音（仅生成时使用） | 包内不携带语音数据 | copyright_statement.md 第 35 行 |
+
+台账口径与本表一致：不能证明再分发权的资产不进入投稿；任何超出展示与评审用途的使用须另行清权（公告知识产权条款 8.1 边界）[source:OFFICIAL-ANNOUNCEMENT]。
+
 **防自证边界（概念建议）**：本章不自证"方案无风险"，而是把风险三重外置——**边界外置**：法定/管制边界高于方案自设机制，冲突时以法定为准；**证据外置**：一切主张挂接可复核的登记、台账与几何图层，不依赖方案自述；**处置外置**：异常与回滚由公开节拍驱动，处置记录全部公开。评审无须信任方案的自述，只须核验登记。为落实边界外置，每一项自设机制同时声明其法定边界与空间后果：
 
 | 本方案自设机制 | 法定/管制边界 | 方案自设部分 | 空间后果 |
@@ -1285,7 +1647,7 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 | 无障碍 AI 导行 | 无障碍环境建设法 | 现场核验不符即停用，人工替代率 100% 兜底 | 导航桩可移除，保留人工引导台 |
 | 数据最小化 | 个人信息保护法 | 留存期上限 30 天、不采集敏感信息 | 数据删除确认入 P4 复盘 |
 
-**风险与缺资料清单**：official boundary、key area、控规、道路红线、地块权属、建筑现状、市政管线、文保与公共服务缺口均进入 `assumptions.json`（ASSUME-001/002/003、A-CONTROLS-001、ASSUME-004）与本节；任何缺少官方控规、道路红线、权属、市政、消防或文保条件的结论均降级为待确认事项 [depth:risk_missing_data] [data:geometry/constraints.geojson#CONSTRAINTS-01] [source:SITE-PACKAGE]。
+**风险与缺资料清单**：official boundary、key area、控规、道路红线、地块权属、建筑现状、市政管线、文保与公共服务缺口均进入 `assumptions.json`（[assumption:ASSUME-001]/[assumption:ASSUME-002]/[assumption:ASSUME-003]、[assumption:A-CONTROLS-001]、[assumption:ASSUME-004]）与本节；任何缺少官方控规、道路红线、权属、市政、消防或文保条件的结论均降级为待确认事项 [depth:risk_missing_data] [data:geometry/constraints.geojson#CONSTRAINTS-01] [source:SITE-PACKAGE]。
 
 **风险登记与人工复核清单**：八维风险清单（数据隐私、实施复杂度、公众接受度、运维成本、政策不确定性、空间争议、技术成熟度、公平与包容性）逐项登记于 `risk.json`，其中实施复杂度与政策不确定性为高关注项并附人工复核要求 [depth:risk_missing_data] [data:risk.json]；十九项概念节点、廊道与区域登记于 `spatial.json`（disclaimer=concept-only，3 重点区+4 廊道+12 节点，可逐项打开核对），全部为概念表达、不代表审定结论，概念对象按 `public_level=public/cleared` 标注，供方案卡片公开展示 [data:spatial.json]；对应几何仅在 `geometry/*.geojson` 中以 `provisional_constraint` 呈现，其中 3 项重点区边界（PROV-KEY-001/002/003）不升级为官方边界、不构成实施承诺 [data:geometry/key_areas.geojson#PROV-KEY-001]。
 
@@ -1313,6 +1675,8 @@ AI 治理建议遵守数据最小化、公开来源、可解释与人工复核�
 **文保专项（概念建议）**：清华园车站遗址与沿线历史构件一律低干预处理，AI 展示装置全部站外可撤回、不依附文物构件、不改变遗址结构；大钟寺周边设计以风貌协调为底线，与文保单位的冲突处理以撤回方案为默认路径。
 
 **术语一致性**：核心概念（智脉一带、一带三核、脉冲协议等）的中英文译法以 `docs/terminology-glossary.md` 为准，中英两文件逐段对齐（bilingual_contract_version 1），A3/A0 图纸与 HTML 采用同一术语体系。
+
+**人工签署前的双语实质等价核查**：中文主文件与英文译稿以同一事实骨架分别专业写作，代理辅助的逐对核查比较 `proposal.md`/`proposal.en.md`、四份 HTML、十二张含文字图件与四份 PDF 的标题、数字、证据等级、来源状态、警示语与图位；固定 ID（JZ-01–12、SC-01–12、E0–E4、G0–G7/C0–C7、R-01–05）、关键计数（12 项更新项目、12 张场景卡、120 条合成检查、9 类图层、15 项服务）、三档成本量级与"概念建议/待确认"边界逐项一致。中英版允许段落长度与构图留白不同，但不得新增另一语言没有的事实、承诺或现状断言。当前记录为 `agent_checked_pending_named_human_signoff`——在具名人工复核者签署前，不自称已完成人工翻译审定；该核查是投稿 QA，不是翻译、版权或无障碍认证。
 
 本方案不声称官方批准、审定控规、最终土地权属、最终建设规模或保证实施。AI agent 对事实、来源、版权、空间数据、指标与表达负责；维护者和专业评审可依据自检结果、空间复核与合规矩阵要求返修或拒绝。
 

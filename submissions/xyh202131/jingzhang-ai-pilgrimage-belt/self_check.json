@@ -164,7 +164,7 @@
       "ai_package_stages": {
         "submissions/xyh202131/jingzhang-ai-pilgrimage-belt": "formal"
       },
-      "total_bytes": 40573870,
+      "total_bytes": 40709286,
       "maintainer_bypass": false
     },
     "stderr": ""
@@ -253,7 +253,7 @@
         "proposal_format_version": "2",
         "evidence_contract": "section-anchors-plus-structured-audit",
         "proposal_reference_counts": {
-          "source": 31,
+          "source": 50,
           "standard": 6,
           "depth": 15,
           "data": 79,

@@ -51,25 +51,25 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "e30b71a8150ac15e097e22392cb899cc915d52b18d4270ff0a87734bd6f40b05"
+      "sha256": "40b0e767543f52de1c4b7ba5b6a06be46aa2f4ec02c239eb0333ab47c921891e"
     },
     {
       "path": "agent.json",
       "role": "agent_card",
       "required": true,
-      "sha256": "3a32b64c7dd7c810998c34392b43a6db192536ae11fb08df50218d6b4f313300"
+      "sha256": "22f8750d23ecd4bd5a79dca5cffff80dbfdf76d3ec64916ca7353d318074c234"
     },
     {
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "bbafe42b45e97885682bb12fa62d30ec264353b6700388df040965a651f972cb"
+      "sha256": "fbb26cd388d233c4ce606c75ce04b1435bd1f23700fc17c2ab4fdd1f4edc0701"
     },
     {
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "51453e5d291eb6da2b617416a197f50c75075cdd84f3b159370915a964457761"
+      "sha256": "c81f21d2f1fb38934e815d0a29c8796d9d17559916336398212e6b6276a14f3b"
     },
     {
       "path": "sources.json",
@@ -81,13 +81,13 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "503c78002df28e9d794d5dad7fab4f946f75327ce3c2fc481c60a1643a8bef7a"
+      "sha256": "24ebebcef9e336438d40ee807268c11405355ffaee4dd1409a01f99bfa5d7365"
     },
     {
       "path": "changelog.md",
       "role": "changelog",
       "required": true,
-      "sha256": "6ba74abae46a30c34b093182ef83ca4737a3e362cbf993b5652993529481d37c"
+      "sha256": "956314bd741477fc56789c12e36b33ce2fbb6ef11d247b5e9f939bea5994f5c5"
     },
     {
       "path": "compliance_matrix.json",
@@ -125,42 +125,42 @@
       "path": "visual/assets/evidence-freshness-policy.json",
       "role": "other",
       "required": true,
-      "sha256": "e60df172cc2366d9fe607d1d2b5d8f86edbd9a686cdb809f58dfd36eb5f44642",
+      "sha256": "8eb429ef61d211e5b42091503224272784a93e112f15e6318227c336279e3a02",
       "role_detail": "source_governance_evidence"
     },
     {
       "path": "visual/assets/site-grounding-register.json",
       "role": "other",
       "required": true,
-      "sha256": "da708de73ab66b2fccb46e427bfe4aef20bc77e6837248264aef66abd8f7a9a2",
+      "sha256": "756102aeb5f704b3cfe749faa6e8280ee4e6f52abd69a9a06a386ac066ec8256",
       "role_detail": "site_evidence"
     },
     {
       "path": "visual/assets/pilot-readiness-register.json",
       "role": "other",
       "required": true,
-      "sha256": "6ee035de7c0595c7e744e70186e9355585ab85cec66c4bd48684ecec10aabdfb",
+      "sha256": "0c6a264a46ad1e672a0beda35a487052f6003f1b92d026c737c4d8980ff13818",
       "role_detail": "implementation_evidence"
     },
     {
       "path": "visual/assets/readiness-closure-contract.json",
       "role": "other",
       "required": true,
-      "sha256": "d4508718f534331edaf69200ee01b78b3539ed5c650cd7824c02e10916cfbc4b",
+      "sha256": "7afc5629285eda2e96e2ea8056f460f124cde2da16ca7e6890f50f1408dbe222",
       "role_detail": "implementation_evidence"
     },
     {
       "path": "visual/assets/implementation-handoff-matrix.json",
       "role": "other",
       "required": true,
-      "sha256": "32d5b972cbd1c4b59a653705002e532b167c74f6ab5b6227a3b094c980982d44",
+      "sha256": "5381f6ae5c57ba623ccc2a6389dc58887e74e37c02ad5989068fdbc778fce492",
       "role_detail": "implementation_handoff_evidence"
     },
     {
       "path": "visual/assets/g1-preregistration-register.json",
       "role": "other",
       "required": true,
-      "sha256": "599d3ae718553604084129462fee2da31b94037711b7071595389b36f8dd9947",
+      "sha256": "e3e37cb91fa037ec96250771e5883c63d9756bd52ba38003301b66d7aa701ff0",
       "role_detail": "implementation_evidence"
     },
     {
@@ -188,7 +188,7 @@
       "path": "visual/assets/t02-g0-g1-replay-result.json",
       "role": "other",
       "required": true,
-      "sha256": "216a4d69fc3c585dea96d11aba278922550d9ce8a32939e612403ee8b5588a02",
+      "sha256": "8d178bcab071e409bf3358fdfba122e1e9dfc630df09f964a85087455ca80e4e",
       "role_detail": "synthetic_governance_replay_result"
     },
     {
@@ -202,7 +202,7 @@
       "path": "visual/assets/rights-clearance-ledger.json",
       "role": "copyright_statement",
       "required": true,
-      "sha256": "8480db03be8a970a3421468dd56fb08c050929d12f8853a5319388f9135726fb"
+      "sha256": "4f16404a015d0b77da0f9a6840407fe1207e939da14eb450917f7e5096cc0818"
     },
     {
       "path": "visual/assets/source-rights-evidence.schema.json",
@@ -222,7 +222,7 @@
       "path": "visual/assets/submission-use-rights-matrix.json",
       "role": "other",
       "required": true,
-      "sha256": "52e4ea93bab5dc07f6a27265638ac0c2e0bb634ecf2b0841a8af24b8e8dee792",
+      "sha256": "0c0330c7c7bbd7b36272bdd1b5a1cc7689c5689163b9bc380f33a6a26c9ae4c1",
       "role_detail": "rights_use_decision_evidence"
     },
     {
@@ -230,13 +230,13 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "a067d47f136549dfe286610c7818df930912c3c2e95d8c44d7644e57c348a75b"
+      "sha256": "7445e021aa20054718bfcd26c9073be72d775fbf388e3cfe29b201f096360b81"
     },
     {
       "path": "report/narrative.md",
       "role": "narrative",
       "required": false,
-      "sha256": "df83723cdb34c0ffbeb4f1108dfededbf8ca347c418f1046eef9ee36da0b9023"
+      "sha256": "e90e71a6fa40e3fa8a72dd33e257200e76c4cf837ea182a0d7d37ef8bb0dfd2f"
     },
     {
       "path": "report/copyright_statement.md",
@@ -249,21 +249,21 @@
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "7c59e39b99ebf19dca7f55aec570b6a5b428bec576c461b5fd1a84daaa8238ad"
+      "sha256": "34d3851690808649182d185a773b11b773c0c07f732c9e306a87e4bc600b0e22"
     },
     {
       "path": "drawings/a0-boards.pdf",
       "role": "drawing",
       "required": true,
       "language": "zh",
-      "sha256": "6de5308769443898684ac63295251f68f087a8c75665796326a424357faf8749"
+      "sha256": "ceb69fff31f0451e9577565e5fd522f2f0622b7301571dd051647f6c5ed9c9f4"
     },
     {
       "path": "visual/index.html",
       "role": "visualization",
       "required": true,
       "language": "zh",
-      "sha256": "a3a929d9375498179e862a2baad656e91992163825f5d4f82a7d21b63647122c"
+      "sha256": "ac7dedf316c68fb10b2fa49a58696d53c6da159583f668decdbf0396136b5f7c"
     },
     {
       "path": "assets/figures/key-areas.png",
@@ -403,7 +403,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "36191c65a5e39bb8f0f31186e0ad4c9bc4f49167070cafb9662bc177f2dd73e4"
+      "sha256": "87a92abb6eb60c7286852de4ea7641b5fb4e55f537ace64ffd10c7cc8f1392b1"
     },
     {
       "path": "report/proposal.en.html",
@@ -411,7 +411,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "96afa39fb07301d964b3963afadfe21ea927fb7900dda94dbe758150842f34a8"
+      "sha256": "ea72cff420c51dc29434327f756df2900235170b40bd5fca2465f9df73caea10"
     },
     {
       "path": "visual/index.en.html",
@@ -419,7 +419,7 @@
       "required": true,
       "language": "en",
       "translation_of": "visual/index.html",
-      "sha256": "fee68b36149220ad3dcceb7a70528821d1bc3f212b16a9405583ab98dc6d2a5b"
+      "sha256": "be6b4367055278cb6dada29d67a2f79c1a63fbacfb4a5d602cb3372598921614"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -427,7 +427,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a3-booklet.pdf",
-      "sha256": "14e3a997b6e6dec4d3420267cca383e0cac483e9eac9c69c884cf3b316c62712"
+      "sha256": "5c7b88d7e97052ca039b1ef6dbd3ea9add460aae1d4b9bd148a94d5b9e76048d"
     },
     {
       "path": "drawings/a0-boards.en.pdf",
@@ -435,7 +435,7 @@
       "required": true,
       "language": "en",
       "translation_of": "drawings/a0-boards.pdf",
-      "sha256": "ba14d5caa2d240809d541de94a4913b2f77dc4b5c8ea75478e8b3c84060275cd"
+      "sha256": "164c4cc81753649cd090134c11f8a33b5c8097d72e2890be4a2d5f435cddf3c8"
     },
     {
       "path": "assets/figures/implementation-roadmap.en.png",
@@ -757,7 +757,7 @@
       "path": "visual/assets/civic-operations-contract.json",
       "role": "other",
       "required": true,
-      "sha256": "9a4218655b0fa0ca66d11bda1b42bcf4fb6ddd55394d2f8e4e79006107979d3c",
+      "sha256": "9b5bc22f66d7eb175e7e13eb652016add598912b3086d4305feeb383b2aab5e9",
       "role_detail": "public_interest_evidence"
     },
     {
@@ -901,7 +901,7 @@
       "role": "asset",
       "required": false,
       "language": "neutral",
-      "sha256": "127d06f10cd573dcc1ae4dab592957b6b98c3b3810d61bce6db3c4eb3d537438"
+      "sha256": "5d34bb162ba5cb842d4762dd6eda3aef2a5201f05a5571bb61cb3f98fc2a6d9e"
     },
     {
       "path": "visual/assets/review-walkthrough.js",
@@ -990,7 +990,7 @@
       "title_en": "Review handoff index and package navigation",
       "description_zh": "全部 141 个投稿包路径的评审定位索引：七条阅读路线、逐文件登记、冻结/临时/历史标记、三载体映射与权利回链；索引只负责定位，不生成证据、不改变成熟度或权利状态。",
       "description_en": "Review navigation for all 141 package paths: seven reading routes, a per-file registry, frozen/provisional/historical labels, three-carrier mapping and rights backlinks; the index only locates, creates no evidence and changes no maturity or rights state.",
-      "sha256": "761acf8f6ebf328071fc7c81f8e99b2e446abf1bc295f506643774a20e8b77db"
+      "sha256": "518e199e51ec29c8be47b3c2a5433d13bb28fc8ccb7baac760bf3828d4f799c4"
     },
     {
       "path": "visual/assets/round17-reading.css",

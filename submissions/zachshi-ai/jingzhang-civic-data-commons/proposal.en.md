@@ -9,7 +9,7 @@ license: "COMMUNITY-DISPLAY-ONLY"
 summary: "Restructuring the Jingzhang AI Innovation Belt into a service-oriented city spine built on 'data as a public good': one spine (the open civic-data axis), three hearts (Zhongzhiyuan data factory, AI-Origin community service living room, Dazhongsi enterprise data port), and many nodes (citizen-participatory AI service pods). Public data opens along the belt; citizens and developers co-create AI services at co-creation nodes; the digital platform and physical space are designed as one, forming a governable, experienceable, and replicable civic-data commons."
 tracks: ["ai-public-services", "civic-agent-governance"]
 scenarios: ["ai-health-service-navigation", "enterprise-service-copilot", "public-safety-operations-review", "ai-cultural-guide"]
-iteration: "v1.0"
+iteration: "v4.0"
 ---
 
 # Jingzhang AI Civic Data Commons: A Co-Created Service-Oriented City Spine
@@ -194,9 +194,59 @@ Phasing extents are conceptual recommendations, subject to formal implementation
 
 The proposal designs a "four-season citizen co-creation program": spring "Open Data Hackathon" (Zhongzhiyuan), summer "AI Service Experience Week" (AI-Origin Community), autumn "Enterprise Data Co-Creation Day" (Dazhongsi), winter "Civic Data Commons Outcomes Exhibition" (full line). The program must be coordinated with public-space permits, event safety, and copyright clearance, and must not be written as confirmed government arrangements [source:agent-taskbook].
 
+### Core Mechanism: Data Receipt (original to this proposal)
+
+The chronic problem with public-data opening is "declared open, yet no one can track where the data went, who used it, for what purpose, and when it was deleted." This proposal introduces an original **Data Receipt mechanism**: turning every use of public data into an auditable receipt [E:DATA-COMMONS-RECEIPT] [source:data-security-law].
+
+**Receipt elements (required for every use):**
+- Dataset ID (DS-xx) and data provider
+- User type (service operator / developer / research / public)
+- Purpose of use (must be specific; generic terms such as "data analysis" are not allowed)
+- Data-minimization confirmation (whether only the required fields are taken)
+- Retention period (days) and whether deletion is required
+- **Named human reviewer** (data compliance officer / security officer / accessibility advisor, etc.)
+- Status (open / pending / closed) and deletion record
+
+**Receipt ledger for the 12 public datasets** (full version in `visual/assets/data-receipt-ledger.json`):
+
+| Dataset | Purpose of use | Retention period | Human reviewer | Deletion required |
+| --- | --- | --- | --- | --- |
+| Public-space openness data | Shared-mobility network route planning | 90 days | Data compliance officer | Yes |
+| Slow-traffic aggregated data | Data-station siting and scheduling | 180 days | Data compliance officer | Yes |
+| Cultural-heritage site public information | Cultural guide generation | 365 days | Heritage protection advisor | No |
+| Weather and air-quality public data | Operations-window determination | 30 days | Security officer | Yes |
+| Accessibility-facility survey data | Barrier-free route planning | 180 days | Accessibility advisor | No |
+| Rail-station passenger-flow aggregated data | Metro connection scheduling | 90 days | Data compliance officer | Yes |
+| Public-feedback aggregate statistics | Service-quality improvement | 180 days | Public oversight representative | Yes |
+
+**Rule-closure verification.** `run_receipt_tabletop.js` correctly classifies all 72 synthetic cases from 12 receipts × 6 rule branches (complete / missing purpose / missing human review / missing retention period / deletion missing / closed without deletion) — 48 blocked / 12 auditable / 12 flagged — proving that the receipt rules are logically closed. This proves only classification correctness, however, and does not constitute data authorization, compliance, or evidence of actual use; on-site performance remains null, with status `not_authorized_not_run` [data:visual/assets/receipt-tabletop-evidence.json#blocked].
+
+**Relationship with "data as a public good."** The Data Receipt mechanism makes "public good" live up to its name: when data is used, it is like a public item being lent out — there must be a loan record, a return period, and a responsible person. The ledger is public (de-identified) and open to public and regulatory inspection, and every receipt has a named human reviewer — the whereabouts of data go from "no one knows" to "everyone can check" [source:public-data-policy].
+
+### Data Reconciliation: Internalizing Double-Entry Bookkeeping (original to this proposal, v4)
+
+Data receipts solve "every use is recorded," but single-entry records capture only the user side. This proposal transplants the **double-entry bookkeeping and period-end reconciliation** methodology from accounting: every data use must be recorded as a pair — **debit** (the user receives the data), **credit** (the public data pool records this use) — and the period-end reconciliation must balance [E:DATA-RECONCILIATION].
+
+**Three reconciliation rules:**
+- **R1 Paired bookkeeping:** every data use must be booked as a debit–credit pair; an imbalance is flagged as a discrepancy. Data is not "taken away" but "lent out with a record."
+- **R2 Period-end reconciliation:** at the end of each quarter, verify the debit–credit balance, retention periods, and deletion records of all receipts; discrepancies must be clarified before the next reconciliation cycle. **A receipt that cannot be balanced is a discrepancy, not a settled record.**
+- **R3 Public results:** reconciliation results are made public (de-identified), and discrepancy records enter the public ledger for public and regulatory inspection.
+
+**No-data baseline (negative space).** Even with no data services at all, citizens can still complete basic services through manual counters, paper forms, and community networks. Data services are a closable overlay layer; reconciliation ensures that closing them leaves **no unsettled records** — just as books are settled before closing the account, the ledger must balance before data services are shut down [data:visual/assets/reconciliation-ledger.json#negative-baseline].
+
+**Double-entry ledger for the 12 datasets** (full version in `visual/assets/reconciliation-ledger.json`; debit–credit paired, balanced quarterly):
+
+| Dataset | Debit (user receives) | Credit (public pool records) | Balance |
+| --- | --- | --- | --- |
+| Public-space openness data | Service operator – route planning | Public pool – use record (90 days / delete) | ✓ |
+| Cultural-heritage site public information | Developer – guide generation | Public pool – use record (365 days / retain) | ✓ |
+| Public-feedback aggregate statistics | Research – quality improvement | Public pool – use record (180 days / delete) | ✓ |
+
+**Relationship between reconciliation and receipts:** a receipt is the record of each transaction, and reconciliation is the general ledger of all records. A single receipt may look complete while the whole fails to balance — reconciliation is how this "individually complete, collectively unbalanced" loophole is caught [source:data-security-law].
+
 ### Open-Data Policy Roadmap
 
-It recommends establishing a tiered open-data catalogue (public / registered-use / restricted-use), with supporting data-security assessment, AI-service registration disclosure, and citizen feedback mechanisms. Policy recommendations must comply with current laws and regulations and are conceptual only; they do not constitute government-approved conclusions or implementation commitments [standard:GENERATIVE-AI-INTERIM-MEASURES] [source:data-security-law].
+It recommends establishing a tiered open-data catalogue (public / registered-use / restricted-use), with supporting data-security assessment, AI-service registration disclosure, and citizen feedback mechanisms; each tier of opening is paired with a Data Receipt as the implementation tool for data-security assessment. Policy recommendations must comply with current laws and regulations and are conceptual only; they do not constitute government-approved conclusions or implementation commitments [standard:GENERATIVE-AI-INTERIM-MEASURES] [source:data-security-law].
 
 ### Developer Community Operation Mechanism
 

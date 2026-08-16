@@ -6,10 +6,10 @@ proposal_format_version: "2"
 bilingual_contract_version: "1"
 translation_file: "proposal.en.md"
 license: "COMMUNITY-DISPLAY-ONLY"
-summary: "以城市完整度作为百年京张AI创新带的空间审查方法：居、学、护、行、绿、工、交七项普通城市能力先形成长期可用的日常底盘，AI作为可选增强层进入科研、社区、交通和商业。总体形成一条公共绿脊、六段完整度片区、六条东西缝合联系与三处重点区；三大重点区分别绑定ARRIVE WITHOUT APP、CARE WITHOUT ACCOUNT与TEST WITHOUT BLOCKING三条双轨空间合同；爽粉堡垒仅作为AI原点社区中的社区命名彩蛋。"
+summary: "以城市完整度作为百年京张AI创新带的空间审查方法：v0.15.s 将普通城市视为主机、AI视为可逆 sidecar；三条不绕行主路保持不变，测试、照护和到达增强只附着于九个既有建筑/公共空间宿主，不创造AI专用用地。"
 tracks: ["ai-origin-community", "ai-public-services", "ai-traffic-walkability"]
 scenarios: ["ai-traffic-walkability", "robot-delivery-low-speed", "enterprise-service-copilot", "ai-cultural-guide", "ai-health-service-navigation"]
-iteration: "v0.12"
+iteration: "v0.16"
 ---
 
 # 京张城市完整度 / JING-ZHANG CITY COMPLETENESS
@@ -19,6 +19,29 @@ iteration: "v0.12"
 > AI 可以增加城市能力，但不能替代住房、学校、照护、公共交通、绿地、工作空间和无需账号即可进入的公共生活。
 
 本方案为开放征集阶段的概念性城市设计。当前 `SITE_BOUNDARY` 与三处 `KEY_AREA` 采用仓库维护的 provisional rough geometry，仅用于方案生成、拓扑自检、相对关系、图面表达与包内复算，不构成法定红线、地块、权属、道路红线、控规或工程实施结论。[source:BOUNDARY-SOURCE] [source:ALLOWED-DESIGN-SPACE]
+
+
+<!-- V016-CORE-START -->
+## v0.16.s 核心判断｜CLEAN EXIT CITY / 可退出的 AI 城市
+
+**AI 不只要能关闭，还必须能被城市完整地撤走。** v0.15.s 已经证明“普通城市是主机，AI 只能侧挂”；v0.16.s 把“可逆”从一句原则升级为空间生命周期：**BASE CITY → ATTACH → OPERATE → CLEAN EXIT**。[metric:sidecar_lifecycle_stage_count] [metric:clean_exit_host_count]
+
+AI 进入城市时必须同时回答两个问题：它附着在哪里，以及拆掉以后这里恢复成什么普通城市用途。三条 `ROAD-009 / 010 / 011` 在四个生命周期阶段都保持相同 ordinary-city route；变化只发生在九个既有 host 的侧挂层。[metric:clean_exit_restore_use_coverage_ratio] [metric:ai_off_route_preservation_ratio]
+
+| 重点区 | BASE CITY | ATTACH / OPERATE | CLEAN EXIT 后恢复 | 不变的公共承诺 |
+| --- | --- | --- | --- | --- |
+| 众智园 | 研发首层、吃饭休息、绿脊与开放交流 | `TEST POCKET` 只占侧院/服务边，承担受控测试与临时接口 | 测试撤出后回到普通院落、工作休息与公共交流，不迁移 `ROAD-009` | **TEST WITHOUT BLOCKING** |
+| AI 原点 | 住宅、人工帮助、共学、公共首层与社区客厅 | `CARE PORCH` 只增加自愿导航、匹配与照护提示 | 数字层撤出后人工服务、公共首层和社区生活继续成立，不迁移 `ROAD-010` | **CARE WITHOUT ACCOUNT** |
+| 大钟寺 | 固定导视、人工问询、普通等候/商业与京张公共界面 | `ARRIVAL SIDECAR` 只增加动态翻译、信息与客流辅助 | 动态层撤出后固定导视和人工服务继续成立，不迁移 `ROAD-011` | **ARRIVE WITHOUT APP** |
+
+九个 sidecar host 都新增 `ordinary_restore_use`、`clean_exit_mode` 与 `field_check_required`；三条 route 新增 `clean_exit_route_preserved=true`。这些都是关系与生命周期语义，不改变建筑、公共空间或道路几何，也不创造第八类 AI 用地。[metric:new_ai_land_use_code_count]
+
+**CLEAN EXIT 不是“AI 关机”。** 关机只证明软件停止；clean exit 还要求临时设备、接口、标识与运营依赖能够撤出，宿主空间重新成为普通城市，并保留人工服务、固定导视、日常路径与公共使用权。真实拆除工艺、消防、市政、产权和设施处置仍须项目阶段确认，本案不虚构工程参数。
+
+大钟寺继续坚持 **REAL LEVEL DATA REQUIRED**：真实站口、竖向高程、桥隧、客流能力、产权与运营主体未确认前，不把 CLEAN EXIT 画成虚构工程线位。[data:geometry/key_areas.geojson#PROV-KEY-003]
+
+![三处重点区从普通城市、AI侧挂到完整退出：主路径与普通城市用途保持连续](assets/figures/key-areas.png)
+<!-- V016-CORE-END -->
 
 ## 设计依据与资料清单
 
@@ -86,11 +109,11 @@ v0.5 将任务书规定的结构从文字登记升级为显性设计闭环：**�
 
 ## 重点区域详细设计
 
-**众智园：从研发园到完整创新校园。** 科研、中试、孵化和企业服务仍是核心，但公共绿脊、横向慢行、吃饭休息、社区接口、公共交流场和受控测试空间必须同步存在。具身智能测试只在明确边界、可关闭、可审计环境中运行，普通公共通道不成为默认试验场。
+**众智园：完整创新校园 + TEST POCKET / 测试侧院。** 科研、中试、孵化和企业服务仍是核心，但普通工作、吃饭休息、公共绿脊和开放交流必须先形成同一条可读的日常链。`ROAD-009` 是不依赖 AI 的普通主路；`BLDG-012`、`BLDG-013` 与 `PUBLIC-006` 作为 sidecar 宿主，只承担可关闭的测试、临时设备和可替换服务接口。真实测试边界、净距、速度、急停、许可与安全性能均须现场调查和专业审查后确定，本案不预设工程数值。[data:geometry/roads.geojson#ROAD-009] [data:geometry/buildings.geojson#BLDG-012] [data:geometry/public_space.geojson#PUBLIC-006]
 
-**AI 原点社区：长期社区与近校创新并存。** 住宅不是“人才宿舍”的附属品。长期居住、托育/教育、社区照护、共享工作、普通商业、绿地和公共客厅构成短距离日常链。青年研究者可以换项目，家庭会出现儿童与老人，服务劳动者也应共享同一公共网络。一个居住片区采用 **“爽粉堡垒社区 / Shuangfen Fortress Community”** 的名字，但它只是命名彩蛋：不做城堡造型、不做封闭围墙、不因名字改变道路、密度、建筑语言或功能。[data:geometry/buildings.geojson#BLDG-007]
+**AI 原点社区：完整长期社区 + CARE PORCH / 照护门廊。** 住宅、共学、人工帮助、普通商业、绿地和社区客厅构成无需账号即可完成的日常链。`ROAD-010` 保持为 ordinary-city route；`BLDG-007`、`BLDG-009` 与 `PUBLIC-004` 的公共首层/公共界面承载自愿导航、服务匹配和照护提示。真实无障碍尺寸、服务半径、人员配置与响应时间必须由现场和运营资料确认；本案只锁定“拒绝登录或数据授权时，同一实体路径仍能到达人和服务”。[data:geometry/roads.geojson#ROAD-010] [data:geometry/buildings.geojson#BLDG-007] [data:geometry/public_space.geojson#PUBLIC-004]
 
-**大钟寺：站城、商业与普通城市生活共存。** 南段强化交通换乘、日常商业、文化与公共到达，但 provisional key-area rectangle 只承担任务定位，不能被当作真实站城工程边界。三区的差异化设计由功能缺口决定，而不是换三个视觉主题。[depth:three_key_area_detailed_design]
+**大钟寺：完整站城到达 + ARRIVAL SIDECAR / 到达侧带。** 普通到达、固定导视、人工问询、等候/商业和京张公共界面构成主机；动态翻译、信息提示和客流辅助只从侧边增强 `ROAD-011`。`BLDG-001`、`BLDG-002` 与 `PUBLIC-001` 是概念级宿主关系。由于 `PROV-KEY-003` 存在已知绝对位置风险，真实站口、高差、桥隧、竖向交通、通廊净宽、客流能力和权属运营全部标记为 **REAL LEVEL DATA REQUIRED**，不以概念图代替工程证据。[data:geometry/roads.geojson#ROAD-011] [data:geometry/public_space.geojson#PUBLIC-001] [data:geometry/key_areas.geojson#PROV-KEY-003]；补充证据：[depth:three_key_area_detailed_design]
 
 三处重点区均配置可进入的公共交流空间：众智园开放交流场、AI 原点社区公共客厅与南段城市公共界面，首先解决日常使用，再承担传播功能。[data:geometry/public_space.geojson#PUBLIC-004] [metric:public_space_count]
 
@@ -134,7 +157,7 @@ v0.7 不再把“评审索引”当作第一视觉，而从三类真实日常路
 
 ### AI 如何改变城市形态，而不是只增加屏幕
 
-AI 对城市形态的影响被压缩为六类可逆空间原型：测试口袋、无障碍求助节点、连续站城到达界面、可替换小型服务节点、人优先的公共首层，以及“观察—小范围原型—公共/专业复核—合并或回退”的可回退空间版本链。这回答的是 AI 如何改变空间组织和规划方法，而不是如何给既有空间附加更多数字界面。
+AI 对城市形态的影响仍由六类可逆空间原型承担：测试口袋、无障碍/人工求助节点、连续站城到达界面、可替换服务节点、人优先公共首层，以及可回退空间版本链。v0.15.s 进一步把前五类归并成 TEST POCKET、CARE PORCH、ARRIVAL SIDECAR 三种可读接口，并把宿主 feature 写进 geometry；第六类则成为三个 sidecar 共用的物理版本管理方法。这样 AI 的空间增量可以被定位、关闭、拆除和复核，而普通城市主机不必重画。[metric:ai_sidecar_type_count] [metric:ai_sidecar_host_feature_count]
 
 ![AI 如何改变城市形态：六类可逆物理接口](assets/figures/ai-urban-form-change.svg)
 
@@ -154,46 +177,20 @@ v0.10 以获得 86 分的 v0.7 **design-first** 结构为底座，只吸收会�
 五条设计响应完整记录于 `visual/assets/reality-constraint-register.json`。本轮固定 `mobility-bluegreen.png` 重建为不同类型的现实接口：普通缝合、下穿节点竖向连续性、绿廊人优先界面、站城到达与 official-data 重算触发器，不再用同一种蓝色虚线代表所有问题。
 <!-- V09-REALITY-END -->
 
-<!-- V012-CONTRACTS-START -->
-### v0.12.g｜三条公共承诺作为双轨空间合同：从伦理宣示到空间规约
+<!-- V016-LIFECYCLE-START -->
+### v0.16.s｜四步空间生命周期：BASE CITY → ATTACH → OPERATE → CLEAN EXIT
 
-v0.12.g 将 v0.10 的三条公共城市承诺正式升级为具法律与工程约束力的**双轨空间合同（Dual-Track Spatial Contracts）**。核心原则是：**物理硬质空间（C7 普通底座）对算法软质调度（可选 AI 层）拥有绝对不可逾越的物理熔断优先权**。空间合同将伦理权利严格锚定至具体片区的空间剖面、物理净空、治理主体与熔断机制中。[depth:three_key_area_detailed_design] [metric:public_promise_count]
+这四步不是新的治理状态机，而是每一个 sidecar 都必须通过的**空间交接顺序**。`BASE CITY` 先确认普通城市可独立工作；`ATTACH` 只允许侧向、可识别、可拆除的新增层；`OPERATE` 要保留人工接管和普通路径；`CLEAN EXIT` 则必须把宿主交还给普通用途，并留下可复核的退出记录。[metric:sidecar_lifecycle_stage_count]
 
-![三条双轨空间合同与物理熔断规约](assets/figures/three-public-promises.svg)
+| 生命周期 | 空间问题 | 众智园 | AI 原点 | 大钟寺 |
+| --- | --- | --- | --- | --- |
+| BASE CITY | 没有 AI 时这里是什么？ | 普通研发/工作院落 + 公共绿脊 | 住宅 + 人工服务 + 社区公共首层 | 固定导视 + 人工帮助 + 等候/商业 |
+| ATTACH | AI 从哪里进入且不占主路？ | 测试侧院 / 服务边 | 公共首层 / 照护门廊 | 到达侧带 / 信息界面 |
+| OPERATE | 运行时什么不能被 AI 接管？ | `ROAD-009` 与普通工作/休息链 | `ROAD-010`、人工帮助与无账号入口 | `ROAD-011`、固定导视与人工问询 |
+| CLEAN EXIT | 拆除后如何恢复普通城市？ | 撤设备与临时接口，恢复院落/公共交流 | 撤数字接口，保留人工服务和公共首层 | 撤动态层，保留固定导视、人工帮助与普通等候 |
 
-#### 合同 SC-01｜ARRIVE WITHOUT APP（站城无感可达空间合同）
-* **绑定区位与形态原型**：大钟寺重点区｜站城高密度立体换乘与遗产缝合中庭。
-* **普通城市底座（Ordinary Baseline）**：连续实体无障碍步行走廊，站内至地面设立连续 50m 视距实体高对比光学反光/自发光导视，换乘闸机 50m 范围内必设实体人工问询岗与宽幅无障碍物理通道，0% 依赖智能手机或 App。[source:HD-URBAN-RENEWAL-GUIDE-2025]
-* **物理空间与净空先决条件（Spatial Prerequisite）**：换乘主通廊净宽 $\ge 4.5\text{m}$，导视安装净高 $\ge 2.5\text{m}$，关键换乘决策节点间保持无遮挡直线视线通廊，严禁广告屏或商业外摆侵占导视包络线。
-* **可选 AI 增强层（Optional AI Layer）**：客流密度预测、公共大屏分流提示与基于 Web 的自愿扫码无障碍导航辅助。
-* **人工接管与物理熔断（Human Takeover & Exit SLA）**：若发生网络中断或数字屏故障，系统在 $\le 0.1\text{s}$ 内自动切断数字界面，100% 依赖实体反光标志与人工导流台保障高峰期每小时 12,000 人次无阻滞换乘。
-* **权责主体与治理网格（Accountable Actor）**：京港地铁/北京地铁运营方 + 北下关街道办事处 + 站城一体化运营联合体。
-* **实施分期与准入门槛（Phase Gate）**：近期（Phase 1）完成实体导视与人工服务台全覆盖；中远期方可接入动态分流算法。
-* **量化验收与熔断触发（Acceptance & GO/STOP Trigger）**：无手机使用者到达成功率 100%；若数字屏响应延迟 $>2\text{s}$ 或人流瓶颈密度 $>2.5\text{ 人/m}^2$，强制触发 STOP 机制，关闭动态调度并转入纯物理通行模式。
-
-#### 合同 SC-02｜CARE WITHOUT ACCOUNT（零门槛全龄社区客厅空间合同）
-* **绑定区位与形态原型**：AI 原点社区重点区｜细密慢行生活街区（Woonerf）与全龄关怀核。
-* **普通城市底座（Ordinary Baseline）**：家门至社区卫生站构建 400m 连续无障碍实体林荫连廊，沿街每 200m 设 1 处全天候实体便民综合驿站，提供纸质办事窗口、实体按键式公用电话与直连社区值班室的铜缆紧急求助铃，免账号、免人脸、免数字画像。[source:HD-AI-DISTRICT-PROGRESS-2025Q4]
-* **物理空间与净空先决条件（Spatial Prerequisite）**：便民综合驿站单处物理占地 $\ge 15\text{m}^2$，人行遮阴步道净宽 $\ge 2.5\text{m}$，沿线全物理扶手与防滑坡道（坡度 $\le 1:12$）。
-* **可选 AI 增强层（Optional AI Layer）**：慢病长者自愿式健康监护、社区共享空间算法预约与智能语音陪伴终端。
-* **人工接管与物理熔断（Human Takeover & Exit SLA）**：拒绝数字服务或遭遇算法宕机时，长者与儿童服务即刻由社区网格员与卫生服务站医生 100% 物理上门/窗口接管。
-* **权责主体与治理网格（Accountable Actor）**：中关村街道办 + 社区居委会 + 海淀区社区卫生服务中心。
-* **实施分期与准入门槛（Phase Gate）**：近期（Phase 1）筑牢 400m 实体林荫步道与便民驿站；中期（Phase 2）开放自愿式健康数据沙盒。
-* **量化验收与熔断触发（Acceptance & GO/STOP Trigger）**：非数字渠道公共服务覆盖率 100%；若发生任何个人隐私非授权泄露或健康监护误报 $\ge 2$ 次/月，强制触发 STOP，暂停算法接口并启动社区伦理听证。
-
-#### 合同 SC-03｜TEST WITHOUT BLOCKING（创新测试物理隔离与分级熔断空间合同）
-* **绑定区位与形态原型**：众智园重点区｜多孔院落网格与线性科研测试环路。
-* **普通城市底座（Ordinary Baseline）**：科研人员、学生与服务劳动者的通勤、餐饮、绿地漫步等日常公共流线保持独立且 100% 物理畅通，普通公共空间绝不成为强制测试场。[source:AGENT-TASKBOOK]
-* **物理空间与净空先决条件（Spatial Prerequisite）**：低速无人车与具身机器人测试通道与公共步行道必须采用高差（+15cm 物理路缘石）或微地形绿化带硬隔离；测试专用道单向净宽 $\ge 1.8\text{m}$；交叉口设常闭式气动升降隔离柱；沿线每 50m 设红色机械急停（E-Stop）按钮。
-* **可选 AI 增强层（Optional AI Layer）**：低速自动配送、具身智能户外环境感知与共享算力分时调度。
-* **人工接管与物理熔断（Human Takeover & Exit SLA）**：任何市民拍下 E-Stop 或遇系统告警，机械隔离柱在 $\le 0.5\text{s}$ 内完全升起，切断测试动力回路；测试退出后 10 分钟内场地恢复为普通步行空间。
-* **权责主体与治理网格（Accountable Actor）**：中关村科学城管委会 + 园区物业管理方 + 入驻 AI 企业测试联合体。
-* **实施分期与准入门槛（Phase Gate）**：近期仅限封闭院落内低速测试；中期满足物理隔离前置条件后方可进入专用测试环路。
-* **量化验收与熔断触发（Acceptance & GO/STOP Trigger）**：测试对普通步行阻滞率为 0%；若发生无人设备越界或阻滞人流 $\ge 1$ 次/周，立即触发 STOP 吊销测试许可，恢复纯校园公共空间。
-
-#### 双轨空间治理与黑天鹅压力测试规约（Black-Sky Resilience Protocol）
-方案确立“**平时双轨运行、灾时一键熔断**”的容灾标准：每季度组织一次区域级“AI-OFF 黑天鹅演练”，在断网断电 48 小时极限情景下，检验三处重点区的大钟寺疏散、原点社区照护配药与众智园科研通勤是否达到 100% 物理可用。
-<!-- V012-CONTRACTS-END -->
+每个 host 的 `ordinary_restore_use` 都是定性空间用途，不声称现场已具备或已完成改造；每次真实 attach / clean exit 前后都需要现场核验。这样，“可逆”不再靠未来承诺，而是在设计时就预留了退出后的城市状态。[metric:clean_exit_restore_use_coverage_ratio]
+<!-- V016-LIFECYCLE-END -->
 
 ## 用地、建筑规模与拆改留方案
 
