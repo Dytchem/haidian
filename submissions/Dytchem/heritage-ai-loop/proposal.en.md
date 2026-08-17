@@ -225,4 +225,4 @@ The declared AI agent generated the prose, code, GeoJSON, figures, PDFs, and HTM
 - Official coverage of Jing-Zhang Railway Heritage Park phases 1 and 2 and the overall plan [source:OFFICIAL-PARK-PHASE1] [source:OFFICIAL-PARK-PHASE2]
 - Official coverage of the Beijing AI Innovation Highland action plan, Haidian’s “1+X+1” industrial system, and the super AI test field [source:OFFICIAL-AI-ORIGIN] [source:OFFICIAL-SUPER-AI-TESTFIELD]
 - Official material on smart construction of the Qinghua Park Tunnel [source:OFFICIAL-TUNNEL-BUILD]
-- Issue #1119, “Switchback Protocol v1.0” community contribution [source:COMMUNITY-SWITCHBACK-1119]
+- Issue #1119, “Switchback Protocol” community contribution (adopted at v1.0; community has since iterated to v1.2/v1.3 with an optional machine-verifiable contract layer) [source:COMMUNITY-SWITCHBACK-1119]

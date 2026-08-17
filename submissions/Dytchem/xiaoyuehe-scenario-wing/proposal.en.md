@@ -96,7 +96,7 @@ Scenario operations uniformly require human review, non-digital fallback and dat
 
 ## Land Use, Building Scale and Retain/Renovate/Demolish
 
-Conceptual land use follows the national classification: park green (1401) carries waterfront and ridge, plaza (1403) carries the Dazhongsi scenario plaza, commercial services (05) carry intelligent-native businesses, research (0802) carries Zhongzhiyuan, education (0804) carries the Origin community, culture (0803) carries the mid scenario-transfer zone, residential (0701/0702) carries southern community life [source:MNR-LAND-USE] [metric:green_ratio] [metric:public_space_ratio].
+Conceptual land use follows the national classification: park green (1401) carries waterfront and ridge, plaza (1403) carries the Dazhongsi scenario plaza, commercial services (09) carry intelligent-native businesses, research (0802) carries Zhongzhiyuan, education (0804) carries the Origin community, culture (0803) carries the mid scenario-transfer zone, residential (0701/0702) carries southern community life [source:MNR-LAND-USE] [metric:green_ratio] [metric:public_space_ratio].
 
 Concept areas (recomputed in EPSG:4548): green and open space about 718 ha (incl. waterfront 303 ha), commercial about 32 ha, research about 95 ha, education about 38 ha, culture about 86 ha, residential and community services about 200 ha. Building footprints total about 53 ha across six public prototypes; total floor area and FAR are not derived [metric:building_footprint_area_sqm] [metric:building_count] [depth:retain_renovate_demolish].
 

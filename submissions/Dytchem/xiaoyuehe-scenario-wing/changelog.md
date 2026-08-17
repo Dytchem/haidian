@@ -1,4 +1,28 @@
+## v0.2.4 - 2026-08-18（官方 land_use_codes.json 分类口径更新：商业服务业用地由 05 调整为 09）
+
+- 官方更新：`brief/site-package/enums/land_use_codes.json` 将一级码 `05` 由「商业服务业用地」重新定义为「湿地」，商业服务业用地改归新增一级码 `09`（含 0901 商业/0902 商务金融/0903 娱乐/0904 其他）。本包原商业区登记码为 `05`，已与现行官方枚举口径不一致。
+- 适配：`geometry/land_use.geojson` 中商业区要素（heritage LU-004、xiaoyuehe/agent-pilot LU-DZS-COMM）land_use_code 由 `05`→`09`，land_use_label_zh 校正为「商业服务业用地」；proposal.md / proposal.en.md / report/*.html 中「商业服务业用地（05）」同步改为「（09）」，metrics.json 的 commercial_land_use_area_sqm 公式 `sum(05 用地面积)`→`sum(09 用地面积)`。
+- 未改几何形态、面积数值、指标状态与图面；仅用地分类口径对齐官方枚举。校验门全 PASS（validate ok=true、self_check formal-review-ready）。
+
+## v0.2.3 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
+
+- 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 一致；provisional 几何须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。
+- 适配：`metrics.json` 三项核心指标均补 `calculation_metadata`（method_source=PACKAGE-SPATIAL-RECALCULATION-METHOD、projection=EPSG:4548、verified_on、rounding、responsible_role、recalculation_trigger）；数值/状态/公式未变。visual/index.html 对应 data-value 已核对一致。
+- 未改几何、指标数值、图面与数据；校验门全 PASS。
+
+## v0.2.2 - 2026-08-14（视觉契约更新：index.html 嵌入媒体叙事入口）
+
+- 官方更新：`docs/visual-style-recommendations.md` / `formal-submission-guide.md` 明确要求 `visual/index.html` 通过本地资源提供媒体叙事入口；媒体须放 `assets/media/`、禁止自动播放、视频带字幕与文字稿、封面由 `manifest.cover_image` 指向已登记图片。
+- 采用：本包 `visual/index.html` 新增「概念体验」section，嵌入本地 teaser 视频（`assets/media/xiaoyuehe-wing-teaser.mp4`），带 poster、VTT 中文字幕轨道与 Markdown 文字稿链接，无 autoplay；明确标注媒体为解释层、不构成现状/审批/建成状态。cover_image 此前已配置，本轮补齐页面入口。
+- 未改几何、指标、图面与数据；仅视觉解释层适配官方新契约。
+
 # 方案迭代记录
+
+## v0.2.1 - 2026-08-13（官方 design_depth_matrix 新增 completeness_limited_by 字段适配）
+
+- 官方更新：`design_depth_matrix.schema.json` / `validate_submission.py` / `formal-submission-guide.md` 新增可选字段 `completeness_limited_by`（非空字符串数组），用于机器可读披露受组织方未公开控规/边界/清权数据限制的深度项。
+- 采用：与 heritage-ai-loop 同步，本包 design_depth_matrix 7 个受官方未公开数据限制的深度项补齐该字段（三层范围、用地布局、开发强度、高度体量风貌、拆改留、三大重点区、指标复算），对应 assumptions A-BOUNDARY-001 / A-CONTROLS-001 / A-PARCEL-001。
+- 校验：deterministic validate PASS；self_check 四门 PASS（3x KEY_AREA_PROVISIONAL）；manifest 哈希已刷新。
 
 ## v0.2 - 2026-08-11
 

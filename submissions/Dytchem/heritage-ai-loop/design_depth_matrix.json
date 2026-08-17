@@ -61,6 +61,8 @@
       "professional_dimension": "规划",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方边界未发布（A-BOUNDARY-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -169,6 +171,8 @@
       "professional_dimension": "规划",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方边界未发布（A-BOUNDARY-001）", "官方控规未发布（A-CONTROLS-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -223,6 +227,8 @@
       "professional_dimension": "控规",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方控规未发布（A-CONTROLS-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -277,6 +283,8 @@
       "professional_dimension": "建筑",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方控规未发布（A-CONTROLS-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -331,6 +339,8 @@
       "professional_dimension": "建筑",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["清权资料未发布（A-PARCEL-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -547,6 +557,8 @@
       "professional_dimension": "城市设计",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方边界未发布（A-BOUNDARY-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",
@@ -709,6 +721,8 @@
       "professional_dimension": "校核",
       "required": true,
       "status": "complete",
+ "completeness_limited_by": ["官方边界未发布（A-BOUNDARY-001）"],
+
       "proposal_sections": [
         "三层范围工作框架",
         "总体设计范围城市更新与控规深度城市设计",

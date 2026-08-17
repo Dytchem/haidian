@@ -1,3 +1,35 @@
+## v0.4.11 - 2026-08-18（官方 land_use_codes.json 分类口径更新：商业服务业用地由 05 调整为 09）
+
+- 官方更新：`brief/site-package/enums/land_use_codes.json` 将一级码 `05` 由「商业服务业用地」重新定义为「湿地」，商业服务业用地改归新增一级码 `09`（含 0901 商业/0902 商务金融/0903 娱乐/0904 其他）。本包原商业区登记码为 `05`，已与现行官方枚举口径不一致。
+- 适配：`geometry/land_use.geojson` 中商业区要素（heritage LU-004、xiaoyuehe/agent-pilot LU-DZS-COMM）land_use_code 由 `05`→`09`，land_use_label_zh 校正为「商业服务业用地」；proposal.md / proposal.en.md / report/*.html 中「商业服务业用地（05）」同步改为「（09）」，metrics.json 的 commercial_land_use_area_sqm 公式 `sum(05 用地面积)`→`sum(09 用地面积)`。
+- 未改几何形态、面积数值、指标状态与图面；仅用地分类口径对齐官方枚举。校验门全 PASS（validate ok=true、self_check formal-review-ready）。
+
+
+## v0.4.10 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
+
+- 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 逐位一致；provisional 几何可产生低置信度临时值，但须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。
+- 适配：`metrics.json` 三项核心指标均补 `calculation_metadata`（method_source=PACKAGE-SPATIAL-RECALCULATION-METHOD、projection=EPSG:4548、verified_on、rounding、responsible_role=spatial-analysis professional、recalculation_trigger 声明官方几何发布触发全面重算）；数值/状态/公式均未变，仅增加可审计元数据。visual/index.html 对应 data-value 已核对一致。
+- 未改几何、指标数值、图面与数据；校验门全 PASS（validate + self_check formal-review-ready）。
+
+## v0.4.9 - 2026-08-14（视觉契约更新：index.html 嵌入媒体叙事入口）
+
+- 官方更新：`docs/visual-style-recommendations.md` / `formal-submission-guide.md` 明确要求 `visual/index.html` 通过本地资源提供媒体叙事入口；媒体须放 `assets/media/`、禁止自动播放、视频带字幕与文字稿、封面由 `manifest.cover_image` 指向已登记图片。
+- 采用：本包 `visual/index.html` 新增「概念体验」section，嵌入本地 teaser 视频（`assets/media/heritage-turnback-teaser.mp4`），带 poster、VTT 中文字幕轨道与 Markdown 文字稿链接，无 autoplay；明确标注媒体为解释层、不构成现状/审批/建成状态。cover_image 此前已配置，本轮补齐页面入口。
+- 未改几何、指标、图面与数据；仅视觉解释层适配官方新契约。
+
+## v0.4.8 - 2026-08-14（折返协议合同层引用更正：PR #1986 → #2377）
+
+- 上游更正：协议作者 2026-08-13 在 Issue #1119 公开更正，此前声称的合同层 PR #1986 实际未含合同层文件（提交在 #1986 合并后才推入分支，从未进入仓库）；正确落地为 PR #2377（2026-08-13 合并，提交包 `submissions/chucky1102/jingzhang-renline/`）。作者并专门向本包 v0.4.6 复核致歉，声明 v1.0 机制级采用登记完全有效、无需改动。
+- 核验（可复现）：`node visual/assets/run-switchback-validation.js` 在 upstream main 实跑，协议 12 卡 PASS，4 张非法样例分别被 R1/R2/R3/R4 按预期拒绝，valid-card 通过，overall PASS——与作者声明一致（仅证协议逻辑，不证现场成效）。
+- 修正：`sources.json` COMMUNITY-SWITCHBACK-1119 登记条目标题与 notes 中合同层 PR 引用由 #1986 更正为 #2377，`accessed_date` 刷新为 2026-08-14，notes 记录更正经过与核验结果；本包维持 v1.0 机制级采用（三色状态/90 天复审/设计目标不冒充现场证据），不引入机器卡（作者声明合同层为可选增强、非采用门槛）。
+- 未改几何、指标与图面；仅引用/登记同步更正。
+
+## v0.4.7 - 2026-08-13（官方 design_depth_matrix 新增 completeness_limited_by 字段适配）
+
+- 官方更新：`brief/site-package/schemas/design_depth_matrix.schema.json` + `scripts/validate_submission.py` + `docs/formal-submission-guide.md` 新增可选字段 `completeness_limited_by`（非空字符串数组），用于机器可读披露"已完成现有数据允许的设计深度、但受组织方未公开控规/边界/清权数据限制"的深度项；该字段不改变 formal 资格。
+- 采用：本包 design_depth_matrix 7 个受官方未公开数据限制的深度项补齐该字段，与 assumptions.json 中 A-BOUNDARY-001（边界）、A-CONTROLS-001（控规）、A-PARCEL-001（清权）一一对应：三层范围、用地布局、开发强度/待确认控规条件、建筑高度体量风貌、拆改留、三大重点区详细设计、指标复算。
+- 立场延续：不伪造官方数据结论，仅把既有 provisional 披露升级为官方 schema 的机器可读形式；官方边界/控规发布后仍按约定整包重算。
+- 校验：deterministic validate PASS（仅 2 条已知 provisional boundary warning）；self_check 四门 PASS（3x KEY_AREA_PROVISIONAL）；manifest 哈希已刷新。
 
 ## v0.4.4 - 2026-08-11（Issue #1029 回应 + 官方 manifest schema 合规修复）
 
@@ -72,6 +104,14 @@
 ## 后续待补
 
 - 官方边界、重点区 polygon、控规、交通、权属、建筑、文保、市政和场景基线发布后，整包重算并重新审查。
+
+## v0.4.6 - 2026-08-12（折返协议引用同步，响应 Issue #1119 合同层发布）
+
+- 复读 Issue #1119：协议作者经 PR #1986 新增可选机器校验合同层（switchback-protocol.schema.json，schema 0.2.0，R1-R4 + run-switchback-validation.js 零依赖校验器），并明确声明“采用方无需强制跟进、旧 JSON 仍有效”。
+- 本包维持 v1.0 机制级采用（三色状态/90 天复审/设计目标不冒充现场证据），不引入机器卡；`sources.json` 登记条目标题与 `accessed_date` 刷新为 2026-08-12，新增 `notes` 字段记录复核结论。
+- `proposal.md` / `proposal.en.md` 来源清单中 Issue #1119 条目同步为“v1.0 采用，社区已迭代至 v1.2/v1.3 含可选机器校验合同层”。
+- 合同层 R3（geojson_ref 锚点须可解析）对照核验：本包 proposal 引用的 `geometry/constraints.geojson#NODE-002` 锚点存在（8 个 feature 中命中），锚点可解析。
+- 未改几何、指标与图面；仅引用/登记同步。
 
 ## v0.4.5 - 2026-08-11
 

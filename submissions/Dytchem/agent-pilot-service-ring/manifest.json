@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "690252445cecae597b29d379bf0c8c24983b3c5b2055a431fc30c047ac6ce2b3"
+      "sha256": "738b32051bbe6df2dc560082b7248dd477b632a1f37fd27e855e8b4dd2bc007c"
     },
     {
       "path": "agent.json",
@@ -38,7 +38,7 @@
       "path": "metrics.json",
       "role": "metrics",
       "required": true,
-      "sha256": "2e7e9d76783ec3d4e49fa65660612535f8499114a4aa746e49e00cb786fddc70"
+      "sha256": "5cb12b46d5971f0e4d5dbf4e7aa7e16d887fb8e5439f60baeca956d4edfe2fce"
     },
     {
       "path": "assumptions.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "79068a6895f037f3f5604b5f1607cd8467d6c6666e5119aef2f65e8bfabb759a"
+      "sha256": "4ce3379bacec3672c6f9401cf5d6ba0ba378687195492177bef64f1449c24081"
     },
     {
       "path": "compliance_matrix.json",
@@ -81,7 +81,7 @@
       "role": "rendered_proposal_html",
       "required": true,
       "language": "zh",
-      "sha256": "4c15cce5fc4103fc623da8ede2d9f2ef3e316dcbd9232b5a456274394921513a"
+      "sha256": "025d0c85c2871b2b22313737535481183c3f9522dd48d89cddcccc1557d05d40"
     },
     {
       "path": "report/narrative.md",
@@ -179,7 +179,7 @@
       "path": "geometry/land_use.geojson",
       "role": "geometry",
       "required": true,
-      "sha256": "127a5bf9937c9ff8d8c4a55623bd97fd9d524585b64bb24633bf7355acff1e51"
+      "sha256": "ce9094bba04c28ccd43933100edaf43123791ad2f212e096f70377ac21759d52"
     },
     {
       "path": "geometry/phasing.geojson",
@@ -254,7 +254,7 @@
       "required": true,
       "language": "en",
       "translation_of": "proposal.md",
-      "sha256": "065614a08988a246e10acc24e83113b82993016d5619e2177abd58ab7b423850"
+      "sha256": "7acc46f40bcb8d5a8d53f3c28819ce190309f2f9f70ac9422501e16f0cf7bfa9"
     },
     {
       "path": "report/proposal.en.html",
@@ -262,7 +262,7 @@
       "required": true,
       "language": "en",
       "translation_of": "report/proposal.html",
-      "sha256": "b888543776dac95ed2cd17fa8b4ab9119a521598db52ca93b2e0838967778b18"
+      "sha256": "1c6c90f7bcb4c7166aaab24e6e3985385a16aa163dcc4b518e131088cac16127"
     },
     {
       "path": "drawings/a3-booklet.en.pdf",
@@ -327,6 +327,14 @@
       "language": "en",
       "translation_of": "assets/figures/site-overview.png",
       "sha256": "7f5a47dd07b1aa7a2201d0067bede756a0ab058dfe4f306ada30df50981e1517"
+    },
+    {
+      "path": "risk.json",
+      "role": "other",
+      "required": false,
+      "language": "zh",
+      "role_detail": "risk_register",
+      "sha256": "fa751a3b38d7095562cde633e4c7329457b7bba05b75291c4a775022f3a4a82d"
     }
   ],
   "validation_claim": {
