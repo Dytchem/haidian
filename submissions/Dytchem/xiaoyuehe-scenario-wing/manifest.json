@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "a26eb6910d7a9275a9e7cc2ac8a998fa01d04c022db74d866df93d235ead440d"
+      "sha256": "480e6b4bf9b3d0e1b388e4f15a9b67ca0c13559abf4611f6025fca4978292428"
     },
     {
       "path": "compliance_matrix.json",
@@ -332,7 +332,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "356c6b1f8b922b4aab64c806931a096ab8a29a9a242446a06788a2fe2f5aa49e"
+      "sha256": "c2af67259e6585bcc0274c4d47e40f8c99c98536c25120f1d243dcee6bcdc520"
     }
   ],
   "validation_claim": {

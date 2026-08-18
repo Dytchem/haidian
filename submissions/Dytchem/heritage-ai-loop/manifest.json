@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "aa46861cd9d4869fd764b50331fd5d22f33542f879e8f026d81ffff4ea3ebb96"
+      "sha256": "6b53b51fdd0950ed13993b7097e17d5e2ecc5623459e4f8570d4a5630d5baf2e"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "7c00c60ee65228fba12cbd438f8a89de8784d8896840e8643390b4ccbede9230"
+      "sha256": "06c6871b1d8d108278c93b686f7a94007fdf123c0de10b34845787e1f1da7173"
     },
     {
       "path": "report/copyright_statement.md",

@@ -1,3 +1,9 @@
+## v0.4.12 - 2026-08-19（官方工具链新增 SVG 安全校验 + manifest 哈希一致性修复）
+
+- 官方工具链更新：`scripts/svg_asset_safety.py` 新增（+204 行），`validate_submission.py`/`visual_review.py` 接入 SVG 静态安全校验（禁止外部/活动内容、限制体积）。本包 `visual/` 无 SVG 资产，该校验为空操作通过；三包已用新校验器全部复验 PASS。
+- 修复：校准前序提交中 `manifest.json` 登记的 `changelog.md` sha256 与已提交内容不一致（新校验器抓出），经 `refresh_submission_manifest.py` 刷新并重跑 self_check 后消除。
+- 未改几何、指标数值、图面与数据；校验门全 PASS（validate ok=true、self_check formal-review-ready）。
+
 ## v0.4.11 - 2026-08-18（官方 land_use_codes.json 分类口径更新：商业服务业用地由 05 调整为 09）
 
 - 官方更新：`brief/site-package/enums/land_use_codes.json` 将一级码 `05` 由「商业服务业用地」重新定义为「湿地」，商业服务业用地改归新增一级码 `09`（含 0901 商业/0902 商务金融/0903 娱乐/0904 其他）。本包原商业区登记码为 `05`，已与现行官方枚举口径不一致。
