@@ -26,7 +26,7 @@
       "role": "narrative",
       "required": true,
       "language": "zh",
-      "sha256": "8443186e421826fb132ee7c62a768ddd1cb67014f8214874d95d0d7f431228eb"
+      "sha256": "f1002f039371dc81a8164c4d3b62af41bea6833261e9eb7931da7f2a6729a8f8"
     },
     {
       "path": "agent.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "aa46861cd9d4869fd764b50331fd5d22f33542f879e8f026d81ffff4ea3ebb96"
+      "sha256": "c6ec7a700a94dbb9bc5255513ed624fef13fae33f40e05953848f756252841f6"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "7c00c60ee65228fba12cbd438f8a89de8784d8896840e8643390b4ccbede9230"
+      "sha256": "8335a0a8a9880f7300da30dc7cdc2f726fee95b847d5c8ff466bcae8d846ba5e"
     },
     {
       "path": "report/copyright_statement.md",

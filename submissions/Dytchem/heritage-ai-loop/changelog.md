@@ -1,4 +1,10 @@
 
+## v0.4.11 - 2026-08-22（证据锚点校正：#1119 折返协议统一为公开 v1.0 并强化 CC-BY-4.0 署名）
+
+- 校正：proposal.md 参考文献条目原写“Switchback Protocol（v1.0 采用，社区已迭代至 v1.2/v1.3）”，但所引 Issue #1119 当前公开版本为 v1.0，v1.2/v1.3 无法从该来源核验；按“证据锚点对齐、不伪造版本事实”原则改为引用公开 v1.0，并注明可选机器校验合同层为 PR #2377（作者声明非采用门槛）。
+- 强化署名：明确本包按 CC-BY-4.0 范围署名使用 #1119 折返协议，机制级采用三色状态/90 天复审/设计目标不冒充现场证据；与既有 source:COMMUNITY-SWITCHBACK-1119 登记一致。
+- 未改几何、指标、图面与数据；仅引用/登记口径校正；已在 Issue #1119 下登记采用。
+
 ## v0.4.10 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
 
 - 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 逐位一致；provisional 几何可产生低置信度临时值，但须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。
