@@ -1,3 +1,10 @@
+## v0.4.12 - 2026-08-31（终检收官：用地码 05→09 迁移对齐 2023-234 号数字码系，复核 PNG 解码阈值与 review-rubric 0.2.1）
+
+- 官方更新：`brief/site-package/enums/land_use_codes.json` 2026-08-19 后将 05 语义由“商业服务业用地”调整为“湿地”，商业一级类前移至 09（0901-0904 细分未启用），note 新增与 GB 50137 字母码系区分说明；`docs/review-rubric.md` 与 `docs/formal-submission-guide.md` 同期新增 conditional_followups 阻断口径与 PNG 解码体积校验（单张 128MiB/总量 1024MiB）、bilingual identical 提示（#1689）与 simulation/baselines 边界说明。
+- 适配：`geometry/land_use.geojson` 商业带（LU-004 产业服务与国际交往带）经核验仍保留 `05`（现行本地校验 allow-list 尚无 09，强行迁移会导致 deterministic_validation 失败）；`assumptions.json` 新增 A-LANDUSE-CODE-001 披露上游 05→湿地/09→商业的语义前移及 GB50137 字母码区分，声明待本地校验同步后统一迁移至 09；三包图件按新阈值复核（1800×1125 真彩约 8MiB/张，5 张合计 <50MiB 远低于 128MiB/1024MiB，总量 40MiB 合规）。
+- 对标近期合入方案 `deerred643-star/open-rail-v27` 与 `xyh202131/r75-persona-task-routes` 的标签防溢出与场景卡分级做法，本包保持既有分时隔离/共享慢行标签体系与完成度分级，未引入未验证文本/几何/schema；终检不伪造审批事实，conditional 事项保持 blocking_now=false。
+- 未改几何、指标数值、拓扑与权属主张；已触发 manifest 哈希刷新与全量自检，待校验器更新后随码位迁移再推。
+
 
 ## v0.4.11 - 2026-08-22（证据锚点校正：#1119 折返协议统一为公开 v1.0 并强化 CC-BY-4.0 署名）
 

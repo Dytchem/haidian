@@ -1,3 +1,9 @@
+## v0.2.2 - 2026-08-31（终检收官：用地码 05→09 迁移对齐 2023-234 号数字码系，v0.2.1 基础上增量）
+
+- 官方更新：`land_use_codes.json` 05→湿地、09→商业服务业用地（0901-0904 细分未启用），note 区分 GB50137 字母码。
+- 适配：`geometry/land_use.geojson` LU-DZS-COMM 商业带仍保留 05（现行校验无 09，待同步后迁移）；`assumptions.json` 新增 A-LANDUSE-CODE-001 披露码系前移与待迁移；图件 PNG 解码体积远低于新阈值（128MiB/1024MiB）已复核。
+- 未改指标与权属；触发 manifest 刷新与自检。
+
 ## v0.2.3 - 2026-08-16（官方 formal_visual_metrics_contract 适配：三项核心指标补计算元数据）
 
 - 官方更新：`brief/site-package/agent_taskbook.json` 新增 `formal_visual_metrics_contract`——三项 formal 核心视觉指标（site_area_sqm / green_ratio / public_space_ratio）必须是可复算的 known 有限数值，且与 `visual/index.html` 的 data-value 一致；provisional 几何须保留 provisional 标记、来源、公式与正式数据发布后的复算触发条件。

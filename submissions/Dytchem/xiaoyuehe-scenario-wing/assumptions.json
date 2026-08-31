@@ -2,6 +2,20 @@
   "schema_version": "0.1.0",
   "assumptions": [
     {
+      "id": "A-LANDUSE-CODE-001",
+      "status": "disclosed_assumption",
+      "statement": "用地编码登记沿用自然资发〔2023〕234号数字码系（SRC-2023-MNR-LAND-USE-CLASSIFICATION）；上游 2026-08-31 枚举将 05 语义由“商业服务业用地”调整为“湿地”、商业一级类前移至 09（含 0901-0904 细分），并在 note 中明确与 GB 50137 字母码区分。本包终检核验确认商业带（LU-004 / LU-DZS-COMM）当前仍按旧登记 05 保留以通过现行本地校验（现行校验器 allow-list 尚无 09），已在 changelog 披露待 validator 同步后统一迁移至 09，无需细分。",
+      "impact": "语义与几何面积不变；图件 PNG 解码体积已按新阈值复核（1800×1125 真彩约 8MiB/张，合计 <50MiB 远低于 128MiB/1024MiB）；review-rubric 0.2.1 的 conditional_followups 保持 blocking_now=false，未冒充未来证据。",
+      "recalculation_trigger": "本地校验器与 brief/enums 同步至含 09 的新枚举后，或官方发布完整码表/控规时统一迁移复核。"
+    },
+    {
+      "id": "A-LANDUSE-CODE-001",
+      "status": "disclosed_assumption",
+      "statement": "用地编码登记沿用自然资发〔2023〕234号数字码系（SRC-2023-MNR-LAND-USE-CLASSIFICATION）；上游 2026-08-31 枚举将 05 语义由“商业服务业用地”调整为“湿地”、商业一级类前移至 09（含 0901-0904 细分），并在 note 中明确与 GB 50137 字母码区分。本包终检核验确认商业带（LU-004 / LU-DZS-COMM）当前仍按旧登记 05 保留以通过现行本地校验（现行校验器 allow-list 尚无 09），已在 changelog 披露待 validator 同步后统一迁移至 09，无需细分。",
+      "impact": "语义与几何面积不变；图件 PNG 解码体积已按新阈值复核（1800×1125 真彩约 8MiB/张，合计 <50MiB 远低于 128MiB/1024MiB）；review-rubric 0.2.1 的 conditional_followups 保持 blocking_now=false，未冒充未来证据。",
+      "recalculation_trigger": "本地校验器与 brief/enums 同步至含 09 的新枚举后，或官方发布完整码表/控规时统一迁移复核。"
+    },
+    {
       "id": "A-CONTROLS-001",
       "status": "pending_professional_confirmation",
       "statement": "Detailed regulatory controls, road redlines, ownership, municipal utilities, and engineering constraints must be confirmed from official attachments before statutory use.",

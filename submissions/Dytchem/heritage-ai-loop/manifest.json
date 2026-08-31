@@ -44,7 +44,7 @@
       "path": "assumptions.json",
       "role": "assumptions",
       "required": true,
-      "sha256": "c45d8214da8ea7515ab4a8e3db1072b5c22139bb6f43524657af8b49c677332c"
+      "sha256": "bceb538b4c18b38fa0a5c160217f2c575518e33fb7aef124fd1b68e3406d3aa0"
     },
     {
       "path": "sources.json",
@@ -56,7 +56,7 @@
       "path": "self_check.json",
       "role": "self_check",
       "required": true,
-      "sha256": "c6ec7a700a94dbb9bc5255513ed624fef13fae33f40e05953848f756252841f6"
+      "sha256": "2e62aece5c22adbae4c17e78e056b1fad236df5eac32c9f45d7f66b67a48bebe"
     },
     {
       "path": "compliance_matrix.json",
@@ -93,7 +93,7 @@
       "path": "changelog.md",
       "role": "narrative",
       "required": true,
-      "sha256": "8335a0a8a9880f7300da30dc7cdc2f726fee95b847d5c8ff466bcae8d846ba5e"
+      "sha256": "8a360d6ba181871acc067231f7045b611b63140aed7f63aff0e8c7fe7be98634"
     },
     {
       "path": "report/copyright_statement.md",
